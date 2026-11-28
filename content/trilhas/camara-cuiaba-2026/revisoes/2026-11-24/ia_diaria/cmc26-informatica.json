@@ -1,0 +1,46 @@
+{
+  "slug": "cmc26-informatica",
+  "revisadas": 3,
+  "questions": [
+    {
+      "id": "16aa28c5-72f6-41bb-8840-5e6c521f4e4c",
+      "hash": "e16e195013684ed82d458109ae4de9f0fa7cb4caf312c45a0a18324dc27daf58",
+      "q": "Analistas de suporte da rede da Câmara Municipal identificaram tráfego incomum gerado por um código malicioso que se disseminou rapidamente de um computador para outros na rede interna, explorando falhas de segurança do sistema operacional de forma automática e autônoma, sem necessidade de anexar-se a programas existentes nem de interação direta dos servidores. Esse comportamento caracteriza especificamente um:",
+      "a": [
+        "Worm, pois se autorreplica e se propaga pela rede sem hospedeiro nem ação do usuário",
+        "Trojan (cavalo de Troia), pois se disfarça de programa legítimo e depende de o usuário executá-lo",
+        "Vírus, pois se anexa a arquivos executáveis e só se propaga quando o arquivo hospedeiro é aberto",
+        "Spyware, pois monitora a atividade do usuário e envia as informações coletadas a terceiros"
+      ],
+      "c": 0,
+      "e": "O worm (verme) diferencia-se dos vírus tradicionais pela capacidade de se autorreplicar e se propagar de forma autônoma pela rede, explorando vulnerabilidades de sistemas operacionais e serviços, sem hospedeiro e sem execução manual pelo usuário, exatamente como descrito no enunciado. O trojan faz-se passar por software legítimo e depende de o usuário executá-lo, o que o enunciado exclui. O vírus necessita de arquivo hospedeiro e de sua execução para se propagar, o que também o enunciado exclui. O spyware atua na espionagem e coleta de dados do usuário, não na propagação autônoma pela rede."
+    },
+    {
+      "id": "183c5f90-3245-4239-9ade-a13fd9b478d1",
+      "hash": "5652f8b22199d5c25d2500860122ade1cbac07ab8a98d309feada7e274b26642",
+      "q": "Um servidor recebeu por mensagem instantânea um arquivo com o nome 'Atualizacao_Tabela_Salarial.exe', acompanhado da promessa de que se tratava de um utilitário oficial para simulação de vencimentos. Ao executar o arquivo, embora o simulador aparentemente funcionasse, um programa malicioso oculto foi instalado em segundo plano, abrindo portas de comunicação para invasores. Esse tipo de ameaça virtual, que se disfarça de programa útil e legítimo para ludibriar o usuário e executar ações maliciosas, é denominado:",
+      "a": [
+        "Phishing, que induz a vítima a fornecer dados pessoais por meio de mensagens ou páginas falsas",
+        "Spyware, que coleta em segredo as atividades do usuário e as envia a terceiros sem o seu consentimento",
+        "Trojan horse (cavalo de Troia), que se passa por programa útil e esconde funções maliciosas",
+        "Ransomware, que criptografa os dados da vítima e exige pagamento de resgate para liberá-los"
+      ],
+      "c": 2,
+      "e": "O Trojan horse (Cavalo de Troia) é um programa malicioso que se passa por aplicativo legítimo, útil ou inofensivo (como jogos, utilitários ou calculadoras), mas que, além de executar a função esperada (ou nem mesmo executá-la), esconde funcionalidades maliciosas para abrir portas de comunicação (backdoors) e permitir o controle do equipamento por invasores. Ransomware é o malware que restringe o acesso ao sistema ou sequestra dados por criptografia exigindo resgate. Spyware é projetado para espionar e coletar dados das atividades do usuário de forma invisível. Phishing é um método fraudulento de engenharia social (usualmente mensagens ou páginas falsas) para induzir a vítima a fornecer credenciais ou dados pessoais."
+    },
+    {
+      "id": "5421b259-4d1b-4e14-96e1-22061bd7777c",
+      "hash": "d0baeae6d535eab593a688549150438870b5aa7e44377beb3d449eb2bc90228c",
+      "q": "Durante o expediente na Câmara Municipal de Cuiabá, um servidor precisou acessar um portal público em um computador de uso compartilhado e optou por abrir uma janela em modo de navegação anônima (privativa) no Google Chrome. Ao término da sessão, o benefício efetivo proporcionado exclusivamente por esse recurso foi:",
+      "a": [
+        "o endereço IP do computador ficar oculto do provedor de internet e dos sites visitados durante o acesso",
+        "o histórico e os cookies da sessão não ficarem salvos no computador após fechar as janelas",
+        "a proteção do computador contra o download de malwares e contra tentativas de phishing nos sites",
+        "a criptografia de ponta a ponta do tráfego entre o computador e o site visitado no acesso"
+      ],
+      "c": 1,
+      "e": "A navegação privativa (ou anônima) garante que dados da sessão local (histórico de navegação, cookies e informações digitadas em formulários) não fiquem salvos no dispositivo após o fechamento de todas as janelas anônimas. As demais alternativas estão incorretas: o modo anônimo não oculta o endereço IP real do usuário perante provedores ou sites visitados (função de VPN ou proxy), não impede que o usuário seja vítima de malware ou de phishing e não provê criptografia de ponta a ponta do tráfego (isso cabe ao HTTPS)."
+    }
+  ],
+  "inativar": []
+}

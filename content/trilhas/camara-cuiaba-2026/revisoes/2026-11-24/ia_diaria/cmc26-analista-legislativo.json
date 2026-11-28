@@ -1,0 +1,345 @@
+{
+  "slug": "cmc26-analista-legislativo",
+  "revisadas": 26,
+  "questions": [
+    {
+      "id": "007ea5e4-1680-4c7e-97c3-150f9836239f",
+      "hash": "795183cd2bd97927e15d0a12effa86a401c12b323c8e21e0fdf8a5d559b5f7ad",
+      "q": "Uma empresa contratada pela Câmara Municipal de Cuiabá para prestação de serviços de apoio administrativo e recepção descumpriu reiteradamente obrigações trabalhistas e cláusulas essenciais do termo contratual, ensejando a instauração de processo administrativo sancionatório sob a égide da Lei Federal nº 14.133/2021. De acordo com o regime de sanções administrativas previsto na referida lei, assinale a afirmativa correta.",
+      "a": [
+        "a suspensão temporária de participação em licitação é sanção prevista na lei, aplicável por até dois anos perante toda a Administração Pública",
+        "a declaração de inidoneidade para licitar ou contratar produz efeitos apenas no ente que a aplicou, pelo prazo de três a seis anos",
+        "a aplicação de multa impede a cumulação de outra sanção, como o impedimento de licitar e contratar, pelo mesmo fato",
+        "o impedimento de licitar e contratar alcança a Administração direta e indireta do ente que o aplicou, pelo prazo máximo de três anos"
+      ],
+      "c": 3,
+      "e": "O art. 156 da Lei nº 14.133/2021 prevê quatro sanções: advertência, multa, impedimento de licitar e contratar e declaração de inidoneidade. O impedimento (§ 4º) alcança a Administração direta e indireta do ente federativo que aplicou a sanção, pelo prazo máximo de três anos. A suspensão temporária de participação em licitação era sanção da Lei 8.666/1993, revogada, e não integra o rol da lei atual. A declaração de inidoneidade (§ 5º) produz efeitos perante a Administração Pública de todos os entes federativos, pelo prazo de três a seis anos; limitá-la ao ente sancionador é erro. A multa pode ser aplicada cumulativamente com as demais sanções (§ 7º), e não as afasta."
+    },
+    {
+      "id": "08566caf-0ebe-4709-a233-67efb46795ba",
+      "hash": "ea1ca12cf463d8f1e63be78777eee4057dffd55d6b36fd87992727df6e7359af",
+      "q": "No modelo de planejamento e orçamento público delineado pela Constituição Federal de 1988, o Plano Plurianual (PPA), a Lei de Diretrizes Orçamentárias (LDO) e a Lei Orçamentária Anual (LOA) articulam-se para garantir a gestão fiscal responsável e a consecução das políticas governamentais. A respeito das normas constitucionais orçamentárias aplicáveis aos entes federados, assinale a afirmativa correta.",
+      "a": [
+        "O PPA tem vigência de quatro anos, iniciando-se no primeiro ano do mandato do Chefe do Poder Executivo e findando no último",
+        "A concessão de vantagem ou aumento de remuneração exige prévia dotação orçamentária e autorização específica na LDO",
+        "A LDO orienta a elaboração da LOA e fixa as metas e prioridades da administração, mas não dispõe sobre a legislação tributária",
+        "As emendas individuais impositivas podem ser destinadas livremente, sem parcela vinculada a ações e serviços públicos de saúde"
+      ],
+      "c": 1,
+      "e": "Pelo art. 169, § 1º, I e II, da CF/88, a concessão de vantagem ou aumento de remuneração, a criação de cargos e a admissão de pessoal só podem ser feitas se houver prévia dotação orçamentária suficiente e autorização específica na LDO, ressalvadas as empresas públicas e sociedades de economia mista. O PPA tem vigência quadrienal, mas começa no segundo ano do mandato e termina no primeiro ano do mandato seguinte, e não no primeiro ano do mandato. A LDO, nos termos do art. 165, § 2º, dispõe sim sobre as alterações na legislação tributária, além das metas e prioridades e da orientação da LOA. As emendas individuais impositivas têm parcela obrigatoriamente destinada a ações e serviços públicos de saúde (art. 166, § 9º), de modo que não podem ser destinadas livremente."
+    },
+    {
+      "id": "0d357a88-54bc-439f-8895-c97c8b511dc5",
+      "hash": "5e9ca5f991a79cd96a86c251e01e845ebccff022e847aa0c51f30d68333331f3",
+      "q": "No debate contemporâneo sobre a capacidade de ação do Estado e a reforma da Administração Pública, os conceitos de 'governabilidade' e 'governança pública' são frequentemente articulados, porém guardam distinções analíticas precisas. Segundo a literatura consagrada de Ciência Política e Administração Pública, a governabilidade refere-se predominantemente à dimensão:",
+      "a": [
+        "financeira e orçamentária do Estado, enquanto a governança restringe-se ao controle externo exercido pelos Tribunais de Contas",
+        "de gestão e capacidade técnica da burocracia, enquanto a governança reflete a legitimidade e a sustentação parlamentar do governo",
+        "política, ligada à legitimidade e ao apoio ao governo, enquanto a governança abrange a capacidade técnica e financeira do Estado",
+        "eleitoral, ligada às regras que legitimam a ascensão de governantes, enquanto a governança limita-se à fiscalização do Executivo pelo Legislativo"
+      ],
+      "c": 2,
+      "e": "A governabilidade diz respeito à dimensão política: legitimidade, sustentação democrática, apoio parlamentar e capacidade de articulação do governo para exercer autoridade. A governança (governance) expressa a capacidade gerencial, técnica, financeira e operacional do aparelho estatal para planejar, formular, executar, coordenar e avaliar políticas públicas (ex.: Bresser-Pereira, Diniz). Errado atribuir à governabilidade a gestão financeira ou a capacidade técnica, que são da governança, e restringir a governança ao controle externo ou à fiscalização do Executivo pelo Legislativo, pois isso reduz um conceito amplo de capacidade de implementação a uma função de controle. Também não se confundem com as regras eleitorais de acesso ao poder."
+    },
+    {
+      "id": "11e013c4-3212-435f-b36f-af3c0ce386e7",
+      "hash": "44e99549c093cda317f366405ce19ab20aebb05761b57cb3375faaade5155a95",
+      "q": "O modelo de planejamento e orçamento público na Constituição Federal de 1988 é estruturado pela integração entre o Plano Plurianual (PPA), a Lei de Diretrizes Orçamentárias (LDO) e a Lei Orçamentária Anual (LOA). A respeito das funções e características do Plano Plurianual (PPA), assinale a afirmativa correta.",
+      "a": [
+        "A LDO vigora por quatro anos, coincidindo com o mandato do Chefe do Executivo, e define as obras prioritárias do quadriênio",
+        "A LOA pode conter matérias estranhas à previsão da receita e à fixação da despesa, se autorizadas por resolução da Câmara",
+        "O PPA estabelece diretrizes, objetivos e metas para as despesas de capital e para os programas de duração continuada",
+        "O PPA fixa as metas e prioridades do exercício seguinte e dispõe sobre as alterações na legislação tributária"
+      ],
+      "c": 2,
+      "e": "Pelo art. 165, § 1º, da CF/88, o PPA estabelece, de forma regionalizada, as diretrizes, objetivos e metas da administração pública para as despesas de capital e outras delas decorrentes e para as relativas aos programas de duração continuada. A LDO tem periodicidade anual (art. 165, § 2º), e não quadrienal. A LOA obedece ao princípio da exclusividade (art. 165, § 8º): não contém matéria estranha à previsão da receita e à fixação da despesa, ressalvadas apenas a autorização para abrir créditos suplementares e contratar operações de crédito; resolução da Câmara não amplia essa exceção. Fixar metas e prioridades do exercício seguinte e dispor sobre a legislação tributária são funções da LDO, e não do PPA."
+    },
+    {
+      "id": "2ac04777-6f9e-4b34-87e1-6345b53c48cd",
+      "hash": "1c9b4410654e9974efad4a17dc6225e8c05a7c6747c731414a4ccc5d47650a5c",
+      "q": "A Administração Pública de determinado Município elaborou estudos para a concessão administrativa dos serviços de gestão da iluminação pública, prevendo investimento privado e contraprestação pública mensal. O projeto estima o valor contratual global em R$ 35.000.000,00 (trinta e cinco milhões de reais) e o prazo de execução e operação em 20 (vinte) anos. Considerando os limites e requisitos fixados pela Lei Federal nº 11.079/2004 para a celebração de Parcerias Público-Privadas (PPP), é correto afirmar que:",
+      "a": [
+        "a contratação é admissível, mas a licitação só pode ser feita por diálogo competitivo, sendo vedada a concorrência",
+        "a PPP é cabível, pois o valor e o prazo estimados respeitam os limites mínimos e máximos fixados pela lei",
+        "a contratação é vedada, pois o valor estimado é inferior ao mínimo legal de cinquenta milhões de reais",
+        "a contratação é inviável, pois a lei limita a quinze anos o prazo das PPPs celebradas por Municípios"
+      ],
+      "c": 1,
+      "e": "A Lei nº 11.079/2004 veda PPP com valor inferior a R$ 10 milhões, com prazo de prestação do serviço inferior a 5 anos ou com cumprimento do objeto como mero fornecimento de mão de obra, instalação de equipamentos ou execução de obra pública (art. 2º, § 4º), e fixa o prazo contratual entre 5 e 35 anos (art. 5º, I). Com R$ 35 milhões e 20 anos, o projeto atende aos limites. É falso que o piso seja de cinquenta milhões de reais (o piso é de dez milhões) e que o teto de prazo seja de quinze anos na esfera municipal (o teto é de 35 anos, para todos os entes). Também é falso que a licitação só possa ser por diálogo competitivo: a PPP é licitada por concorrência ou diálogo competitivo, na forma da Lei 11.079/2004 e da Lei 14.133/2021."
+    },
+    {
+      "id": "65c1ef2b-15c9-473f-95bd-6fef5d88e955",
+      "hash": "cadfed30f21b9b8649ee2ee69a29d2725ad1f5819e33b6504d624c4fa36d2dd6",
+      "q": "No âmbito dos estudos sobre reforma do Estado e gestão governamental, os conceitos de 'governabilidade' e 'governança' possuem distinções teóricas e práticas fundamentais. A respeito dessa diferenciação, assinale a afirmativa correta.",
+      "a": [
+        "A governança corresponde ao controle externo exercido pelos tribunais de contas, enquanto a governabilidade reflete a eficiência dos gastos públicos.",
+        "Governabilidade e governança referem-se à capacidade de gestão do Estado, distinguindo-se apenas pelo nível de governo, federal ou municipal.",
+        "A governabilidade refere-se à legitimidade e à sustentação política do governo, e a governança, à sua capacidade técnica, financeira e de gestão.",
+        "A governabilidade restringe-se à técnica de gestão orçamentária e financeira, enquanto a governança diz respeito à base parlamentar e à coalizão do governo."
+      ],
+      "c": 2,
+      "e": "A governabilidade tem dimensão política: legitimidade, apoio parlamentar, consenso social e capacidade de sustentação e articulação do governo. A governança corresponde à dimensão técnica e operacional: capacidade gerencial, institucional, financeira e de implementação de políticas (formulação clássica das reformas estatais dos anos 1990, com Bresser-Pereira e relatórios do Banco Mundial). Está errado tratar a governança como controle externo pelos tribunais de contas, pois este é só um instrumento de fiscalização, e a governabilidade não mede eficiência do gasto. Está errado dizer que os conceitos só se diferenciam pelo nível de governo, pois a distinção é de dimensão (política x técnica). Também está errado inverter os conceitos, atribuindo a base parlamentar à governança e a gestão orçamentária à governabilidade."
+    },
+    {
+      "id": "7f16609f-ca13-43cc-9753-c51e2c1160d1",
+      "hash": "c2bb6619ba0894e1c3aa13f3791325e5a5f221933e877d6b914733235cdd482f",
+      "q": "Determinada agência reguladora municipal, autarquia em regime especial criada por lei, editou resolução técnica fixando metodologia de reajuste tarifário do serviço público concedido. Inconformado com o índice apurado segundo os critérios técnicos da agência, o Prefeito Municipal expediu decreto anulando a referida resolução e determinando a aplicação de novo índice fixado diretamente pelo Gabinete do Executivo, sob argumento de exercício de controle hierárquico. À luz da doutrina e da jurisprudência sobre a relação entre a Administração Direta e as Agências Reguladoras, a conduta do Prefeito reveste-se de:",
+      "a": [
+        "legitimidade, pois a tutela exercida pelo Município sobre a autarquia autoriza a substituição do juízo técnico da agência por critério de conveniência política",
+        "ilegalidade apenas quanto ao novo índice fixado pelo Gabinete, sendo válida a anulação da resolução técnica pelo próprio Prefeito Municipal",
+        "ilegalidade, pois a agência não se subordina hierarquicamente ao Prefeito, que não pode rever o mérito técnico de seus atos sem previsão legal",
+        "legitimidade, pois a autotutela do Chefe do Executivo alcança a revisão dos atos de todas as entidades que integram a Administração Indireta"
+      ],
+      "c": 2,
+      "e": "As agências reguladoras são autarquias em regime especial, com autonomia técnica e decisória. A relação com a Administração Direta é de vinculação (tutela ou controle finalístico), e não de subordinação hierárquica; por isso o Chefe do Executivo não pode anular a resolução técnica nem substituir o mérito regulatório da agência, salvo se a lei previr recurso hierárquico impróprio ou em casos de desvio de finalidade ou ilegalidade manifesta. Está errado dizer que a tutela autoriza a substituição do juízo técnico por conveniência política: tutela é controle finalístico, não revisão de mérito. Está errado dizer que a autotutela alcança todas as entidades da Administração Indireta: ela é controle interno do próprio ente sobre seus atos, e a autarquia tem personalidade própria. Está errado validar a anulação da resolução pelo Prefeito: é ela mesma que viola a autonomia técnica da agência."
+    },
+    {
+      "id": "89c3a97f-21a4-4020-927f-4b1e3f4cd2cc",
+      "hash": "614066018570be0b86c38ddbd8f4a0af751b75e987490d470672155a9d3be6b5",
+      "q": "O processo administrativo no âmbito da Administração Pública é regido por princípios e normas que asseguram o devido processo legal, o contraditório, a ampla defesa e a segurança jurídica. Nos termos da Lei nº 9.784/1999 e da teoria geral do processo administrativo, assinale a afirmativa correta.",
+      "a": [
+        "A Administração decai do direito de anular atos com efeitos favoráveis em cinco anos, salvo comprovada má-fé.",
+        "A competência para decidir recurso administrativo pode ser delegada, desde que haja motivos de índole técnica ou territorial.",
+        "A desistência do interessado extingue o processo, ainda que a Administração entenda que o interesse público exige o prosseguimento.",
+        "O recurso administrativo tem, em regra, efeito suspensivo, salvo disposição legal em contrário que o afaste expressamente."
+      ],
+      "c": 0,
+      "e": "O art. 54 da Lei nº 9.784/1999 dispõe que o direito da Administração de anular os atos administrativos de que decorram efeitos favoráveis para os destinatários decai em cinco anos, contados da data em que foram praticados, salvo comprovada má-fé. A decisão de recursos administrativos não pode ser objeto de delegação (art. 13, II), ainda que haja razões técnicas ou territoriais, que justificam a delegação de outras competências (art. 12). A desistência do interessado não impede o prosseguimento do processo se a Administração considerar que o interesse público o exige (art. 51, § 2º). A regra é que o recurso não tem efeito suspensivo, salvo disposição legal em contrário (art. 61); a lei ou a autoridade, de forma fundamentada, é que podem atribuí-lo."
+    },
+    {
+      "id": "ce92c2f2-f1e5-44de-90ad-d304cdc1ab14",
+      "hash": "fa31fd978537373b9610cc8a1bb8dc66df8b22d7a0486e03ec0b6571288ac719",
+      "q": "Os atos administrativos possuem peculiaridades decorrentes do regime jurídico de direito público. A doutrina clássica do Direito Administrativo aponta como atributos (ou características intrínsecas) do ato administrativo:",
+      "a": [
+        "presunção de legitimidade, imperatividade e autoexecutoriedade",
+        "competência, finalidade, forma, motivo e objeto, nesta ordem",
+        "poder disciplinar, poder regulamentar, poder hierárquico e poder de polícia",
+        "supremacia do interesse público, indisponibilidade e continuidade do serviço"
+      ],
+      "c": 0,
+      "e": "Os atributos clássicos do ato administrativo são a presunção de legitimidade (e de veracidade), a imperatividade e a autoexecutoriedade e, para parte da doutrina moderna (como Maria Sylvia Zanella Di Pietro), também a tipicidade. Competência, finalidade, forma, motivo e objeto são os requisitos ou elementos de validade do ato (art. 2º da Lei nº 4.717/1965), e não atributos. Poder disciplinar, regulamentar, hierárquico e de polícia são poderes administrativos, que fundamentam a prática de atos, mas não são características deles. Supremacia do interesse público, indisponibilidade e continuidade do serviço são princípios do regime jurídico-administrativo."
+    },
+    {
+      "id": "dc42d050-2fa6-4364-9703-5e3aac906e5f",
+      "hash": "20b444f8eaf8c6d0cdd84369ccc7e9596ba86fefbbdfb91e8fd55513c6baae6d",
+      "q": "O sistema orçamentário e de planejamento na Constituição Federal de 1988 é composto por três diplomas legais integrados e articulados entre si. A respeito do papel e do conteúdo desses instrumentos orçamentários, assinale a afirmativa correta:",
+      "a": [
+        "O PPA estabelece diretrizes, objetivos e metas para as despesas de capital e para os programas de duração continuada.",
+        "O PPA vigora por um ano, coincidindo com o exercício financeiro, e condiciona a elaboração da LDO e da LOA do período seguinte.",
+        "A LOA define as metas e prioridades da administração para o exercício seguinte e dispõe sobre a legislação tributária.",
+        "A LDO compreende os orçamentos fiscal, de investimento das estatais e da seguridade social do exercício financeiro."
+      ],
+      "c": 0,
+      "e": "Pelo art. 165, § 1º, da CF/88, o PPA estabelece, de forma regionalizada, as diretrizes, objetivos e metas da administração pública para as despesas de capital e outras delas decorrentes e para as relativas aos programas de duração continuada. O PPA não vigora por um ano: sua vigência é de quatro anos, do segundo ano do mandato ao primeiro ano do mandato seguinte. Definir metas e prioridades da administração e dispor sobre alterações na legislação tributária são funções da LDO (art. 165, § 2º), e não da LOA. A divisão em orçamento fiscal, de investimento das estatais e da seguridade social é própria da LOA (art. 165, § 5º), e não da LDO."
+    },
+    {
+      "id": "f342a075-2014-4160-9a81-a04f8325f24c",
+      "hash": "6594b9cd096ff920865ef4df81deb7912ebae3f3ec26444975e23fd90424a669",
+      "q": "Henry Mintzberg, ao estudar a complexidade da formulação e execução estratégica nas organizações, propôs uma abordagem multifacetada conhecida como os '5 Ps da Estratégia'. Segundo essa concepção, a estratégia pode ser compreendida sob cinco dimensões inter-relacionadas, que são:",
+      "a": [
+        "Plano, Manobra, Padrão, Posição e Perspectiva",
+        "Planejamento, Programa, Padrão, Posição e Processo",
+        "Planejamento, Previsão, Padrão, Posição e Perspectiva",
+        "Planejamento, Política, Padrão, Posição e Poder"
+      ],
+      "c": 0,
+      "e": "Os 5 Ps de Mintzberg são: Plan (Plano, curso de ação pretendido), Ploy (Pretexto ou Manobra, estratagema para superar concorrentes), Pattern (Padrão, consistência de comportamento ao longo do tempo), Position (Posição, localização da organização em seu ambiente) e Perspective (Perspectiva, modo próprio de a organização ver o mundo, sua cultura e identidade). As demais opções trocam dimensões do modelo por termos que ele não contém, como Planejamento, Programa, Processo, Previsão, Política e Poder."
+    },
+    {
+      "id": "10b3a0a5-eeca-40e8-a892-30d942ea6eba",
+      "hash": "8070a60d25d7a55d66b2c1dda3157e26e204ec2c0ff721e63748b44484481966",
+      "q": "Na ordem constitucional brasileira, os Municípios são entes federativos dotados de autonomia política, administrativa e financeira. A respeito da organização, das competências e do controle parlamentar no âmbito municipal, é correto afirmar que:",
+      "a": [
+        "os Municípios podem instituir, além do ITBI, imposto sobre a transmissão causa mortis de imóveis situados em seu território",
+        "o parecer prévio do Tribunal de Contas sobre as contas do Prefeito vincula a Câmara Municipal, que não pode rejeitá-lo",
+        "a criação e o desmembramento de Municípios far-se-ão por lei estadual, dispensada a consulta prévia às populações diretamente envolvidas",
+        "a Câmara julga o Prefeito por infrações político-administrativas e aprecia o parecer prévio do Tribunal de Contas sobre suas contas"
+      ],
+      "c": 3,
+      "e": "A Câmara Municipal exerce funções legislativas, fiscalizatórias e de julgamento político: julga o Prefeito por infrações político-administrativas (Decreto-Lei nº 201/1967) e aprecia suas contas anuais, mediante parecer prévio do Tribunal de Contas (art. 31 da CF/88). O imposto sobre transmissão causa mortis e doação (ITCMD) é de competência dos Estados e do Distrito Federal (art. 155, I); aos Municípios cabem, entre outros, IPTU, ISSQN e ITBI inter vivos. O parecer prévio não vincula a Câmara: só deixa de prevalecer por decisão de dois terços de seus membros (art. 31, § 2º). A criação e o desmembramento de Municípios dependem de lei estadual, dentro do período fixado por lei complementar federal, após estudo de viabilidade e consulta prévia, mediante plebiscito, às populações envolvidas (art. 18, § 4º); a consulta não é dispensável."
+    },
+    {
+      "id": "29d0db30-15d3-4742-869a-fb02179cb011",
+      "hash": "699da63dcdc6c0cde0dc58f4016a2b5b5aae6504e087bd4562baa67026dff8d8",
+      "q": "No âmbito da organização da Administração Pública brasileira e da teoria geral da Administração Indireta, a autarquia é conceituada como entidade:",
+      "a": [
+        "de direito privado, criada por autorização legislativa, com patrimônio próprio, para executar atividades típicas da Administração Pública",
+        "vinculada à Administração Direta por subordinação hierárquica, dependendo de autorização judicial para desapropriar bens",
+        "de direito público, criada por lei específica, com patrimônio e receitas próprios, para executar atividades típicas da Administração",
+        "constituída sob a forma de sociedade anônima, com finalidade lucrativa, para explorar atividade econômica em regime concorrencial"
+      ],
+      "c": 2,
+      "e": "Conforme o art. 5º, I, do Decreto-Lei nº 200/1967 e o art. 37, XIX, da CF/88, autarquia é entidade instituída por lei específica, dotada de personalidade jurídica de direito público, patrimônio e receitas próprios, para executar atividades típicas da Administração Pública. Não tem personalidade de direito privado nem é criada apenas por autorização legislativa (esta é a forma das empresas estatais). Não há subordinação hierárquica à Administração Direta, apenas vinculação (tutela finalística), e a autarquia pode promover desapropriações quando a lei a autorize, sem depender de autorização judicial. A sociedade anônima com finalidade lucrativa para explorar atividade econômica descreve a empresa estatal exploradora de atividade econômica, e não a autarquia."
+    },
+    {
+      "id": "35b66ab4-be48-4615-b6d1-b13184e11dc1",
+      "hash": "b7c7a757d97eeb5ffecedb9dad744d7d4282377f6de7d6361dd18c985519d754",
+      "q": "No regime de contratos administrativos da Lei Federal nº 14.133/2021, as cláusulas exorbitantes conferem à Administração Pública a prerrogativa de promover alterações unilaterais no ajuste. Sobre essa prerrogativa e seus limites, assinale a afirmativa correta.",
+      "a": [
+        "A alteração unilateral quantitativa dispensa limite percentual quando a Administração comprova situação de emergência ou calamidade pública.",
+        "O contratado deve aceitar acréscimos de até 50% do valor inicial atualizado do contrato em qualquer obra, serviço ou compra.",
+        "A alteração unilateral qualitativa pode transfigurar o objeto da contratação, desde que haja compensação financeira prévia ao contratado.",
+        "O contratado deve aceitar, nas mesmas condições, acréscimos ou supressões de até 25% do valor inicial atualizado do contrato."
+      ],
+      "c": 3,
+      "e": "O art. 125 da Lei nº 14.133/2021 obriga o contratado a aceitar, nas mesmas condições contratuais, acréscimos ou supressões de até 25% do valor inicial atualizado do contrato, nas obras, serviços ou compras. O limite de 50% vale apenas para acréscimos em reforma de edifício ou de equipamento, e não para qualquer contratação. A lei não prevê exceção ao limite em caso de emergência ou calamidade pública. O art. 126 veda que as alterações unilaterais transfigurem o objeto da contratação, e compensação financeira não afasta essa vedação. Como em todo ato administrativo, também as alterações consensuais exigem justificativa e motivação no processo."
+    },
+    {
+      "id": "3779e14c-6d40-488a-9a9f-4998d06cedd2",
+      "hash": "7a8805489137997e226835dfe9987e14790cd6ec9cbbd3338c2e9600245082a7",
+      "q": "A intervenção do Estado na propriedade privada compreende diversas modalidades que restringem ou suprimem direitos do particular em prol do interesse público. Sobre essas formas de intervenção, assinale a afirmativa correta.",
+      "a": [
+        "A servidão administrativa transfere o domínio do imóvel ao Poder Público, mediante prévia indenização do proprietário.",
+        "O tombamento de imóvel particular exige prévia desapropriação, pois restringe o exercício do direito de propriedade.",
+        "A ocupação temporária permite o uso transitório de terreno particular não edificado, vizinho a obra, com indenização.",
+        "A desapropriação indireta permite ao proprietário reaver o bem apossado pela Administração, ainda que já afetado a fim público."
+      ],
+      "c": 2,
+      "e": "A ocupação temporária é o uso transitório de terreno particular não edificado, vizinho às obras públicas e necessário à sua realização, sendo indenizada ao final, por ação própria (art. 36 do Decreto-Lei nº 3.365/1941). A servidão administrativa gera apenas um direito real de uso público sobre coisa alheia: não extingue o domínio nem o transfere ao Poder Público. O tombamento recai sobre bens públicos e privados (art. 1º do Decreto-Lei nº 25/1937) e não exige desapropriação prévia, pois é limitação administrativa que mantém a propriedade com o particular. Na desapropriação indireta, o bem apossado e afetado a fim público não pode ser objeto de reivindicação (art. 35 do DL 3.365/1941), e o remédio é a indenização por perdas e danos."
+    },
+    {
+      "id": "378cd000-3b31-444a-88d1-9ca7a1332be8",
+      "hash": "966c11ecde1bf7fe009206789620e44db7020f11c51b9efbd2857c86e5264487",
+      "q": "No âmbito do planejamento e orçamento público estabelecido pela Constituição Federal de 1988, a lei que tem entre suas funções precípuas compreender as metas e prioridades da administração pública, orientar a elaboração da lei orçamentária anual e dispor sobre as alterações na legislação tributária é a:",
+      "a": [
+        "Lei de Diretrizes Orçamentárias, de iniciativa do Executivo",
+        "Lei Orçamentária Anual, de iniciativa do Poder Executivo",
+        "Plano Diretor Municipal, de iniciativa do Poder Executivo municipal",
+        "Lei do Plano Plurianual, de iniciativa do Poder Executivo"
+      ],
+      "c": 0,
+      "e": "Conforme o art. 165, § 2º, da CF/88, a lei de diretrizes orçamentárias compreende as metas e prioridades da administração pública, orienta a elaboração da lei orçamentária anual, dispõe sobre as alterações na legislação tributária e estabelece a política de aplicação das agências financeiras oficiais de fomento. O PPA (art. 165, § 1º) estabelece diretrizes, objetivos e metas para despesas de capital e programas de duração continuada. A LOA (art. 165, § 5º) compreende os orçamentos fiscal, da seguridade social e de investimento das estatais. O Plano Diretor é instrumento básico da política de desenvolvimento urbano (art. 182, § 1º). As quatro leis são de iniciativa do Poder Executivo, de modo que esse dado não distingue as opções."
+    },
+    {
+      "id": "5015f574-d65e-4b25-b53c-ebb2abd30442",
+      "hash": "c06d08e55127f6b6720ef94b62dbe2a11b5f21df8db5e5166d236b5d61f11f0a",
+      "q": "Henry Mintzberg, ao sistematizar os diferentes enfoques conceituais da estratégia organizacional, propôs o modelo dos '5 Ps da Estratégia': Plano (Plan), Pretexto/Manobra (Ploy), Padrão (Pattern), Posição (Position) e Perspectiva (Perspective). Quando uma instituição pública percebe que, na prática, suas ações cotidianas e respostas sucessivas a demandas da sociedade acabaram configurando um fluxo de conduta uniforme e consistente ao longo dos anos, mesmo sem haver constado em um documento formal prévio de diretrizes, constata-se a manifestação da estratégia enquanto:",
+      "a": [
+        "Pretexto ou Manobra (Ploy), entendido como o guia explícito e deliberado, definido antes das ações, para orientar decisões futuras",
+        "Posição (Position), entendida como a visão de mundo e a ideologia compartilhadas na cultura interna da organização",
+        "Padrão (Pattern), entendido como a consistência de comportamento ao longo do tempo, ainda que sem intenção formal prévia",
+        "Plano (Plan), entendido como a manobra pontual e ardilosa para enganar ou superar um concorrente imediato"
+      ],
+      "c": 2,
+      "e": "Para Mintzberg, a estratégia como Padrão (Pattern) é a regularidade ou consistência de comportamento no fluxo de ações ao longo do tempo, seja deliberada ou emergente, mesmo sem previsão em plano formal. O guia explícito e deliberado, definido antes das ações, é o Plano (Plan), e não a Manobra (Ploy). A visão de mundo e a ideologia compartilhadas na cultura interna são a Perspectiva (Perspective); a Posição (Position) trata de como a organização se situa em seu ambiente externo. A manobra pontual para enganar ou superar um concorrente é a Manobra (Ploy), e não o Plano."
+    },
+    {
+      "id": "72f09491-6e0e-44aa-80ba-fba1c278d525",
+      "hash": "b96b15ac95b7d996308e0240d9a4d1f4e40d325c60197759eed2f123ddab4126",
+      "q": "No âmbito do processo e do ato administrativo (Lei nº 9.784/1999 e doutrina correlata), a motivação constitui exigência indispensável à transparência e ao controle de legitimidade da conduta estatal. A respeito do dever de motivação, assinale a afirmativa correta:",
+      "a": [
+        "Os atos que anulem ou revoguem outros atos administrativos dispensam motivação expressa, exigida apenas para atos que imponham sanção",
+        "A motivação pode consistir em declaração de concordância com fundamentos de pareceres ou decisões anteriores, que integram o ato",
+        "A autoridade pode alterar os motivos fáticos de ato já praticado, sem prejuízo de sua validade, se eles forem refutados em juízo",
+        "Os atos discricionários dispensam motivação, pois esta restringiria o juízo de conveniência e oportunidade do administrador público"
+      ],
+      "c": 1,
+      "e": "O art. 50, § 1º, da Lei nº 9.784/1999 admite a motivação por remissão: a motivação deve ser explícita, clara e congruente, podendo consistir em declaração de concordância com fundamentos de anteriores pareceres, informações, decisões ou propostas, que serão parte integrante do ato. Os atos que anulem, revoguem, suspendam ou convalidem outro ato exigem motivação (art. 50, VIII), assim como os que afetem direitos ou interesses (art. 50, I). Pela teoria dos motivos determinantes, a validade do ato fica vinculada à existência e à veracidade dos motivos expostos, de modo que a autoridade não pode trocá-los depois. A discricionariedade não dispensa motivação: o juízo de conveniência e oportunidade deve ser explicitado."
+    },
+    {
+      "id": "796c9df6-4f3a-408e-8ebf-e31826b5791b",
+      "hash": "773187e19158a5c16a8c0f1b093fed3bb474cba1eb7eb3c7613197e351c68421",
+      "q": "O Plano Plurianual (PPA) é um dos instrumentos centrais do modelo orçamentário delineado pela Constituição Federal de 1988 para orientar a atuação do Estado em médio prazo. Conforme preconiza o art. 165, § 1º, da Constituição da República, a lei que instituir o Plano Plurianual estabelecerá, de forma regionalizada:",
+      "a": [
+        "as normas gerais de direito financeiro sobre a dívida pública consolidada e a concessão de incentivos fiscais",
+        "as diretrizes, objetivos e metas para as despesas de capital e para os programas de duração continuada",
+        "as metas e prioridades para o exercício financeiro subsequente, orientando a elaboração da lei orçamentária anual",
+        "a estimativa da receita e a fixação da despesa para um exercício, nos orçamentos fiscal, da seguridade e de investimento"
+      ],
+      "c": 1,
+      "e": "O art. 165, § 1º, da CF/88 dispõe que a lei do plano plurianual estabelecerá, de forma regionalizada, as diretrizes, objetivos e metas da administração pública para as despesas de capital e outras delas decorrentes e para as relativas aos programas de duração continuada. Normas gerais de direito financeiro, dívida pública e incentivos fiscais são matéria de lei complementar (art. 165, § 9º), e não do PPA. Metas e prioridades do exercício seguinte e orientação da LOA são conteúdo da LDO (art. 165, § 2º). A estimativa da receita e a fixação da despesa nos orçamentos fiscal, da seguridade social e de investimento são conteúdo da LOA (art. 165, § 5º)."
+    },
+    {
+      "id": "84c9a851-6482-4d44-91c1-528b7981d129",
+      "hash": "e9cc38ed245e9fae9ed4f1dbe99c45a769559ef04b1697a7efe863eeb80aa4da",
+      "q": "A Lei Federal nº 8.987/1995, que dispõe sobre o regime de concessão e permissão da prestação de serviços públicos, estabelece que toda concessão ou permissão pressupõe a prestação de serviço adequado ao pleno atendimento dos usuários. De acordo com o art. 6º, § 2º, dessa lei, a atualidade compreende:",
+      "a": [
+        "A garantia de que o serviço não sofrerá interrupção, mesmo por inadimplemento do usuário ou por razões de ordem técnica.",
+        "A modernidade das técnicas, dos equipamentos e das instalações e a sua conservação, bem como a melhoria e expansão do serviço.",
+        "A cobrança de tarifas módicas e a sua manutenção, sem reajuste, durante todo o prazo de vigência do contrato de concessão.",
+        "A prestação do serviço de forma igualitária a todos os usuários, sem distinção de renda ou de localização geográfica do imóvel atendido."
+      ],
+      "c": 1,
+      "e": "O art. 6º, § 2º, da Lei nº 8.987/1995 define que a atualidade compreende a modernidade das técnicas, do equipamento e das instalações e a sua conservação, bem como a melhoria e expansão do serviço. A garantia de não interrupção descreve a continuidade, que não é absoluta: o § 3º admite a interrupção em situação de emergência ou, após prévio aviso, por razões de ordem técnica ou de segurança das instalações e por inadimplemento do usuário. A cobrança de tarifas módicas é a modicidade, e a lei admite o reajuste e a revisão das tarifas ao longo do contrato. A prestação igualitária a todos os usuários descreve a generalidade, e não a atualidade."
+    },
+    {
+      "id": "87541d93-67f8-4441-b5c3-0f4319754739",
+      "hash": "a31aa337678bf9cd5ca2b811ded6d7b2aef39545ac8f3b188c2437519f4bdefe",
+      "q": "A emergência do paradigma gerencial e da Nova Gestão Pública impulsionou o modelo de gestão por resultados no setor público. Esse modelo busca superar a rigidez procedimental em favor da agregação de valor público. Constitui elemento basilar da gestão por resultados:",
+      "a": [
+        "a contratualização de metas com indicadores de desempenho e maior autonomia ao gestor, com controle a posteriori dos resultados",
+        "a ênfase no controle prévio de procedimentos e na centralização das decisões, como garantia de conformidade legal dos resultados obtidos",
+        "a padronização rígida de procedimentos, com avaliação do desempenho restrita à conformidade com as normas e rotinas internas",
+        "a execução orçamentária por objeto de gasto, com avaliação centrada no volume de recursos aplicados em cada rubrica"
+      ],
+      "c": 0,
+      "e": "A gestão por resultados se baseia na contratualização de metas (contratos de gestão, acordos de desempenho), na medição por indicadores objetivos, na ampliação da autonomia dos gestores e na troca do controle estritamente prévio de procedimentos pelo controle a posteriori dos resultados e impactos entregues à sociedade. A ênfase no controle prévio e na centralização contraria a flexibilidade gerencial. A padronização rígida com avaliação restrita à conformidade às normas e rotinas caracteriza o paradigma burocrático clássico. A execução por objeto de gasto, avaliada pelo volume de recursos aplicados, é a lógica do orçamento tradicional, que não avalia as entregas."
+    },
+    {
+      "id": "a26224ca-3500-443b-9907-fb0e02b75142",
+      "hash": "fea8b391de94234a215026a58fac7b5c109b002cdf07c9d16818be3ab48e479f",
+      "q": "Determinado Município pretende estruturar uma Parceria Público-Privada (PPP), sob a modalidade de concessão patrocinada, para a modernização do sistema de transporte público coletivo. À luz da Lei Federal nº 11.079/2004, a realização de aporte de recursos em favor do parceiro privado durante a fase de investimentos é:",
+      "a": [
+        "possível na concessão administrativa, vedada expressamente na concessão patrocinada, que se remunera por tarifa",
+        "permitida somente após o início da prestação do serviço, como forma de remuneração variável por desempenho",
+        "vedada, pois a lei restringe a contraprestação pública ao pagamento mensal posterior à disponibilização do serviço",
+        "permitida, desde que prevista no contrato e destinada à realização de obras e à aquisição de bens reversíveis"
+      ],
+      "c": 3,
+      "e": "Pelo art. 6º, § 2º, e pelo art. 7º, § 2º, da Lei nº 11.079/2004 (redação da Lei nº 12.766/2012), o contrato pode prever o aporte de recursos em favor do parceiro privado para a realização de obras e a aquisição de bens reversíveis, inclusive durante a fase de investimentos, tanto na concessão patrocinada quanto na administrativa. Não é verdade que seja vedado na patrocinada, pois o aporte se aplica às duas modalidades. Também não é restrito à fase posterior ao início do serviço. A contraprestação pública mensal depende da disponibilização do serviço (art. 7º, caput), mas a própria lei ressalva o aporte como exceção, de modo que não há vedação geral."
+    },
+    {
+      "id": "b4cbbe62-803c-4981-aad3-c2fb0fbe35a9",
+      "hash": "24d4adc72d68a2b75c06b6a7a4d4b4ee2ec8ba7e81168e022b9a642a2240d5f3",
+      "q": "A prestação de serviços públicos submete-se a um conjunto de princípios reitores estabelecidos pela Lei Federal nº 8.987/1995 e pela doutrina administrativista. Dentre esses preceitos, aquele que impede a paralisação injustificada da atividade oferecida à coletividade, garantindo a sua regular manutenção, corresponde:",
+      "a": [
+        "ao princípio da continuidade, segundo o qual o serviço só pode ser interrompido nas hipóteses admitidas em lei, como a emergência",
+        "ao princípio da mutabilidade do regime jurídico, segundo o qual a concessionária pode suspender o serviço quando o equilíbrio econômico-financeiro do contrato se rompe",
+        "ao princípio da generalidade, segundo o qual o serviço deve ser prestado de forma gratuita a todos os usuários, sendo vedada a cobrança de tarifa",
+        "ao princípio da subsidiariedade, segundo o qual o Estado só presta o serviço quando a iniciativa privada não tiver interesse em explorá-lo"
+      ],
+      "c": 0,
+      "e": "O princípio da continuidade impede a suspensão arbitrária do serviço público, que atende a necessidades essenciais da coletividade. A Lei nº 8.987/1995 (art. 6º, § 3º) não considera descontinuidade a interrupção em situação de emergência ou, após prévio aviso, por razões de ordem técnica ou de segurança das instalações e por inadimplemento do usuário. A mutabilidade do regime jurídico permite à Administração adaptar o serviço às necessidades públicas; ela não autoriza a concessionária a suspendê-lo por desequilíbrio econômico, pois o serviço não pode ser interrompido até decisão judicial transitada em julgado (art. 39, parágrafo único). A generalidade exige serviço para todos, mas não gratuidade: a cobrança de tarifa é a regra na concessão. A subsidiariedade trata da atuação do Estado na ordem econômica e não se confunde com a regularidade da prestação."
+    },
+    {
+      "id": "bfc0884d-5efb-402d-a19a-5be5c6c1498d",
+      "hash": "a0047daa61caa2ac2b02070b0e345b12660e9c2fc2df8d676ed58a851e30ccc6",
+      "q": "No modelo de múltiplos fluxos desenvolvido por John Kingdon para explicar o processo de formação da agenda governamental (agenda-setting), a convergência de três fluxos distintos abre uma oportunidade transitória de ação denominada 'janela de oportunidade' (policy window). Os três fluxos conceituados por Kingdon são:",
+      "a": [
+        "o fluxo de problemas, o fluxo político e o fluxo institucional de decisão",
+        "o fluxo de problemas, o fluxo de soluções (alternativas) e o fluxo político",
+        "o fluxo de demandas sociais, o fluxo de soluções (alternativas) e o fluxo decisório",
+        "o fluxo de problemas, o fluxo de soluções (alternativas) e o fluxo orçamentário"
+      ],
+      "c": 1,
+      "e": "Para John Kingdon, a entrada de um tema na agenda governamental depende da convergência de três fluxos independentes: o fluxo de problemas (problem stream), em que uma situação passa a ser reconhecida como demandante de ação estatal; o fluxo de soluções ou alternativas (policy stream), com as ideias e propostas de especialistas e comunidades de políticas; e o fluxo político (political stream), com o clima de opinião, as forças políticas organizadas e as mudanças de governo. Quando convergem, abre-se a janela de oportunidade (policy window). As demais opções trocam um desses fluxos por outro que o modelo não prevê (institucional, de demandas sociais, decisório, orçamentário)."
+    },
+    {
+      "id": "d4f9d6a5-e755-4966-8ab0-dd6ee750c0c8",
+      "hash": "cd148f9b5d987378f9ea2034d3000c432a22a0b6e14c9cadb750fab48b688b98",
+      "q": "Em seus estudos sobre formulação estratégica, Henry Mintzberg concebeu o modelo dos '5 Ps da Estratégia' (Plan, Ploy, Pattern, Position e Perspective). Quando uma organização pública, sem ter previsto formalmente em seu planejamento plurianual, adota sucessivas práticas e rotinas decisórias ao longo dos anos que acabam por delinear uma conduta coerente, estável e reconhecível no atendimento ao cidadão, manifesta-se a dimensão da estratégia correspondente:",
+      "a": [
+        "ao plano, isto é, ao curso de ação conscientemente pretendido e formalizado em documento antes de as ações ocorrerem",
+        "à perspectiva, representando a visão de mundo compartilhada e a ideologia enraizada na cultura organizacional",
+        "à manobra (ploy), compreendida como um ardil competitivo específico concebido para iludir os concorrentes",
+        "ao padrão, refletindo a consistência de comportamento ao longo do tempo, ainda que sem intenção formal prévia"
+      ],
+      "c": 3,
+      "e": "Para Mintzberg, a estratégia como padrão (pattern) é a consistência de comportamento ao longo do tempo, que revela uma estratégia realizada (ou emergente), mesmo sem intenção formal prévia. O curso de ação conscientemente pretendido e formalizado antes das ações é o plano, que é deliberado e antecipado, o oposto do que o enunciado descreve. A visão de mundo e a ideologia compartilhadas na cultura organizacional são a perspectiva. O ardil específico para superar ou iludir concorrentes é a manobra (ploy)."
+    },
+    {
+      "id": "e1188e24-1f51-4555-9e03-26ec346e1edd",
+      "hash": "0e927dbf68ae3f314ce920227e3413bed44a2709aa67056b7fba2887edc38916",
+      "q": "A avaliação de políticas públicas constitui etapa essencial do ciclo de intervenção governamental, permitindo subsidiar decisões sobre continuidade, correção de rumos ou encerramento de programas. A respeito das tipologias e abordagens avaliativas, é correto afirmar:",
+      "a": [
+        "A avaliação formativa é realizada ao término do programa, com o objetivo de julgar seu mérito global e seus impactos.",
+        "A avaliação ex ante é realizada durante a implementação, para corrigir rumos e ajustar o desenho do programa em andamento.",
+        "A avaliação de processo acompanha a implementação, examinando como os insumos se transformam em produtos e serviços.",
+        "A avaliação somativa é realizada antes da implementação, para estimar a viabilidade técnica e financeira da política."
+      ],
+      "c": 2,
+      "e": "A avaliação de processo (ou de implementação) examina como a política é operacionalizada no dia a dia, acompanhando a execução, a transformação de insumos (inputs) em produtos e serviços (outputs) e os gargalos. A avaliação formativa visa aperfeiçoar o programa enquanto está em andamento, e não julgar seu mérito ao término; o julgamento do mérito global e dos impactos é função da avaliação somativa (ex post). A avaliação ex ante ocorre antes da implementação, para analisar a viabilidade e a coerência da política, e não durante ela. A avaliação somativa ocorre ao final de um ciclo de intervenção, e não antes do desenho da política."
+    }
+  ],
+  "inativar": []
+}

@@ -1,0 +1,241 @@
+{
+  "slug": "cmc26-controlador-interno",
+  "revisadas": 18,
+  "questions": [
+    {
+      "id": "55288bc6-2cef-46c4-a95c-f9cdd76d2252",
+      "hash": "98698bbaf695a9775915abdbcab7bb02f9774bd2a767a024f9c6b925d19b2503",
+      "q": "A Controladoria Interna da Câmara Municipal foi consultada sobre a criação de um programa de assistência médica continuada para os servidores da Casa de Leis, cuja duração estipulada em contrato ultrapassa dois exercícios financeiros consecutivos. Nos termos da Lei de Responsabilidade Fiscal (Lei Complementar nº 101/2000), a assunção dessa despesa obrigatória de caráter continuado:",
+      "a": [
+        "pode ser dispensada pelo gestor quando a LOA já prevê reserva de contingência suficiente para cobrir os riscos fiscais",
+        "exige apenas a demonstração de disponibilidade de caixa no empenho, sem estimativa do impacto para os exercícios seguintes",
+        "exige comprovação de que não afetará as metas fiscais, compensada por receita permanente ou redução permanente de despesa",
+        "restringe-se à verificação de que o valor global do contrato não ultrapassa o limite anual autorizado pela Mesa Diretora"
+      ],
+      "c": 2,
+      "e": "Conforme o art. 17 da LRF, considera-se obrigatória de caráter continuado a despesa corrente derivada de lei, medida provisória ou ato administrativo normativo que fixe para o ente a obrigação legal de sua execução por período superior a dois exercícios. O § 2º do mesmo artigo exige que o ato de criação ou aumento dessa despesa seja acompanhado da comprovação de que ela não afetará as metas de resultados fiscais previstas no anexo próprio da LDO, devendo seus efeitos financeiros, nos períodos seguintes, ser compensados pelo aumento permanente de receita ou pela redução permanente de despesa. A que admite dispensa pela reserva de contingência está errada porque a regra do art. 17 é cogente e não admite essa dispensa. A que se contenta com a disponibilidade de caixa no empenho está errada, pois a LRF exige a estimativa do impacto para o exercício em que a despesa entrar em vigor e para os dois seguintes, além da compensação. A que a restringe ao limite anual autorizado pela Mesa Diretora ignora os requisitos de responsabilidade fiscal fixados por lei complementar nacional."
+    },
+    {
+      "id": "6381c03e-f887-42cb-bd95-f05f5f0ba118",
+      "hash": "3ac26b5d6c28a530a77fc6ccd0c8154fa98990994c3c9f8ce752f6efda6876b5",
+      "q": "Nas normas internacionais e brasileiras de auditoria aplicadas ao setor público (como as normas do CFC e da INTOSAI/CFC/IBRACON), a diferenciação técnica entre 'fraude' e 'erro' nas demonstrações ou processos examinados é fundamental para o direcionamento dos trabalhos e a responsabilização. O critério distintivo elementar entre fraude e erro reside no fato de que:",
+      "a": [
+        "o erro resulta de ato não intencional, ao passo que a fraude é ato intencional de omissão ou manipulação para enganar ou obter vantagem",
+        "a fraude gera sempre prejuízo financeiro direto e imediato, enquanto o erro nunca chega a distorcer as demonstrações examinadas",
+        "o erro envolve apenas cálculos aritméticos inexatos em sistemas contábeis, enquanto a fraude se restringe a falsificações de documentos em licitações",
+        "a fraude é apurada apenas pelos órgãos de controle externo e pelo Judiciário, enquanto o erro cabe à chefia imediata do setor"
+      ],
+      "c": 0,
+      "e": "De acordo com as normas de auditoria (NBC TA 240 / ISSAI 2240), o fator que distingue a fraude do erro é se a ação subjacente que resulta em distorção nas demonstrações ou nas operações é intencional ou não intencional. O erro é uma distorção não intencional (equívoco, lapso, omissão, negligência, imperícia ou falha de interpretação na apuração e no registro de dados), enquanto a fraude é ato intencional praticado por um ou mais indivíduos, envolvendo falsidade, adulteração ou omissão com o fim de enganar ou obter vantagem indevida. A que liga a fraude a prejuízo financeiro direto e nega distorção ao erro está errada, pois o erro também distorce as demonstrações e a fraude pode existir sem prejuízo imediato. A que limita o erro a falhas aritméticas e a fraude a licitações está errada, pois ambos têm alcance amplo. A que reparte a apuração entre controle externo e chefia imediata está errada, pois a distinção entre fraude e erro não define competência privativa de apuração."
+    },
+    {
+      "id": "8495a7ee-75b8-4c2b-a04a-8b3e90e45b37",
+      "hash": "d8252e51a1f7c6eb4d5552545e3dd8dadb98a02e145d71fec46f7dc3d90e9620",
+      "q": "A Contabilidade Aplicada ao Setor Público (CASP) adota o regime de competência para o registro das variações patrimoniais, em consonância com as Normas Brasileiras de Contabilidade Técnicas Aplicadas ao Setor Público (NBC TSP) e o Manual de Contabilidade Aplicada ao Setor Público (MCASP). Considerando a estrutura patrimonial e o reconhecimento contábil dos fatos administrativos, é correto afirmar que:",
+      "a": [
+        "os regimes orçamentário e patrimonial adotam o critério de caixa para o reconhecimento das despesas do setor público",
+        "a reavaliação de ativos imobilizados gera aumento imediato da receita orçamentária do exercício corrente",
+        "a depreciação de bens móveis afeta o resultado orçamentário do ente e enseja a anulação de empenhos já emitidos",
+        "as VPA e as VPD compõem a DVP, que evidencia o resultado patrimonial do período pelo regime de competência"
+      ],
+      "c": 3,
+      "e": "As Variações Patrimoniais Aumentativas (VPA) e Diminutivas (VPD) compõem a Demonstração das Variações Patrimoniais (DVP), que as confronta para apurar o resultado patrimonial do período sob a ótica de competência, conforme a NBC TSP e o MCASP. A que fala em reavaliação gerando receita orçamentária está errada porque a reavaliação afeta o patrimônio líquido (ajuste de avaliação patrimonial) e a ótica patrimonial, sem gerar arrecadação de receita orçamentária. A que atribui o critério de caixa às despesas nos dois regimes está errada: o regime orçamentário adota a competência para a despesa (art. 35, II, da Lei 4.320/1964) e o patrimonial adota a competência para os fatos geradores de VPD e VPA. A que liga a depreciação ao resultado orçamentário está errada, pois a depreciação é fato contábil estritamente patrimonial (VPD não orçamentária), que não transita pelo orçamento nem exige anulação de empenho."
+    },
+    {
+      "id": "b41e6b13-1835-4cdf-827d-da9701a8ac71",
+      "hash": "59d99ccae2594c63a5ba565f79612c115eb16b7940bd36654f771117a0295d73",
+      "q": "O artigo 169 da Lei nº 14.133/2021 (Nova Lei de Licitações e Contratos Administrativos) consolidou a estruturação das contratações públicas a partir do modelo de linhas de defesa, em consonância com as melhores práticas de governança e controle de riscos. Segundo o dispositivo legal supracitado,",
+      "a": [
+        "a primeira linha reúne a assessoria jurídica e o controle interno do órgão; a segunda, os servidores da governança e das compras; a terceira, o tribunal de contas",
+        "a primeira linha reúne o órgão central de controle interno; a segunda, os agentes de contratação e as autoridades da governança e das compras; a terceira, a assessoria jurídica e o tribunal de contas",
+        "a primeira linha reúne os agentes da governança e das compras e a assessoria jurídica; a segunda, o controle interno do órgão; a terceira, apenas o tribunal de contas",
+        "a primeira linha reúne servidores e autoridades da governança; a segunda, a assessoria jurídica e o controle interno; a terceira, o órgão central de controle interno e o tribunal de contas"
+      ],
+      "c": 3,
+      "e": "Conforme o art. 169 da Lei nº 14.133/2021, a primeira linha de defesa é integrada por servidores e autoridades que atuam na estrutura de governança e nos atos do processo licitatório e da execução contratual; a segunda, pelas unidades de assessoramento jurídico e de controle interno do próprio órgão ou entidade; e a terceira, pelo órgão central de controle interno da Administração e pelo tribunal de contas. A que inverte a primeira e a segunda linhas e deixa na terceira apenas o tribunal de contas está errada. A que põe o órgão central de controle interno na primeira linha, os agentes de contratação na segunda e a assessoria jurídica na terceira contraria a estrutura legal. A que reúne a assessoria jurídica à primeira linha e deixa só o tribunal de contas na terceira está errada, pois a assessoria jurídica integra a segunda linha e o órgão central de controle interno integra a terceira."
+    },
+    {
+      "id": "cd5a9189-788a-4010-aff2-f3f943e5227f",
+      "hash": "388892361dbb1eace4a1e04c72fc1a97e343ba5fbf9110d8dbe79fbb8b5f7ec0",
+      "q": "No processo de planejamento e execução orçamentária do Município, a Lei de Responsabilidade Fiscal (Lei Complementar nº 101/2000) introduziu exigências complementares às normas gerais estabelecidas na Constituição Federal de 1988 para os instrumentos orçamentários. Acerca das disposições da LRF aplicáveis ao ciclo orçamentário municipal, é correto afirmar que:",
+      "a": [
+        "a LDO disporá sobre o equilíbrio entre receitas e despesas, a limitação de empenho e o controle de custos dos programas",
+        "o PPA conterá o Anexo de Riscos Fiscais, com a avaliação dos passivos contingentes e de outros riscos às contas públicas",
+        "a LOA conterá o Anexo de Metas Fiscais, com as metas de receitas, despesas e resultado para o triênio seguinte",
+        "a LDO compreenderá apenas o orçamento fiscal dos Poderes do Município, excluídos as estatais dependentes e os fundos especiais"
+      ],
+      "c": 0,
+      "e": "Nos termos do art. 4º, I, da LRF, a LDO disporá sobre o equilíbrio entre receitas e despesas, os critérios e a forma de limitação de empenho e as normas relativas ao controle de custos e à avaliação dos resultados dos programas financiados com recursos dos orçamentos. A que atribui ao PPA o Anexo de Riscos Fiscais está errada, pois esse anexo integra o projeto da LDO (art. 4º, § 3º, da LRF). A que atribui à LOA o Anexo de Metas Fiscais também está errada, pois esse anexo integra a LDO (art. 4º, § 1º). A que restringe o alcance ao orçamento fiscal está errada, pois a LOA compreende o orçamento fiscal, o de investimento das empresas e o da seguridade social (art. 165, § 5º, CF), e a LDO estabelece as diretrizes para a elaboração de todos eles, não o conteúdo dos orçamentos."
+    },
+    {
+      "id": "1f6a47ff-3113-449c-858c-d06452a26a23",
+      "hash": "4cf6a0f4cfbbea4f8cf06860fde3e04af39c4b2d08c836e095b6c40b4cc4fc1e",
+      "q": "No âmbito da administração pública municipal, a correta segregação entre a gestão de materiais e a gestão do patrimônio público é indispensável para a transparência administrativa e o adequado controle contábil. A respeito da distinção entre essas duas funções, é correto afirmar que:",
+      "a": [
+        "a gestão de materiais responde pelo tombamento dos bens permanentes, e a gestão patrimonial, pelo estoque dos itens de consumo",
+        "o tombamento se aplica igualmente aos itens de consumo e aos bens permanentes, o que torna desnecessária a distinção entre as duas funções",
+        "a gestão de materiais cuida dos itens de consumo, e a gestão patrimonial, do registro e do tombamento dos bens permanentes",
+        "a gestão patrimonial limita-se aos bens imóveis, e a gestão de materiais abrange todos os bens móveis, de consumo ou permanentes"
+      ],
+      "c": 2,
+      "e": "A gestão de materiais tem como foco o fluxo dos bens de consumo (insumos, materiais de expediente, itens operacionais de uso corrente): compras, recebimento, armazenagem, níveis de estoque e distribuição. A gestão patrimonial trata dos bens permanentes (móveis de caráter duradouro e imóveis): tombamento, carga patrimonial, localização, conservação, inventário e eventual alienação ou baixa. A que inverte as funções, dando o tombamento dos permanentes aos materiais e o estoque de consumo ao patrimônio, está errada. A que aplica o tombamento igualmente aos itens de consumo e dispensa a distinção ignora que a diferença entre consumo e bens permanentes orienta o controle contábil (Lei nº 4.320/1964 e MCASP). A que limita o patrimônio aos imóveis e leva todos os móveis para os materiais está errada, pois os bens móveis permanentes são tombados e controlados pela gestão patrimonial."
+    },
+    {
+      "id": "2504d3ac-f23b-490d-baaa-4899b79fce2f",
+      "hash": "a052503f0503ba4ab1e49bf13b62e1ea57d5328a8530f176b2c63793b5c68746",
+      "q": "Ao término do exercício financeiro, o setor de contabilidade da Câmara Municipal elaborou o conjunto de Demonstrações Contábeis Aplicadas ao Setor Público (DCASP), encaminhando-as ao órgão de controle interno para análise e subsidiar o parecer prévio das contas. De acordo com a Lei nº 4.320/1964 e o Manual de Contabilidade Aplicada ao Setor Público (MCASP), sobre essas demonstrações, constata-se que:",
+      "a": [
+        "a Demonstração dos Fluxos de Caixa é exigida apenas das empresas públicas dependentes, dispensadas as Casas Legislativas municipais",
+        "o Balanço Financeiro demonstra a receita e a despesa orçamentárias e os recebimentos e pagamentos extraorçamentários do exercício",
+        "a DVP evidencia o resultado financeiro do exercício e é elaborada pelo regime de caixa, sem considerar fatos geradores não pagos",
+        "o Balanço Orçamentário apura o patrimônio líquido da entidade, confrontando as receitas correntes com as despesas fixadas"
+      ],
+      "c": 1,
+      "e": "Nos termos do art. 103 da Lei nº 4.320/1964 e do MCASP, o Balanço Financeiro demonstra a receita e a despesa orçamentárias, bem como os recebimentos e os pagamentos de natureza extraorçamentária, conjugados com os saldos em espécie do exercício anterior e os que se transferem para o seguinte. A que define a DVP como financeira e pelo regime de caixa está errada, pois a Demonstração das Variações Patrimoniais evidencia o resultado patrimonial pelo regime de competência. A que atribui ao Balanço Orçamentário a apuração do patrimônio líquido está errada, pois ele confronta as receitas previstas e as despesas fixadas com as realizadas, e o patrimônio líquido é evidenciado no Balanço Patrimonial. A que dispensa a Demonstração dos Fluxos de Caixa das Casas Legislativas está errada, pois a DFC é demonstração obrigatória para os órgãos e entidades que integram o orçamento fiscal e da seguridade social."
+    },
+    {
+      "id": "5207c965-5797-472e-a26e-72e9206a9812",
+      "hash": "59ce604281cdf5c2e69ad0b2cfd7597faa6d1b2f16a6a7d7bf8f5c595ccf2ce3",
+      "q": "O poder de polícia da Administração Pública Municipal manifesta-se em atos normativos, fiscalizatórios e sancionatórios destinados a condicionar e restringir o uso de bens, direitos e atividades em prol da coletividade. Ao fiscalizar o cumprimento das normas urbanísticas, de segurança e de posturas, o Município pode determinar a interdição imediata de um estabelecimento em caso de risco iminente à segurança pública. Esse atributo do poder de polícia que autoriza a Administração a executar diretamente a sua decisão, prescindindo de autorização judicial prévia, denomina-se:",
+      "a": [
+        "discricionariedade, que permite escolher a medida cabível, mas a executa somente após prévia autorização judicial",
+        "tipicidade, que exige a execução da sanção apenas depois de confirmada pelo Poder Judiciário",
+        "presunção de legitimidade, que impede o administrado de questionar o ato punitivo perante o Judiciário",
+        "autoexecutoriedade, que permite à Administração executar a sua decisão sem prévia autorização judicial"
+      ],
+      "c": 3,
+      "e": "A autoexecutoriedade é o atributo do poder de polícia que permite à Administração executar direta e imediatamente seus atos e decisões (por exemplo, a interdição cautelar de estabelecimento em risco iminente), sem necessidade de provocação prévia do Poder Judiciário, nos casos legalmente autorizados ou de urgência. A discricionariedade existe em certos atos, mas não condiciona a execução a autorização judicial e é limitada pela lei, pela razoabilidade e pela proporcionalidade. A tipicidade exige previsão legal da sanção, não confirmação judicial prévia para executá-la. A presunção de legitimidade é relativa: o ato punitivo continua sujeito ao controle jurisdicional, e o poder de polícia aplica sanções administrativas, nunca penais de privação de liberdade."
+    },
+    {
+      "id": "7dd8cc26-46da-45d4-a1e3-f79002fa1ad0",
+      "hash": "19873a4733ada5b3958ed7d188bdfe316c69f70ab4deba70fc3a065b51ef0f45",
+      "q": "A atuação da Administração Pública, inclusive dos órgãos de controle interno, deve pautar-se nos princípios expressos no caput do artigo 37 da Constituição Federal de 1988. Entre esses princípios basilares encontra-se o princípio:",
+      "a": [
+        "da eficiência, incluído no caput do art. 37 pela Lei de Responsabilidade Fiscal para mitigar riscos orçamentários",
+        "da publicidade, que impõe a divulgação irrestrita de todos os atos, vedando o sigilo mesmo em processos disciplinares",
+        "da legalidade, que permite ao administrador fazer tudo o que a lei não proíbe, como ocorre com o particular",
+        "da impessoalidade, que exige a atuação voltada ao interesse público, sem favorecimento ou perseguição pessoal"
+      ],
+      "c": 3,
+      "e": "O princípio da impessoalidade (art. 37, caput, da CF/88) estabelece que a atividade administrativa deve visar à finalidade pública, vedando favorecimentos pessoais, perseguições ou a autopromoção de autoridades e servidores, em íntima relação com a isonomia e a neutralidade. A que trata da legalidade está errada porque a Administração só pode fazer o que a lei autoriza; a regra de que se pode fazer tudo o que a lei não proíbe vale para o particular. A que trata da publicidade está errada ao vedar o sigilo em qualquer circunstância, pois a própria CF/88 prevê exceções fundamentadas na segurança da sociedade e do Estado e na intimidade. A que trata da eficiência está errada porque esse princípio foi introduzido no caput do art. 37 pela Emenda Constitucional nº 19/1998, não pela LRF, e tem alcance geral de produtividade, rendimento e economia."
+    },
+    {
+      "id": "831a71f3-d4c9-4094-bf9f-acc0199d630e",
+      "hash": "b0e24cee16871ddc245836967b8d68c7f10337e0642ee76d260cfca189d401ad",
+      "q": "A Lei de Responsabilidade Fiscal (Lei Complementar nº 101/2000), em seu artigo 18, conceitua despesa total com pessoal para fins de apuração e controle dos limites fiscais estabelecidos para cada Poder e esfera de governo. Nos termos da LRF, integram a despesa total com pessoal:",
+      "a": [
+        "os gastos com ativos e inativos, exceto os encargos sociais e as contribuições recolhidas à previdência",
+        "os gastos com ativos, inativos e pensionistas, incluídos vencimentos, vantagens e encargos sociais",
+        "os gastos com ativos e inativos, mas não com pensionistas, que são classificados como outras despesas correntes",
+        "os gastos correntes com diárias, passagens e suprimentos de fundos concedidos a servidores e parlamentares em missão"
+      ],
+      "c": 1,
+      "e": "O art. 18, caput, da LRF dispõe que despesa total com pessoal é o somatório dos gastos do ente com os ativos, os inativos e os pensionistas, relativos a mandatos eletivos, cargos, funções ou empregos, membros de Poder, com quaisquer espécies remuneratórias, tais como vencimentos e vantagens, fixas e variáveis, subsídios, proventos da aposentadoria, reformas e pensões, inclusive adicionais, gratificações, horas extras e vantagens pessoais de qualquer natureza, bem como encargos sociais e contribuições recolhidas pelo ente às entidades de previdência. A que exclui encargos sociais e contribuições previdenciárias está errada, pois eles integram o conceito. A que exclui os pensionistas está errada, pois eles são expressamente incluídos. A que traz diárias, passagens e suprimentos de fundos está errada, pois essas despesas são classificadas em outras despesas correntes e não integram a despesa de pessoal."
+    },
+    {
+      "id": "88192da5-3284-4fc5-8814-a06837c1f741",
+      "hash": "af2b5bb92f96927ad93031830349d436698e93b5bb455fe9534bc5eda162af38",
+      "q": "No controle patrimonial de uma Câmara Municipal, a gestão adequada dos bens móveis e imóveis requer a adoção de rotinas contínuas de cadastramento, tombamento, movimentação, baixa e inventário. A respeito dos procedimentos de controle patrimonial na Administração Pública, é correto afirmar que:",
+      "a": [
+        "o inventário físico apura presencialmente a existência dos bens e a confronta com os saldos contábeis",
+        "os bens dominicais dispensam tombamento e inventário periódico, por não estarem afetados a um serviço público",
+        "a alienação de bens móveis inservíveis dispensa avaliação prévia, bastando a autorização da autoridade competente",
+        "a movimentação de bens entre unidades dispensa registro patrimonial, bastando a comunicação ao novo responsável"
+      ],
+      "c": 0,
+      "e": "O inventário físico é a apuração direta e presencial da existência dos bens, que permite o confronto com os saldos contábeis e a detecção de divergências, avarias ou extravios. A que dispensa a avaliação prévia na alienação de móveis inservíveis está errada, pois a avaliação prévia é exigência legal (art. 76 da Lei 14.133/2021). A que dispensa tombamento e inventário dos bens dominicais está errada, pois todos os bens corpóreos do patrimônio da entidade devem ser inventariados, tombados e contabilizados, qualquer que seja sua classificação jurídica (art. 94 da Lei 4.320/1964). A que dispensa registro na movimentação entre unidades está errada, pois a transferência de carga exige registro patrimonial, e o dever de guarda e zelo subsiste enquanto o agente detiver a carga do bem."
+    },
+    {
+      "id": "a7ea6638-3810-49d6-9f82-73bb625f4ef3",
+      "hash": "3f1d02c332a8466b148e215c567ec69e9e3f3aeb70e0a3ade08de618dae7135e",
+      "q": "A execução da despesa orçamentária no setor público é rigorosamente disciplinada pela Lei nº 4.320/1964, constituindo objeto prioritário de fiscalização e auditoria pelo Sistema de Controle Interno. A respeito dos estágios da despesa pública orçamentária, assinale a afirmativa correta.",
+      "a": [
+        "O empenho pode exceder o limite dos créditos concedidos, desde que a autoridade justifique e abra crédito extraordinário depois.",
+        "A liquidação consiste na verificação do direito adquirido pelo credor, com base nos títulos comprobatórios do crédito.",
+        "O pagamento é o primeiro estágio da despesa e, nos serviços continuados, antecede o empenho e a liquidação.",
+        "A ordem de pagamento é o despacho exarado exclusivamente pelo controle interno, determinando o pagamento da despesa liquidada."
+      ],
+      "c": 1,
+      "e": "A liquidação da despesa consiste na verificação do direito adquirido pelo credor, tendo por base os títulos e documentos comprobatórios do respectivo crédito, e apura a origem e o objeto do que se deve pagar, a importância exata a pagar e a quem se deve pagar (art. 63 da Lei nº 4.320/1964). Quem afirma que o empenho pode exceder o crédito erra, pois o art. 59 veda empenho que exceda o limite dos créditos concedidos. Quem coloca o pagamento como primeiro estágio erra: o empenho é prévio (art. 60) e o pagamento é o último estágio, efetuado após a regular liquidação (art. 62). Quem atribui a ordem de pagamento ao controle interno erra, pois ela é o despacho exarado por autoridade competente, em regra o ordenador de despesas (art. 64)."
+    },
+    {
+      "id": "aa5dbf9d-e5b7-463b-a3f6-13a01259b4af",
+      "hash": "ecd793f56f3246eee1978f77abbd058f8ca208c6271fd2678ce1121727abcc93",
+      "q": "A Controladoria Interna de um órgão público municipal examinou a liquidação e o pagamento orçamentário da aquisição de veículos para a frota oficial, adquiridos pelo valor de compra à vista. Sob a perspectiva da Contabilidade Aplicada ao Setor Público (CASP) e da ótica patrimonial, esse evento corresponde a um:",
+      "a": [
+        "Fato contábil permutativo, pois troca disponibilidade por bem imobilizado sem alterar o patrimônio líquido.",
+        "Variação patrimonial aumentativa, pois a incorporação do bem ao ativo acresce o patrimônio líquido do ente público.",
+        "Insubsistência passiva, pois houve o cancelamento de uma obrigação registrada no passivo circulante.",
+        "Fato contábil modificativo diminutivo, pois houve saída de recursos financeiros para pagar o fornecedor."
+      ],
+      "c": 0,
+      "e": "A aquisição de um bem do ativo imobilizado (veículos) com saída de disponibilidades constitui fato contábil permutativo: troca-se um ativo financeiro por um ativo permanente de igual valor, sem alterar o patrimônio líquido no momento da aquisição. Não há variação patrimonial aumentativa, pois a incorporação do bem não acresce o patrimônio líquido. Não há variação diminutiva nem fato modificativo diminutivo, pois a saída do recurso é compensada pela entrada do bem; a diminuição virá depois, com a depreciação. Tampouco há insubsistência passiva, que é o cancelamento de uma obrigação já registrada, o que não ocorre na compra à vista."
+    },
+    {
+      "id": "ad5a507e-c8df-4411-82ec-7e77a26377a6",
+      "hash": "3f8236531db84ef22debd654166b9ab06d0a83eea8b58f192442c769b6019668",
+      "q": "Em determinada entidade do Poder Legislativo municipal, a equipe de auditoria interna realizou a análise dos registros contábeis referentes à aquisição de equipamentos de informática destinados ao plenário. Sob a ótica do Plano de Contas Aplicado ao Setor Público (PCASP) e das Normas Brasileiras de Contabilidade Técnicas Aplicadas ao Setor Público (NBC TSP), no momento da liquidação da despesa orçamentária decorrente dessa aquisição de bens permanentes, ocorre um(a):",
+      "a": [
+        "despesa orçamentária corrente, com redução líquida do patrimônio público no exercício em curso",
+        "reconhecimento de variação patrimonial diminutiva e extinção de passivo financeiro",
+        "variação patrimonial diminutiva, que independe da execução orçamentária do exercício",
+        "fato permutativo, com aumento do ativo e do passivo e sem impacto no patrimônio líquido"
+      ],
+      "c": 3,
+      "e": "A aquisição de bem permanente (ativo não circulante) com liquidação orçamentária e registro do passivo (fornecedores a pagar) é, sob o enfoque patrimonial, fato permutativo: aumenta o ativo imobilizado e aumenta o passivo circulante, sem alterar de imediato o patrimônio líquido. A que fala em despesa corrente com redução líquida do patrimônio está errada, pois a compra de bens permanentes é despesa de capital e não reduz o patrimônio líquido. A que fala em extinção de passivo está errada, pois na liquidação o passivo é reconhecido, não extinto. A que fala em variação patrimonial diminutiva está errada, pois ela decorrerá depois, da depreciação ou perda do bem, e não de sua incorporação."
+    },
+    {
+      "id": "af32e6bd-1dae-42aa-837a-675dd4250dc6",
+      "hash": "b68eeb55681d6e0c215ca4fd0d904a693684c062d4817a0c909c425f283caabb",
+      "q": "Em uma fiscalização de contratos promovida pelo órgão de controle interno da Câmara Municipal, constatou-se que a empresa contratada para a prestação de serviços de apoio administrativo abandonou injustificadamente a execução contratual, gerando prejuízos aos trabalhos legislativos. À luz das disposições da Lei nº 14.133/2021 sobre execução, inexecução e extinção dos contratos administrativos, a conduta formal e juridicamente adequada a ser adotada pela autoridade competente é:",
+      "a": [
+        "A advertência verbal e a concessão de novo prazo, sem processo administrativo, até que a contratada retome a execução",
+        "A cessão do contrato, por termo aditivo, à empresa indicada pela contratada, dispensada a habilitação do cessionário",
+        "A extinção unilateral do contrato, com processo sancionador, e a convocação dos remanescentes ou nova licitação",
+        "A rescisão amigável com a contratada, sem apuração de responsabilidade, e a contratação direta de outra empresa"
+      ],
+      "c": 2,
+      "e": "Nos termos da Lei nº 14.133/2021 (arts. 137, 138 e 155), o abandono injustificado da execução do contrato é motivo para a extinção unilateral pela Administração, com instauração de processo administrativo em contraditório e ampla defesa para aplicação das sanções legais (como multa, impedimento de licitar ou declaração de inidoneidade). Se for necessário dar continuidade, a Administração pode convocar os licitantes remanescentes na ordem de classificação ou promover nova licitação (art. 90, § 7º). A advertência sem processo está errada, pois toda sanção exige processo com contraditório e o abandono é falta grave. A cessão a empresa indicada pela contratada, sem habilitação, afronta o dever de licitar e as regras sobre cessão e subcontratação. A rescisão amigável sem apuração, seguida de contratação direta, está errada, pois a Administração deve apurar a responsabilidade e a contratação direta só cabe nas hipóteses legais."
+    },
+    {
+      "id": "c727165e-7754-424d-b8b1-6f69f9609487",
+      "hash": "afef3f6d12e00091496a939bd26a9ef79f39a92c652b7ee48b5e429941985eba",
+      "q": "Em relação às atribuições constitucionais do controle externo e do controle interno no âmbito da Administração Municipal, analise as afirmativas a seguir:\n\nI. O parecer prévio emitido pelo Tribunal de Contas competente sobre as contas anuais prestadas pelo Prefeito deixará de prevalecer por decisão de dois terços dos membros da Câmara Municipal.\nII. O controle externo da Câmara Municipal é exercido com o auxílio do Tribunal de Contas do Estado ou do Município onde houver, sendo admitida, após a promulgação da Constituição de 1988, a criação de novos Tribunais, Conselhos ou órgãos de Contas Municipais.\nIII. Os responsáveis pelo controle interno, ao tomarem conhecimento de qualquer irregularidade ou ilegalidade, dela darão ciência ao Tribunal de Contas competente, sob pena de responsabilidade solidária.\n\nEstá correto o que se afirma em:",
+      "a": [
+        "I e II, apenas.",
+        "II e III, apenas.",
+        "I e III, apenas.",
+        "I, II e III."
+      ],
+      "c": 2,
+      "e": "O item I está correto, pois reproduz a regra do art. 31, § 2º, da Constituição Federal: o parecer prévio do Tribunal de Contas sobre as contas do Prefeito só deixa de prevalecer pelo voto de dois terços dos membros da Câmara Municipal.\nO item II está incorreto, pois o art. 31, § 4º, da Constituição Federal veda a criação de novos Tribunais, Conselhos ou órgãos de Contas Municipais após a promulgação da CF/88.\nO item III está correto, conforme o art. 74, § 1º, da Constituição Federal, que impõe aos responsáveis pelo controle interno o dever de dar ciência de irregularidades ou ilegalidades ao Tribunal de Contas, sob pena de responsabilidade solidária.\nAssim, só I e III estão corretos. As opções que incluem o item II estão incorretas, e a que reúne os três itens inclui o item II."
+    },
+    {
+      "id": "d649ef9e-c9de-42dd-9987-f5105bd86177",
+      "hash": "784ca0cbb0a0dd0f30e8d57c1c2c733697c07a923a7fa0ac30a471ed486e9a1d",
+      "q": "No âmbito do controle interno de conformidade exercido sobre os contratos administrativos na Câmara Municipal, o auditor constatou vício formal insanável no procedimento licitatório que culminou na celebração de determinado contrato de prestação de serviços continuados. Em relação à nulidade dos contratos administrativos regidos pela Lei nº 14.133/2021, é correto afirmar que:",
+      "a": [
+        "a declaração de nulidade opera retroativamente e afasta qualquer dever de indenização, ainda que os serviços tenham sido prestados de boa-fé pelo contratado",
+        "a nulidade exonera a Administração de indenizar o que o contratado executou até a declaração, revertendo ao erário os pagamentos já feitos como perdas e danos presumidos",
+        "a nulidade não exonera a Administração de indenizar o que o contratado executou até a declaração, desde que não lhe seja imputável, e de responsabilizar quem deu causa",
+        "o vício formal impõe a anulação imediata do contrato, vedada a continuidade excepcional mesmo quando a paralisação do objeto cause prejuízo desproporcional ao interesse público"
+      ],
+      "c": 2,
+      "e": "O art. 149 da Lei nº 14.133/2021 estabelece que a nulidade não exonera a Administração do dever de indenizar o contratado pelo que houver executado até a data em que for declarada ou tornada eficaz, bem como por outros prejuízos regularmente comprovados, desde que não lhe seja imputável, promovendo-se a responsabilização de quem lhe deu causa. A que nega qualquer indenização, ainda que os serviços tenham sido prestados de boa-fé, e a que manda reverter os pagamentos ao erário como perdas e danos presumidos estão erradas, pois configurariam enriquecimento ilícito da Administração. A que impõe a anulação imediata e veda a continuidade excepcional está errada, pois o art. 147 exige a avaliação do interesse público e admite a continuidade do contrato quando a paralisação trouxer prejuízo desproporcional."
+    },
+    {
+      "id": "f1eeccc9-6b10-4159-941f-0eaf8d56b05a",
+      "hash": "9dd6f48a9b3605cfe2a5df57ecc58fa81d04c68477af9b75438b1f9511e0859b",
+      "q": "A Tomada de Contas Especial (TCE) é um instrumento de controle de natureza excepcional e rito próprio, instaurado pela autoridade competente para apurar responsabilidade por omissão no dever de prestar contas, ocorrência de desfalque, desvio de bens ou outra irregularidade de que resulte prejuízo ao erário. Constitui pressuposto indispensável para a regular instauração da TCE:",
+      "a": [
+        "O esgotamento das medidas administrativas internas sem ressarcimento, com os responsáveis identificados",
+        "A aprovação prévia do relatório da tomada de contas pela Mesa Diretora, ainda que haja ressarcimento do dano",
+        "O trânsito em julgado de ação civil pública de improbidade ajuizada pelo Ministério Público contra o responsável",
+        "A prévia condenação do responsável pelo Tribunal de Contas na prestação de contas ordinária do exercício"
+      ],
+      "c": 0,
+      "e": "A TCE tem natureza excepcional e subsidiária: conforme as normas gerais e a jurisprudência dos Tribunais de Contas, só deve ser instaurada após o esgotamento das medidas administrativas internas voltadas à recomposição do erário sem que se tenha obtido o ressarcimento, com os responsáveis individualizados e o dano caracterizado e quantificado. Não se exige aprovação da Mesa Diretora como pressuposto geral, nem o ressarcimento a dispensaria, pois havendo ressarcimento não há dano a apurar. Não se exige trânsito em julgado de ação civil pública, pois o processo no Tribunal de Contas é autônomo em relação à esfera judicial. Tampouco se exige condenação prévia em prestação de contas ordinária: a TCE é que apura a responsabilidade e leva ao julgamento do responsável."
+    }
+  ],
+  "inativar": []
+}

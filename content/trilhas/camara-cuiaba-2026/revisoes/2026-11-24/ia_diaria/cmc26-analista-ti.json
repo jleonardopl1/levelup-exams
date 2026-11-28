@@ -1,0 +1,111 @@
+{
+  "slug": "cmc26-analista-ti",
+  "revisadas": 8,
+  "questions": [
+    {
+      "id": "07dc2f1f-1bd7-499c-8b97-39f8ea913ce8",
+      "hash": "69f3dc9af542ce5599ce7323732d4e17b4b0017f35bb03636cb6c8c35028ade0",
+      "q": "A equipe de infraestrutura da Câmara Municipal está estruturando a política de cópias de segurança (backup) dos servidores de banco de dados e arquivos legislativos. Ao planejar a utilização de backups incrementais em conjunto com backups completos periódicos, a equipe deve considerar como desvantagem técnica típica do backup incremental o fato de que:",
+      "a": [
+        "ele consome mais tempo e espaço de armazenamento em cada execução do que um backup completo diário",
+        "ele copia tudo o que mudou desde o último backup completo e exige restaurar só o completo e o último incremental",
+        "ele obriga a refazer o backup completo antes de cada execução para manter a cadeia de cópias consistente",
+        "ele exige o backup completo inicial e todos os incrementais intermediários para uma recuperação integral"
+      ],
+      "c": 3,
+      "e": "O backup incremental armazena apenas as modificações ocorridas desde o último backup realizado (seja ele completo ou incremental). Por essa razão, sua execução diária é rápida e consome pouco espaço, mas o processo de restauração total é mais demorado e vulnerável, pois depende obrigatoriamente do último backup completo somado a todos os backups incrementais intermediários da cadeia.\n- Dizer que consome mais tempo e espaço por execução que um backup completo está incorreto: o incremental é justamente mais rápido e ocupa bem menos espaço.\n- Copiar tudo o que mudou desde o último backup completo e restaurar só o completo e o último incremental descreve o backup diferencial, não o incremental.\n- O incremental não exige refazer o backup completo antes de cada execução; o completo é feito periodicamente e os incrementais registram as mudanças subsequentes."
+    },
+    {
+      "id": "5e805940-435a-41ea-a07d-abc96271a3b3",
+      "hash": "5dd4cf421d9d75645c934568921b5a05990c918ee05776e430785f9a7bed894d",
+      "q": "Em uma infraestrutura de tecnologia da informação corporativa, a correta operação dos serviços de rede é essencial para a integridade dos registros de log e para a supervisão contínua de roteadores, switches e servidores. Os protocolos NTP (Network Time Protocol) e SNMP (Simple Network Management Protocol) são utilizados, respectivamente, para as seguintes finalidades:",
+      "a": [
+        "Resolução de nomes de domínio e transferência segura de arquivos em lote.",
+        "Monitoramento e gerenciamento de dispositivos de rede e sincronização de relógios de equipamentos.",
+        "Atribuição dinâmica de endereços IP e roteamento dinâmico em redes internas.",
+        "Sincronização de relógios e monitoramento e gerenciamento de dispositivos de rede."
+      ],
+      "c": 3,
+      "e": "O NTP (Network Time Protocol) sincroniza os relógios de computadores e dispositivos em redes de dados com base em fontes de tempo confiáveis (servidores stratum). O SNMP (Simple Network Management Protocol) é usado para monitorar, consultar métricas e gerenciar dispositivos de rede (roteadores, switches, servidores).\n- Monitoramento e gerenciamento seguidos de sincronização de relógios inverte a ordem: como o enunciado pede 'respectivamente', o NTP é quem sincroniza relógios e o SNMP quem monitora.\n- Resolução de nomes e transferência segura de arquivos remetem a DNS e SFTP/FTPS.\n- Atribuição dinâmica de endereços IP e roteamento dinâmico remetem a DHCP e a protocolos como OSPF/BGP."
+    },
+    {
+      "id": "63dfb448-ae11-4be8-ac41-df31f2a05820",
+      "hash": "2544e4631abb8714acea76d45e4c1a78573256a13a7af8df229983937d25acee",
+      "q": "Um cidadão protocolou na Ouvidoria de uma Casa Legislativa um pedido de acesso a documentos orçamentários com base na Lei de Acesso à Informação (Lei nº 12.527/2011). Não sendo possível a concessão de acesso imediato, a lei estabelece que o órgão ou entidade pública deverá enviar a resposta em prazo:",
+      "a": [
+        "não superior a 30 dias, prorrogável por igual período mediante justificativa expressa.",
+        "não superior a 10 dias, prorrogável por mais 10 dias mediante justificativa expressa.",
+        "de 15 dias úteis, improrrogável, salvo decisão da autoridade máxima do órgão.",
+        "não superior a 20 dias, prorrogável por mais 10 dias com justificativa expressa."
+      ],
+      "c": 3,
+      "e": "Conforme o art. 11, §§ 1º e 2º, da Lei nº 12.527/2011 (LAI), não sendo possível o acesso imediato, o órgão ou entidade deve apresentar a informação ou justificativa em prazo não superior a 20 (vinte) dias, admitida prorrogação por mais 10 (dez) dias mediante justificativa expressa, da qual será dada ciência ao requerente.\n- 30 dias prorrogáveis por igual período não correspondem à lei: o prazo é de 20 dias, com prorrogação de 10.\n- 10 dias prorrogáveis por mais 10 também erram o prazo: o inicial é de até 20 dias.\n- A lei não prevê prazo de 15 dias úteis improrrogável; admite-se prorrogação por 10 dias, mediante justificativa expressa."
+    },
+    {
+      "id": "7cd3a45f-12fa-4300-922a-1c677033d970",
+      "hash": "c431801c8fe8b8d8e1212e90f289077c1d8859370188f785dc4c6f12cde02057",
+      "q": "A Lei Geral de Proteção de Dados Pessoais (LGPD – Lei nº 13.709/2018) estabelece diretrizes e normas gerais sobre o tratamento de dados pessoais, inclusive nos meios digitais, aplicando-se também às pessoas jurídicas de direito público. A respeito do tratamento de dados pessoais pelo Poder Público, segundo a referida lei, é correto afirmar que:",
+      "a": [
+        "o término do tratamento ocorre apenas por requerimento do titular, após decisão judicial que o autorize, sem outras hipóteses",
+        "o tratamento pelos órgãos públicos dispensa os princípios da finalidade e da necessidade, bastando autorização da chefia do órgão",
+        "o tratamento de dados pessoais sensíveis pelo Poder Público é vedado, ainda que para executar políticas públicas previstas em lei",
+        "o tratamento pelo Poder Público deve atender à finalidade pública e ao interesse público, para executar suas competências"
+      ],
+      "c": 3,
+      "e": "A alternativa correta reproduz a essência do caput do art. 23 da Lei nº 13.709/2018 (LGPD): o tratamento por pessoas jurídicas de direito público deve atender à finalidade pública, na persecução do interesse público, com o objetivo de executar as competências legais ou cumprir as atribuições legais do serviço público.\n- O término do tratamento não depende só de requerimento do titular nem de decisão judicial: o art. 15 prevê várias hipóteses (ex.: alcance da finalidade, fim do período de tratamento).\n- O Poder Público não está dispensado dos princípios gerais do art. 6º, como finalidade e necessidade; autorização da chefia não os substitui.\n- O tratamento de dados sensíveis pelo Poder Público não é vedado: o art. 11, II, 'b', o permite para a execução de políticas públicas previstas em leis e regulamentos."
+    },
+    {
+      "id": "98f2582f-48e2-468b-836c-9573e006417e",
+      "hash": "f97dfb62b65d23a2eb29f6843c502737c99cd20f3052063fbc1cdb5b84fbb915",
+      "q": "No modelo de referência OSI (Open Systems Interconnection) da ISO, as funções de comunicação em rede são divididas em sete camadas hierárquicas. A camada responsável por transformar um canal de transmissão de bits brutos em uma linha que pareça livre de erros de transmissão não detectados para a camada superior, organizando os dados em quadros (frames) e controlando o acesso ao meio físico, é a camada de:",
+      "a": [
+        "Rede (Camada 3), que faz o roteamento dos pacotes e o endereçamento lógico entre redes distintas interligadas.",
+        "Enlace de Dados (Camada 2), que delimita os quadros, detecta erros e controla o acesso ao meio.",
+        "Transporte (Camada 4), que segmenta os dados e garante a entrega confiável entre os processos.",
+        "Física (Camada 1), que define níveis de sinal e conectores e agrupa os bits em quadros de dados."
+      ],
+      "c": 1,
+      "e": "A camada de Enlace de Dados (Camada 2 do OSI) agrupa os bits em quadros (framing), trata erros de transmissão no enlace, controla o fluxo entre nós adjacentes e gerencia o acesso ao meio (endereçamento MAC).\n- Rede (3) cuida do roteamento de pacotes e do endereçamento lógico entre redes, não do enquadramento nem do acesso ao meio.\n- Transporte (4) segmenta os dados e cuida da entrega fim a fim entre processos, não da delimitação de quadros no enlace.\n- Física (1) trata apenas da transmissão de bits brutos, com sinais e conectores; o agrupamento em quadros é função da camada de Enlace."
+    },
+    {
+      "id": "b0a5927b-3d83-4695-9e3a-f233ba385256",
+      "hash": "e8566d215f8ea9e360df3b114495dbcf6606732096d87ebd5eb7518746db95db",
+      "q": "O gerenciamento de memória em sistemas operacionais modernos (como distribuições Linux e Microsoft Windows) utiliza o conceito de memória virtual paginada. A respeito do funcionamento da paginação e de seus componentes, é correto afirmar que:",
+      "a": [
+        "a paginação elimina a fragmentação interna, pois as páginas têm tamanho variável e se ajustam a cada processo",
+        "o TLB é uma cache da MMU que guarda as últimas páginas lidas do disco, evitando novo acesso à memória secundária",
+        "a tabela de páginas mapeia páginas virtuais em molduras físicas, e o page fault indica página fora da memória principal",
+        "a fragmentação externa é o principal problema da paginação pura e se resolve com a alocação contígua em partições variáveis"
+      ],
+      "c": 2,
+      "e": "Na memória virtual por paginação, o espaço de endereçamento virtual do processo é dividido em páginas de tamanho fixo e a memória física (RAM) em molduras de página (page frames). A tabela de páginas mapeia endereços virtuais em físicos. Quando a página acessada não está na RAM (bit de presença desmarcado), ocorre um page fault e o sistema operacional carrega a página da área de troca/disco.\n- A paginação não elimina a fragmentação interna: as páginas têm tamanho fixo e a última página do processo pode ficar parcialmente vazia.\n- O TLB é uma cache da MMU que guarda traduções recentes de endereços virtuais para físicos, não páginas lidas do disco.\n- A paginação gera fragmentação interna, não externa, e não depende de alocação contígua em partições variáveis."
+    },
+    {
+      "id": "c1781fd3-8646-45e6-aae3-68b97d7efedc",
+      "hash": "c7c477922d6320696c76853c080f41c944e014280efdd1956e002c99f8862e05",
+      "q": "Em segurança da informação, a Infraestrutura de Chaves Públicas (ICP/PKI) viabiliza a emissão de certificados digitais no padrão X.509, garantindo autenticidade, integridade e não repúdio a documentos eletrônicos e sessões de comunicação segura (como no TLS/HTTPS). Sobre a estrutura e o funcionamento de uma ICP, é correto afirmar que:",
+      "a": [
+        "a ICP usa criptografia simétrica, em que titular e AC compartilham uma chave secreta para assinar certificados",
+        "o certificado identifica o titular pela chave privada, publicada nele para que terceiros validem as assinaturas",
+        "a AC Raiz assina o próprio certificado e certifica ACs intermediárias, o que permite validar a cadeia",
+        "a AC emite certificados de validade indeterminada, e a consulta à LCR ou ao OCSP serve apenas para auditoria"
+      ],
+      "c": 2,
+      "e": "Uma ICP se baseia em uma hierarquia de confiança: a AC Raiz possui certificado autoassinado e certifica as ACs intermediárias, que emitem os certificados dos usuários finais. Validar um certificado exige verificar a cadeia de certificação até uma AC Raiz confiável.\n- A ICP baseia-se em criptografia assimétrica (par de chaves pública e privada), não em uma chave secreta simétrica compartilhada.\n- A chave privada é confidencial e nunca é publicada no certificado; o certificado contém a chave pública do titular.\n- Certificados têm prazo de validade determinado e podem ser revogados antes do vencimento; LCR (CRL) e OCSP servem justamente para verificar a revogação, não só para auditoria."
+    },
+    {
+      "id": "e52bffea-d3fb-4af7-9ab7-a44193f2d0ed",
+      "hash": "6f1c0757150c93de68db30061e05485f9740c4844f052d44ed4da43e504c6b51",
+      "q": "A infraestrutura de Tecnologia da Informação da Câmara Municipal sofreu um ataque distribuído de negação de serviço (DDoS) que sobrecarregou os enlaces de rede e indisponibilizou o portal eletrônico institucional durante a transmissão de uma sessão plenária. Do ponto de vista dos pilares fundamentais da Segurança da Informação, o pilar que foi direta e imediatamente comprometido por esse tipo de incidente é a:",
+      "a": [
+        "Confidencialidade, que impede o acesso de pessoas não autorizadas às informações sigilosas.",
+        "Integridade, que assegura que a informação não seja alterada de forma indevida.",
+        "Disponibilidade, que garante o acesso aos serviços por parte de usuários legítimos.",
+        "Autenticidade, que garante a identidade de quem acessa e a origem da informação."
+      ],
+      "c": 2,
+      "e": "O pilar da Disponibilidade garante que sistemas e dados estejam acessíveis e utilizáveis quando demandados por usuários autorizados. Ataques DoS/DDoS esgotam recursos de hardware ou largura de banda, impedindo o acesso legítimo.\n- Confidencialidade não foi o pilar atingido: o ataque não expôs dados sigilosos a terceiros.\n- Integridade não foi o pilar atingido: o conteúdo das informações não foi adulterado nem corrompido.\n- Autenticidade, que trata da identidade de quem acessa e da origem da informação, não foi comprometida: o ataque não falsificou identidades, apenas sobrecarregou o serviço."
+    }
+  ],
+  "inativar": []
+}

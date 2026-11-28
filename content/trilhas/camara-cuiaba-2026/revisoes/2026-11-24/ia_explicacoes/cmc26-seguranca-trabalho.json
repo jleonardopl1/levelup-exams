@@ -1,0 +1,60 @@
+{
+  "slug": "cmc26-seguranca-trabalho",
+  "questions": [
+    {
+      "id": "27041fee-960f-46b8-b935-f1f0c79149ed",
+      "hash": "108956e87010a21c207d9aee45ea30657fe5143d9bbb2b4b02a741ba4056dc16",
+      "e": "A constatação de grave e iminente risco à integridade dos trabalhadores e de terceiros impõe a paralisação imediata do serviço ou da frente de trabalho (poder de polícia e prerrogativas da fiscalização, segundo a Lei nº 14.133/2021 e a NR-1), com registro formal da ocorrência e determinação de regularização pela contratada para a retomada segura. Manter o serviço parado até a sanção final do Tribunal de Contas erra, pois não cabe esperar essa decisão para retomar os trabalhos depois da regularização técnica. A rescisão unilateral imediata erra, pois penalidades como a rescisão exigem processo administrativo com contraditório e ampla defesa (art. 158 da Lei nº 14.133/2021). A substituição dos operadores por servidores efetivos erra, pois a Administração não pode assumir com mão de obra própria o serviço pactuado com terceiros, sob pena de usurpação de funções e responsabilização direta."
+    },
+    {
+      "id": "3ec3a7cb-eef2-4b62-a7bb-33b39c059fef",
+      "hash": "2aae7ede3e26eca69231550a56894c1c12dffac79beb24ccc26b3be0f18219ae",
+      "e": "Conforme o item 17.3.2 da NR-17, a organização deve realizar a Análise Ergonômica do Trabalho (AET) quando for observada necessidade de avaliação mais aprofundada a partir da Avaliação Ergonômica Preliminar (AEP), quando houver inadequação ou insuficiência das ações adotadas, quando sugerida pelo acompanhamento de saúde no âmbito do PCMSO ou quando indicada em investigações de acidentes e doenças relacionadas ao trabalho. Por isso erra a tese de que a AET é obrigatória para todos os postos, independentemente da AEP ou de queixas, pois ela só é exigida em hipóteses específicas. Erra também a de que a AEP substitui em definitivo a AET, pois a AEP é a etapa preliminar. E erra a que dispensa a AET mesmo quando a AEP indica a necessidade de aprofundar, pois nesse caso ela é obrigatória."
+    },
+    {
+      "id": "3f5f2a0c-4eb8-4430-a8e6-6abf0e78a5fa",
+      "hash": "55ee9368b47d6398839c0da932956824d5e1b649300c95926e952f759ad9c2bd",
+      "e": "Segundo o item 5.5.1 da NR-5, o empregador deve convocar eleições para a nova gestão da CIPA com antecedência mínima de 60 dias antes do término do mandato em curso. A tese de que a empresa pode reduzir unilateralmente o número de representantes por queda de acidentes erra, pois o dimensionamento segue o Quadro I da NR-5, conforme o número de empregados e o grau de risco, sendo vedada a redução arbitrária. A que veda a participação em vistorias da fiscalização erra, pois a CIPA participa das vistorias e inspeções e acompanha a fiscalização do trabalho. A que fixa mandato de dois anos erra, pois o mandato dura 1 ano, permitida uma reeleição (item 5.4.3)."
+    },
+    {
+      "id": "4913f45c-99e8-42e0-aac3-0ced4015efbb",
+      "hash": "64fb122c73c1f6845cbbc1475cf6b993d265e58666cefff038d30eb786588c7c",
+      "e": "Conforme o art. 41 da CLT, o empregador deve registrar seus trabalhadores em livros, fichas ou sistema eletrônico, com a qualificação civil ou profissional de cada um, os dados da admissão, a duração e efetividade do trabalho, férias, acidentes e demais circunstâncias que interessem à proteção do trabalhador. A tese de que bastam 30 dias úteis para anotar a CTPS erra, pois o prazo é de até 5 dias úteis da admissão (art. 29 da CLT). A de que só homens acima de 21 anos podem trabalhar sem anotação prévia é absurda e inconstitucional. A de que a falta de registro não gera autuação se houve fornecimento de EPIs erra, pois a falta de registro é infração autônoma (art. 47 da CLT)."
+    },
+    {
+      "id": "54fa109b-f793-4ea3-ba1d-f59fd5b35621",
+      "hash": "d9065c711513502ce69548a1c1f862cfcfab58eaf1ac60c5fc4b8572639734a9",
+      "e": "O Anexo nº 1 da NR-15 adota a taxa de duplicação de dose q = 5 (compensação de 5 dB), com limite de 85 dBA para a exposição máxima de 8 horas diárias. A cada aumento de 5 dB o tempo permissível cai pela metade: 85 dBA = 8 h; 90 dBA = 4 h; 95 dBA = 2 h. A tese de insalubridade de grau máximo por ruído erra, pois ruído gera apenas adicional de grau médio (20%). A de limite de 85 dBA para ruído de impacto erra, pois o Anexo 2 fixa 120 dBC com resposta rápida ou 130 dB em circuito linear de pico. A que exige medição obrigatória na curva de ponderação C com resposta lenta erra, pois para ruído contínuo ou intermitente a NR-15 prescreve o circuito de compensação A e resposta lenta (slow)."
+    },
+    {
+      "id": "8a9dc25a-f887-488a-a3fd-a2f3fdde7b14",
+      "hash": "e96e8e25d641701ca0dec4a7b9a9a9e9170e8d163a713595242e0a2262aebfab",
+      "e": "Segundo as normas técnicas (como a ABNT NBR 12693), a Classe A é o fogo em materiais combustíveis sólidos comuns que deixam resíduos (cinzas e brasas), como papel, madeira e tecidos; a Classe B é o fogo em líquidos e gases inflamáveis ou combustíveis, além de graxas; e a Classe C envolve equipamentos e materiais elétricos energizados. Por isso, o conjunto que combina essas três definições está correto. Os demais erram ao trocar as classes: um põe equipamentos elétricos energizados na A e líquidos na C, outro mistura líquidos e óleos na A, e dois colocam metais combustíveis da classe D nas classes A ou B."
+    },
+    {
+      "id": "9a04c25e-9125-4899-b65d-1cf4ec6c6ead",
+      "hash": "a92d35ea1f90d952d21d39d4c3e42efc73d9e0f6a1723c04d8eb8d634a7b94b5",
+      "e": "Nos termos do art. 158, parágrafo único, da CLT, constitui ato faltoso do empregado a recusa injustificada à observância das instruções do empregador em ordens de serviço de SST e ao uso dos EPIs fornecidos pela empresa, o que admite punição disciplinar. A tese de que o empregador fica dispensado de fornecer EPI se o trabalhador preferir trabalhar desprotegido erra, pois o fornecimento do EPI adequado é dever indelegável e irrenunciável. A de que a recusa só é falta se houver lesão comprovada erra, pois a falta é formal e comportamental, sem exigir acidente ou dano. A de que a atuação na CIPA ou no sindicato dá imunidade contra sanções erra, pois o mandato não confere imunidade contra o descumprimento de normas de ordem pública e segurança."
+    },
+    {
+      "id": "bc4fb1cb-0189-496b-b4cb-304b6e6b01ba",
+      "hash": "aca826e2033bed3338c2c683c078c8cf7de4b95d96f283eb284aa1929c1d6cce",
+      "e": "A elaboração e a execução do Plano de Gerenciamento de Resíduos da Construção Civil (PGRCC), com foco na não geração, redução, reutilização e reciclagem, refletem a ordem de prioridade da Lei nº 12.305/2010 (Política Nacional de Resíduos Sólidos) e as diretrizes da Resolução CONAMA nº 307/2002. Enviar todos os resíduos a aterros sanitários comuns erra, pois os resíduos da construção civil têm destinações específicas e não devem sobrecarregar aterros de lixo doméstico. A incineração a céu aberto de entulho erra, por ser prática vedada e tipificada como crime ambiental. A compostagem anaeróbica sem tratamento de efluentes erra, por ser inviável tecnicamente e ilegal para resíduos mistos de obras."
+    },
+    {
+      "id": "d30f7754-ae17-4755-bcef-ae9a12cbcabf",
+      "hash": "7af5a0deeea45944f6b186fda404027c08f4a03796542f69cd34e21ce84bd93d",
+      "e": "O Anexo nº 1 da NR-15 estipula limite de tolerância de 85 dBA para ruído contínuo ou intermitente na jornada de 8 horas, com fator de dobra q = 5 dB (85 dB para 8 h; 90 dB para 4 h; 95 dB para 2 h). A que prevê dosimetria com compensação C e resposta rápida erra, pois para ruído contínuo ou intermitente usa-se a curva A e resposta lenta (slow). A que fixa o nível de ação em 85 dBA erra, pois o nível de ação, nos preceitos de higiene e PGR, equivale à metade da dose, ou 80 dBA para q = 5, e o adicional de insalubridade só é devido se ultrapassado o limite de tolerância. A que permite ruído contínuo acima de 115 dBA por 15 minutos com protetor erra, pois acima de 115 dBA sem proteção adequada há risco grave e iminente, e a norma não prevê essa exposição."
+    },
+    {
+      "id": "d9613763-52e9-4f6d-b7ee-d6621d1f27dd",
+      "hash": "abf99372d66d0c4a5287286dd5a532594f768b77105a61f444b5fb1eefe081a4",
+      "e": "A Resolução CONAMA nº 307/2002 estabelece que os geradores de resíduos da construção civil respondem pelo seu gerenciamento e pela destinação a áreas licenciadas pelo órgão ambiental (triagem, transbordo, usinas de reciclagem ou aterros de resíduos da construção civil), e essas comprovações devem compor os relatórios de fiscalização. A tese de que a ART ou RRT dispensa o plano de gerenciamento de resíduos erra, pois o registro de responsabilidade técnica não isenta a elaboração e o cumprimento do plano. A que classifica gesso e amianto como Classe A e admite reutilizá-los no canteiro erra, pois o gesso é Classe B e o amianto é Classe D (perigoso, com reutilização vedada). A que atribui o transporte e a disposição final privativamente à prefeitura erra, pois o gerador é responsável pelo transporte e pela destinação final ambientalmente adequada."
+    },
+    {
+      "id": "e24ad345-cf56-4a87-9b1c-f2563a9c3df4",
+      "hash": "87e70b0ba7b9e47010085ea5075ea1ca2b05e5acc8d6619c6d1e3d858a689254",
+      "e": "O item 7.5.6 da NR-7 define o rol de exames médicos ocupacionais obrigatórios: admissional, periódico, de retorno ao trabalho, de mudança de riscos ocupacionais e demissional. A tese de que a responsabilidade pelo PCMSO é do empregado erra, pois ela cabe ao empregador (item 7.3.1), inclusive com custeio integral de todos os procedimentos e exames. A que dispensa a via do ASO para o empregado erra, pois a primeira via deve ser entregue ao trabalhador (item 7.5.19.1). A que manda fazer o exame de mudança de riscos em até trinta dias após a alteração erra, pois ele deve ser realizado antes da data da mudança (item 7.5.12)."
+    }
+  ]
+}

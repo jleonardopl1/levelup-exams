@@ -1,0 +1,20 @@
+{
+  "slug": "cmc26-sonorizacao",
+  "questions": [
+    {
+      "id": "27f70034-311a-418a-abf3-3a4576d08ea8",
+      "hash": "781cca7f012b6e92b17bfa548191ab142d165f4af84df73130a7c014296d6cf1",
+      "e": "Fixar e sinalizar o cabeamento em áreas de passagem de pedestres e oradores, com canaletas ou passa-cabos emborrachados, é medida de prevenção de acidentes (evita tropeços, quedas e desligamento acidental de equipamentos), em consonância com as normas de segurança do trabalho, como a NR-10. Cortar ou dobrar o pino de aterramento dos plugues erra porque expõe operadores e parlamentares a choques elétricos graves em caso de fuga de corrente para a carcaça. Dividir o circuito com os motores do ar-condicionado erra porque cargas indutivas pesadas induzem ruídos, picos de tensão e instabilidade perigosa. Usar condutores sem isolamento íntegro erra porque oferece risco iminente de curto-circuito e choque elétrico."
+    },
+    {
+      "id": "a1dbd1a4-5276-4f67-a064-b95ee0b7c3ef",
+      "hash": "efd4644930c25097188e3ea9bbcb283cea80b63e3aa37165a398e77d021d9d87",
+      "e": "Para arquivamento oficial e documentação institucional de sessões e audiências públicas, a recomendação técnica arquivística e de engenharia de áudio (como as diretrizes da IASA) é usar formatos lineares não comprimidos (PCM), tipicamente em arquivos WAV (ou BWF), com amostragem de pelo menos 44,1 kHz ou 48 kHz e profundidade de 16 ou 24 bits. O MP3 com perdas erra porque descarta dados de áudio por algoritmos psicoacústicos, sendo inadequado para a cópia mestre. O MIDI erra porque é um protocolo de eventos e comandos de instrumentos musicais, que não grava áudio real de voz. O WMA a 64 kbps erra porque baixa taxa de bits e compressão com perdas degradam a fidelidade e contrariam os princípios de preservação documental."
+    },
+    {
+      "id": "b287e9c6-151a-4715-b5d9-fa9ae2c1ac46",
+      "hash": "ab9d97450362460528d115d103a31fb2057554e799a29d58cf28cd5c72f273ce",
+      "e": "A transmissão ao vivo de eventos legislativos exige controle de inteligibilidade: o filtro passa-alta remove ruídos mecânicos e subgraves indesejados, e compressores/limitadores controlam a faixa dinâmica das falas (de sussurros a discursos exaltados), evitando clipping e mantendo o nível compatível com as normas de loudness (LUFS/LKFS). Manter o sinal colado em 0 dBFS erra porque gera alto risco de intersample peaks e distorção severa por clipping digital. Enviar o sinal bruto, sem dinâmica nem equalização, erra porque vozes em plenário exigem tratamento para manter a clareza. Derivar o áudio da saída de amplificação de potência das caixas de retorno erra porque o sinal de transmissão é colhido em nível de linha, por barramentos auxiliares ou saídas matriciais da mesa, e nunca da saída de potência, que danificaria as interfaces de transmissão."
+    }
+  ]
+}

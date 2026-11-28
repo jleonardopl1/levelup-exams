@@ -1,0 +1,215 @@
+{
+  "slug": "cmc26-contador",
+  "revisadas": 16,
+  "questions": [
+    {
+      "id": "00ef219d-80ff-4473-8d8e-00aa0e7bcee2",
+      "hash": "f079115ab1f9e705a0bf1bc5c45be608378b8fa1533f5094230deef0d8423cca",
+      "q": "Determinado Município aprovou em sua Lei Orçamentária Anual dotação para conceder um empréstimo pecuniário a uma de suas empresas estatais dependentes, com prazo de resgate superior a 24 meses e com incidência de encargos financeiros. De acordo com a Lei Federal nº 4.320/1964 e o MCASP, a concessão desse empréstimo orçamentário classifica-se economicamente como:",
+      "a": [
+        "despesa extraorçamentária, sem passagem pela LOA, registrada apenas no Balanço Financeiro e sem efeito no patrimônio do Município",
+        "despesa corrente, no grupo de outras despesas correntes, reconhecida como VPD que reduz o patrimônio líquido no ato da concessão",
+        "despesa de capital, no grupo de amortização da dívida, reconhecida como VPD que reduz o patrimônio líquido no ato da concessão",
+        "despesa de capital, no grupo de inversões financeiras, e fato permutativo no patrimônio, sem redução do patrimônio líquido"
+      ],
+      "c": 3,
+      "e": "A concessão de empréstimos pela administração pública é Despesa de Capital, no Grupo de Natureza de Despesa (GND) 5 – Inversões Financeiras (arts. 12 e 13 da Lei 4.320/1964 e classificação por natureza de despesa do MCASP). Patrimonialmente é fato permutativo: debita-se Empréstimos Concedidos (ativo não circulante, realizável a longo prazo) e credita-se Caixa e Equivalentes de Caixa, sem VPD e sem redução do patrimônio líquido. Amortização da dívida é GND 6 e se refere a passivo da própria entidade, não a empréstimo concedido. Despesa corrente com VPD está errada porque o valor concedido vira direito a receber, e não consumo de recursos. Despesa extraorçamentária está errada porque houve dotação aprovada na LOA; a despesa é orçamentária e passa pelos sistemas orçamentário e patrimonial."
+    },
+    {
+      "id": "03d05339-d87e-4e09-9b80-a332527aaccf",
+      "hash": "9bfe62db4e92d5ef4f0cbbacb318cb0b15ef156ae62b68f370595e90e2046478",
+      "q": "Os bens públicos compõem o patrimônio das entidades estatais e são classificados pelo Código Civil (art. 99) em bens de uso comum do povo, bens de uso especial e bens dominicais. Sob o prisma das normas de Direito Financeiro, do Código Civil e das regras contábeis do MCASP/NBC TSP, assinale a afirmativa correta a respeito da gestão e do regime jurídico dos bens públicos municipais.",
+      "a": [
+        "Os bens dominicais podem ser alienados, desde que haja interesse público, avaliação prévia e, no caso de imóveis, autorização legislativa.",
+        "Os bens de uso especial e os dominicais podem ser adquiridos por usucapião quando ficam sem destinação formal por mais de dez anos.",
+        "A alienação de bens imóveis municipais dispensa autorização legislativa e avaliação prévia, exigindo apenas licitação na modalidade leilão.",
+        "Os bens de uso comum do povo, como vias públicas e pontes, não integram o ativo do Município e dispensam controle contábil."
+      ],
+      "c": 0,
+      "e": "Bens dominicais são o patrimônio disponível do ente, sem afetação a serviço ou uso coletivo; por isso são alienáveis, cumpridos os requisitos da Lei 14.133/2021 e da legislação municipal: interesse público, avaliação prévia, licitação e, para imóveis, autorização legislativa. Usucapião: os bens públicos, de qualquer categoria e por qualquer tempo de desocupação, não são usucapíveis (CF, arts. 183, § 3º, e 191, parágrafo único; Código Civil, art. 102). Alienação sem autorização legislativa e sem avaliação prévia viola a lei de licitações e os princípios da administração; o leilão, sozinho, não supre esses requisitos. Bens de uso comum, como vias e pontes, que atendam aos critérios de reconhecimento (controle, potencial de serviços e mensuração confiável) devem ser registrados no ativo imobilizado segundo a NBC TSP 07 e o MCASP, com controle contábil."
+    },
+    {
+      "id": "062faf09-c317-4720-82f5-f316b9e6072e",
+      "hash": "509c8dc9648a99a1fa4b22725ec66f280a40b05324bb8ce869ae9eeffee5ca53",
+      "q": "A Lei Complementar nº 101/2000 (Lei de Responsabilidade Fiscal) instituiu instrumentos essenciais de transparência da gestão fiscal: o Relatório Resumido da Execução Orçamentária (RREO) e o Relatório de Gestão Fiscal (RGF). Acerca da periodicidade, abrangência e efeitos desses relatórios no âmbito da administração pública municipal, assinale a afirmativa correta.",
+      "a": [
+        "A omissão na publicação do Relatório de Gestão Fiscal no prazo legal não impede o Município de receber transferências voluntárias nem de contratar operações de crédito.",
+        "O RREO é publicado até trinta dias após o encerramento de cada bimestre, e o RGF, até trinta dias após o fim de cada quadrimestre ou, quando facultado, semestre.",
+        "O RREO é publicado até quarenta e cinco dias após cada bimestre, e o RGF, até sessenta dias após cada semestre, sempre apenas pelo Poder Executivo.",
+        "O RREO é emitido por todos os Poderes a cada quadrimestre, e o RGF, apenas pelo Poder Executivo, ao final de cada mês, sem prazo para publicação."
+      ],
+      "c": 1,
+      "e": "Pelo art. 52 da LRF, o RREO é publicado pelo Poder Executivo até trinta dias após o encerramento de cada bimestre. O RGF (arts. 54 e 55) é emitido pelos titulares dos Poderes e órgãos ao final de cada quadrimestre, ou de cada semestre nos Municípios que atendam ao critério populacional do art. 63, e publicado até trinta dias após o fim do período. Prazos de quarenta e cinco ou sessenta dias, e RGF sempre semestral e só do Executivo, não existem na lei. Trocar os papéis (RREO de todos os Poderes a cada quadrimestre; RGF só do Executivo, mensal e sem prazo) inverte as regras: o RREO é do Executivo e bimestral; o RGF é de todos os Poderes e quadrimestral ou semestral, com prazo. Por fim, a omissão na publicação sujeita o ente à sanção do art. 51, § 2º (aplicável pelo art. 55, § 3º): não receber transferências voluntárias nem contratar operações de crédito, salvo refinanciamento da dívida mobiliária."
+    },
+    {
+      "id": "4e1b94c9-8d62-403c-86a1-8845e774dbe4",
+      "hash": "901442b9a0cb8bab43de74096ab860071e6169745ae89bcb24640bd4b5e3aff4",
+      "q": "O suprimento de fundos é uma modalidade excepcional de realização de despesa orçamentária que consiste na entrega de numerário a servidor, precedida de empenho e liquidação na dotação própria. Conforme a Lei Federal nº 4.320/1964 e a legislação correlata, a concessão de suprimento de fundos é admitida exclusivamente para:",
+      "a": [
+        "despesas de capital de grande vulto, como aquisição de imóveis e construção de sedes administrativas, que exijam execução imediata",
+        "despesas sigilosas, despesas miúdas de pronto pagamento e viagens ou serviços especiais que exijam pronto pagamento em dinheiro",
+        "despesas rotineiras de pessoal e encargos sociais, quando o limite prudencial previsto na LRF tiver sido ultrapassado no período",
+        "despesas de exercícios anteriores cuja prescrição tenha sido interrompida, desde que haja reconhecimento formal da dívida pelo ordenador"
+      ],
+      "c": 1,
+      "e": "O art. 68 da Lei 4.320/1964 define o regime de adiantamento como entrega de numerário a servidor, sempre precedida de empenho na dotação própria, aplicável a despesas expressamente definidas em lei. O art. 45 do Decreto 93.872/1986 admite o suprimento de fundos em casos excepcionais: despesas de caráter sigiloso, despesas miúdas de pronto pagamento e viagens ou serviços especiais que exijam pronto pagamento em espécie. Despesas de capital de grande vulto, folha de pessoal e encargos, e despesas de exercícios anteriores (DEA) seguem o rito ordinário de licitação, empenho, liquidação e pagamento; a situação da LRF ou o reconhecimento da dívida não criam hipótese de suprimento."
+    },
+    {
+      "id": "67cc9ae7-3400-4e33-baf0-401243cb662b",
+      "hash": "6e48d876b11199568329a5c9c77212e22196acb6b0c06c9a67d4a220bcb58cdf",
+      "q": "No âmbito das finanças públicas municipais e à luz do art. 29, inciso I, da Lei Complementar nº 101/2000 (LRF), a dívida pública consolidada ou fundada:",
+      "a": [
+        "compreende as obrigações financeiras do Município com prazo de exigibilidade inferior a doze meses, sem exceção para operações de crédito",
+        "é o montante das obrigações financeiras do ente assumidas por leis, contratos e operações de crédito, a amortizar em prazo superior a doze meses",
+        "exige decreto do Poder Executivo para a contratação das operações que a compõem, dispensada autorização legislativa na lei orçamentária anual",
+        "abrange exclusivamente as debêntures e os bônus emitidos pelo Município nos mercados de capitais, excluídos contratos e convênios"
+      ],
+      "c": 1,
+      "e": "Nos termos do art. 29, I, da LRF, dívida pública consolidada ou fundada é o montante total das obrigações financeiras do ente, assumidas em virtude de leis, contratos, convênios ou tratados e da realização de operações de crédito, para amortização em prazo superior a doze meses. Obrigações com prazo inferior a doze meses integram, em regra, a dívida flutuante (as operações de crédito de curto prazo cuja receita conste do orçamento são a ressalva legal). A dívida não se limita a debêntures e bônus, pois inclui leis, contratos e convênios. A contratação de operações de crédito depende de autorização legislativa (lei orçamentária, créditos adicionais ou lei específica), não de mero decreto."
+    },
+    {
+      "id": "6840a8b2-0291-46a4-99f0-232b06cdf18c",
+      "hash": "d1a2523b907f71a1ea843af96b3ab7b54b24e1c91397e8959b7f32eedc9c8a71",
+      "q": "Determinada Prefeitura Municipal apurou que um contribuinte realizou o recolhimento, via rede bancária credenciada, de R$ 5.000,00 relativos a uma parcela de IPTU que havia sido previamente lançada de ofício e escriturada no Ativo Circulante no início do exercício. Sob a ótica do Plano de Contas Aplicado ao Setor Público (PCASP) e dos Procedimentos Contábeis Patrimoniais (PCP), no momento do recebimento do numerário pela repartição bancária/conta corrente do Município, a entidade pública:",
+      "a": [
+        "debitará Caixa e Equivalentes de Caixa e creditará Créditos Tributários a Receber, sem alteração no patrimônio líquido",
+        "reconhecerá nova variação patrimonial aumentativa de R$ 5.000,00, creditando conta de VPA tributária no ato do recebimento",
+        "debitará Créditos Tributários a Receber e creditará Caixa e Equivalentes de Caixa, aumentando o ativo circulante em R$ 5.000,00",
+        "registrará uma VPD de R$ 5.000,00, reduzindo o patrimônio líquido, pois o recolhimento extingue o crédito tributário"
+      ],
+      "c": 0,
+      "e": "Pelo regime de competência (MCASP e NBC TSP), a VPA do tributo é reconhecida no fato gerador/lançamento (Débito: Créditos a Receber; Crédito: VPA). Na arrecadação, o registro patrimonial é Débito: Caixa e Equivalentes de Caixa e Crédito: Créditos a Receber, ambos do Ativo Circulante: fato permutativo, sem alteração do patrimônio líquido e sem nova VPA. Reconhecer outra VPA no recebimento duplicaria a receita já reconhecida no lançamento. Inverter os lançamentos (debitar Créditos a Receber e creditar Caixa) descreveria um desembolso, não um recebimento. Registrar VPD está errado, pois o recolhimento extingue o direito a receber sem consumir recursos do ente nem reduzir o patrimônio líquido."
+    },
+    {
+      "id": "75a94078-9bd4-4d07-bb8d-649483815ac1",
+      "hash": "0bbd732b4ae261db34c89cc2e61873bdb6e909b41ac1f3f9e1147c3582cf57b8",
+      "q": "O Balanço Financeiro (BF) é uma das demonstrações contábeis exigidas pelo art. 103 da Lei Federal nº 4.320/1964 e disciplinadas no Manual de Contabilidade Aplicada ao Setor Público (MCASP). De acordo com a referida legislação, o Balanço Financeiro demonstra:",
+      "a": [
+        "os fluxos de caixa por atividades operacionais, de investimento e de financiamento, apurados pelo método indireto",
+        "a receita e a despesa orçamentárias e os ingressos e dispêndios extraorçamentários, com os saldos em espécie inicial e final",
+        "as variações patrimoniais aumentativas e diminutivas, apurando o resultado patrimonial e a variação do patrimônio líquido",
+        "as receitas e despesas exclusivamente orçamentárias, sem os ingressos e dispêndios extraorçamentários nem os saldos de caixa"
+      ],
+      "c": 1,
+      "e": "O art. 103 da Lei 4.320/1964 estabelece que o Balanço Financeiro demonstra a receita e a despesa orçamentárias, bem como os recebimentos e os pagamentos de natureza extraorçamentária, conjugados com os saldos em espécie do exercício anterior e os que se transferem para o seguinte. Os fluxos por atividades operacionais, de investimento e de financiamento são da Demonstração dos Fluxos de Caixa. As variações patrimoniais e o resultado patrimonial pertencem à Demonstração das Variações Patrimoniais. Limitar o BF aos recursos orçamentários, sem extraorçamentários e saldos, contraria o próprio art. 103."
+    },
+    {
+      "id": "7679eca3-87e5-4613-b637-29c2c07b5151",
+      "hash": "6e992075d4f1d212e6b5292abb3ce9220a8d4d6a33f5d9b510fbe794f2527ed1",
+      "q": "O Balanço Orçamentário (BO) é uma das demonstrações contábeis aplicadas ao setor público previstas na Lei Federal nº 4.320/1964 e padronizadas pela NBC TSP 11 e pelo Manual de Contabilidade Aplicada ao Setor Público (MCASP). Sobre a estrutura e o conteúdo informacional do Balanço Orçamentário, assinale a afirmativa correta.",
+      "a": [
+        "Os restos a pagar inscritos em exercícios anteriores e pagos no exercício corrente compõem a despesa empenhada do exercício atual no Balanço Orçamentário.",
+        "O Balanço Orçamentário confronta a receita prevista com a realizada e a despesa fixada com a executada, evidenciando dotação, empenho, liquidação e pagamento.",
+        "O Balanço Orçamentário evidencia os ingressos e dispêndios extraorçamentários do exercício, apurando o saldo patrimonial líquido do ente.",
+        "As receitas de operações de crédito são excluídas do Balanço Orçamentário e evidenciadas apenas no Balanço Financeiro, por financiarem investimentos de capital."
+      ],
+      "c": 1,
+      "e": "Conforme o art. 102 da Lei 4.320/1964 e o MCASP, o Balanço Orçamentário demonstra as receitas previstas em confronto com as realizadas e as despesas fixadas em confronto com as executadas, com dotação inicial e atualizada, despesas empenhadas, liquidadas e pagas e saldo da dotação. Restos a pagar são despesa do exercício em que foram empenhados; seu pagamento posterior é fluxo extraorçamentário e consta em quadro próprio de restos a pagar, não como despesa empenhada do exercício atual. Ingressos e dispêndios extraorçamentários pertencem ao Balanço Financeiro, e o patrimônio líquido ao Balanço Patrimonial e à DVP. Operações de crédito são receitas orçamentárias de capital e integram o Balanço Orçamentário."
+    },
+    {
+      "id": "923ec1d2-8ef1-4517-9c45-68ff8b884e77",
+      "hash": "c49c34f79fc20008fc5507463dc8d2bc8f21f06f7842273810031a987d93d3db",
+      "q": "Considere que a administração de uma entidade municipal decida alienar veículos e equipamentos de informática integrantes de seu ativo imobilizado, aprovando formalmente um plano de alienação cuja conclusão seja altamente provável no prazo de doze meses, encontrando-se os referidos bens disponíveis para venda imediata em suas condições atuais. Com base na NBC TSP aplicável e nas orientações do Manual de Contabilidade Aplicada ao Setor Público (MCASP) para Procedimentos Contábeis Patrimoniais, tais ativos:",
+      "a": [
+        "permanecem no ativo imobilizado, com depreciação mantida até a baixa, mensurados pelo custo histórico até a conclusão da venda",
+        "são baixados do Balanço Patrimonial e transferidos para contas de compensação até a conclusão do processo licitatório de venda",
+        "são reclassificados para o ativo circulante como estoques, mensurados pelo valor justo e com depreciação mantida até a venda",
+        "passam a mantidos para venda, sem depreciação, mensurados pelo menor entre o valor contábil e o justo menos despesas de venda"
+      ],
+      "c": 3,
+      "e": "Quando um ativo não circulante atende aos critérios de mantido para venda (disponível para venda imediata em suas condições atuais e com venda altamente provável, em regra no prazo de até um ano), é reclassificado como Ativo Não Circulante Mantido para Venda (NBC TSP e MCASP). Cessa a depreciação ou amortização e o ativo passa a ser mensurado pelo menor valor entre o valor contábil e o valor justo menos custos de venda. Manter a depreciação e o custo histórico no imobilizado contraria a norma. A baixa imediata para contas de compensação é errada, pois a alienação ainda não ocorreu e o bem segue como ativo da entidade. Reclassificar como estoques também é errado: o bem não é item para revenda no curso normal das atividades, e a depreciação cessa com a reclassificação."
+    },
+    {
+      "id": "a6a1d999-25a9-4a73-812b-0e9494e9cb87",
+      "hash": "f87c0cfa935ea6422c4b53627cf11939cfaca35ab1f54e85950c12728567cac0",
+      "q": "Em um processo licitatório realizado pela Câmara Municipal para contratação de reforma predial, a empresa vencedora apresentou garantia contratual na modalidade caução em dinheiro, no valor de R$ 50.000,00, mediante depósito em conta bancária específica do órgão legislativo. Sob a ótica da contabilidade aplicada ao setor público e da classificação das receitas, a retenção/recebimento desse montante:",
+      "a": [
+        "representa variação patrimonial aumentativa e receita orçamentária, devendo compor a base de cálculo da receita corrente líquida do exercício",
+        "deve ser contabilizada como receita orçamentária efetiva, pois a garantia passa a pertencer ao Município desde o momento do depósito",
+        "constitui ingresso extraorçamentário, por ser entrada compensatória no ativo e no passivo, sem ampliar o patrimônio líquido da entidade",
+        "deve ser escriturada em contas de variações patrimoniais diminutivas compensadas, até a restituição ou a execução judicial da garantia"
+      ],
+      "c": 2,
+      "e": "Cauções e depósitos de garantia são ingressos extraorçamentários (Lei 4.320/1964 e MCASP): recursos recebidos em caráter transitório, a serem restituídos após o cumprimento das obrigações contratuais. Não integram o orçamento e geram passivo exigível compensatório, sem alterar o patrimônio líquido. Por isso é errado tratá-los como receita orçamentária ou VPA, ou incluí-los na base de cálculo da RCL: a garantia não pertence ao ente enquanto o contrato não for descumprido e não afeta o resultado patrimonial. Também é errada a escrituração em variações patrimoniais diminutivas compensadas, pois o depósito movimenta ativo circulante e passivo circulante (obrigação exigível), não contas de resultado."
+    },
+    {
+      "id": "b0e009c6-d981-4023-96f8-e76029b81add",
+      "hash": "5b734caf19a41217eb63115bcc386b9cbb72640dff38e3851a0f84d63bbaa86e",
+      "q": "De acordo com o art. 37 da Lei Federal nº 4.320/1964, a figura contábil e orçamentária das Despesas de Exercícios Anteriores (DEA) aplica-se:",
+      "a": [
+        "ao empenho de despesa em dotação própria do orçamento em vigor, quando o serviço for prestado no próprio exercício corrente",
+        "ao pagamento de despesa contratada no exercício em curso e ainda não liquidada, à conta da dotação do próprio exercício",
+        "à despesa de exercício encerrado que tinha crédito próprio com saldo suficiente e não foi processada na época própria",
+        "à anulação, no exercício seguinte, de restos a pagar não processados cujo direito adquirido do credor não foi reconhecido"
+      ],
+      "c": 2,
+      "e": "Pelo art. 37 da Lei 4.320/1964, podem ser pagas à conta de dotação específica para Despesas de Exercícios Anteriores: as despesas de exercícios encerrados para as quais o orçamento respectivo consignava crédito próprio, com saldo suficiente, que não se tenham processado na época própria; os restos a pagar com prescrição interrompida; e os compromissos reconhecidos após o encerramento do exercício. A DEA não se confunde com o empenho regular no exercício de competência, nem com o pagamento de despesa em curso no próprio exercício, nem com a anulação de restos a pagar não processados, que é cancelamento de empenho e não pagamento."
+    },
+    {
+      "id": "c21c4fa9-ac25-4148-86c4-6bdd1ea5de03",
+      "hash": "36a53931fb509383cc7de00d1942550d48f3a8818509a49f3d4055251d717844",
+      "q": "O Balanço Financeiro (BF), regulamentado pelo art. 103 da Lei Federal nº 4.320/1964 e estruturado conforme o Manual de Contabilidade Aplicada ao Setor Público (MCASP), demonstra as receitas e despesas orçamentárias bem como os recebimentos e os pagamentos de natureza extraorçamentária. Para evidenciar o confronto equilibrado das contas no BF, a despesa orçamentária é discriminada pelo seu valor empenhado e, como contrapartida desse montante não pago no exercício:",
+      "a": [
+        "os restos a pagar inscritos no exercício são registrados como ingressos extraorçamentários, compensando a parcela empenhada e não paga",
+        "a despesa empenhada e não paga é evidenciada como dispêndio extraorçamentário, sem contrapartida nos ingressos do demonstrativo",
+        "os restos a pagar inscritos no exercício são registrados como dispêndios extraorçamentários, reduzindo o saldo em espécie do exercício",
+        "os restos a pagar cancelados no exercício são registrados como receita orçamentária de capital, compensando a despesa empenhada"
+      ],
+      "c": 0,
+      "e": "Pelo art. 103 da Lei 4.320/1964 e pelo MCASP, o BF evidencia ingressos (receita orçamentária e recebimentos extraorçamentários) e dispêndios (despesa orçamentária e pagamentos extraorçamentários). Como a despesa orçamentária entra pelo valor empenhado, os restos a pagar inscritos no exercício aparecem entre os ingressos extraorçamentários, compensando a parcela empenhada e não paga e mantendo o BF compatível com a variação das disponibilidades. Tratar os restos a pagar inscritos como dispêndio inverte a natureza do lançamento: o dispêndio ocorre apenas quando há pagamento. Deixar o empenhado não pago sem contrapartida desequilibraria o demonstrativo. Restos a pagar cancelados não são a contrapartida da despesa não paga e não são receita orçamentária de capital."
+    },
+    {
+      "id": "c58dce95-aa90-48ae-921a-857ded056e97",
+      "hash": "ed67bcc313370e62b24612f2337816b7fbae9394c4a44b5f62f231f813ce2a30",
+      "q": "O Balanço Financeiro (BF), previsto no art. 103 da Lei Federal nº 4.320/1964 e estruturado de acordo com o Manual de Contabilidade Aplicada ao Setor Público (MCASP), demonstra:",
+      "a": [
+        "a receita e a despesa orçamentárias, por fonte e destinação de recursos, discriminando as ordinárias e as vinculadas",
+        "o controle patrimonial dos bens de uso comum do povo e das obrigações de precatórios judiciais pendentes de pagamento",
+        "o confronto entre os ingressos e dispêndios exclusivamente extraorçamentários, com o saldo da conta única do tesouro municipal",
+        "o resultado patrimonial do exercício, apurado pela diferença entre as receitas e as despesas orçamentárias executadas"
+      ],
+      "c": 0,
+      "e": "Segundo o art. 103 da Lei 4.320/1964 e o MCASP, o BF evidencia as receitas e despesas orçamentárias e os recebimentos e pagamentos extraorçamentários, conjugados com os saldos em espécie do exercício anterior e os que se transferem para o seguinte. No modelo do MCASP, a receita e a despesa orçamentárias são apresentadas por fonte/destinação de recursos (ordinárias e vinculadas). O BF não se limita a fluxos extraorçamentários: eles são apenas parte do demonstrativo. O resultado patrimonial (VPA menos VPD) é apurado na DVP, não pela diferença entre receitas e despesas orçamentárias. Bens de uso comum e precatórios são tratados no Balanço Patrimonial e em notas explicativas."
+    },
+    {
+      "id": "fa988193-5afd-4c36-acf9-8c3750f6adc8",
+      "hash": "8bcdfb9b3787a73c306eabaf8f827ed67764ccef57e200084cb988b24f40985a",
+      "q": "Ao final do segundo quadrimestre de 2026, o Relatório de Gestão Fiscal (RGF) do Poder Executivo de determinado Município indicou que a Despesa Total com Pessoal (DTP) atingiu 54,8% da Receita Corrente Líquida (RCL), ultrapassando o limite máximo legal de 54% fixado pela LRF. Conforme determinam a Lei Complementar nº 101/2000 (arts. 22 e 23) e o art. 169 da Constituição Federal, o Município deverá obrigatoriamente:",
+      "a": [
+        "reter imediatamente as cotas do FPM e do ICMS devidas ao Município até a recondução da despesa com pessoal ao limite, sem aguardar prazo",
+        "contratar operação de crédito por antecipação de receita orçamentária para custear a folha de pagamento até que a despesa com pessoal retorne ao limite",
+        "ficar impedido de conceder reajustes, criar cargos e admitir pessoal, ressalvadas reposições por aposentadoria ou falecimento em educação, saúde e segurança",
+        "suspender os repasses duodecimais ao Poder Legislativo e reduzir os subsídios dos agentes políticos até a publicação do próximo RGF"
+      ],
+      "c": 2,
+      "e": "Ao ultrapassar o limite máximo (54% no Executivo municipal), incidem as vedações do parágrafo único do art. 22 da LRF: concessão de vantagem, aumento, reajuste ou adequação de remuneração, criação de cargo, emprego ou função, alteração de estrutura de carreira que aumente despesa e provimento ou contratação de pessoal, ressalvada a reposição por aposentadoria ou falecimento nas áreas de educação, saúde e segurança. O excesso deve ser eliminado nos dois quadrimestres seguintes, sendo ao menos um terço no primeiro (art. 23), com as medidas do art. 169 da CF se necessário. A retenção de cotas do FPM e do ICMS não é medida imediata: a LRF prevê restrições (como a vedação de transferências voluntárias) apenas se o excesso não for eliminado no prazo (art. 23, § 3º). A contratação de ARO não reduz a despesa com pessoal e não é medida obrigatória. A suspensão de duodécimos ao Legislativo é vedada (CF, art. 168) e não tem relação com o excesso do Executivo; subsídios de agentes políticos não são reduzidos por esse mecanismo."
+    },
+    {
+      "id": "18fcc058-1729-4104-8862-d9c7cdfc72b9",
+      "hash": "a53b0f0b702adbd647167237a573641826f521ec0e1ffc4c65a8dd28b31863fe",
+      "q": "Em relação à classificação, regime jurídico e contabilização dos bens públicos municipais, regulados pelo Código Civil e pelas Normas Brasileiras de Contabilidade Aplicadas ao Setor Público (NBC TSP), assinale a afirmativa correta:",
+      "a": [
+        "Os bens de uso comum do povo deixam de ser imprescritíveis quando não estão inventariados no Balanço Patrimonial do exercício de sua aquisição.",
+        "A desafetação de bem de uso especial muda sua destinação para a de bem dominical, permitindo a alienação se cumpridos os requisitos legais.",
+        "Os bens dominicais, por integrarem o patrimônio disponível da entidade, podem ser adquiridos por usucapião ordinário após cinco anos de posse pacífica.",
+        "Os bens dominicais são inalienáveis em qualquer hipótese, e a desafetação ocorre de forma compulsória após dez anos de uso ininterrupto pela coletividade."
+      ],
+      "c": 1,
+      "e": "Desafetação é o ato ou fato pelo qual um bem público deixa de estar vinculado a uma finalidade pública específica (uso especial ou uso comum) e passa à categoria de bem dominical. Cumpridas as exigências de autorização legislativa, interesse público, avaliação e licitação (art. 76 da Lei 14.133/2021), o bem pode ser alienado. Bens públicos de qualquer categoria são imprescritíveis, não sujeitos a usucapião (CF, arts. 183, § 3º, e 191, parágrafo único): por isso é errado admitir usucapião de dominicais, e a falta de inventário contábil não retira a imprescritibilidade. Os dominicais são alienáveis nas formas da lei, e a desafetação não ocorre por decurso de tempo de uso, mas por ato ou fato que altera a destinação."
+    },
+    {
+      "id": "77a73e58-3940-4721-b232-65786f776f95",
+      "hash": "1d6e333f749c2871fa8251f70c6d1ff2dc0f082bfe2e8b5eba9e8b494e2885f6",
+      "q": "No contexto dos Procedimentos Contábeis Patrimoniais (PCP) e das normas técnicas aplicadas ao setor público (NBC TSP 07 — Ativo Imobilizado e NBC TSP 09 — Redução ao Valor Recuperável de Ativos Não Geradores de Caixa), quando um bem público de uso especial é desativado de suas atividades operacionais típicas e a administração municipal decide mantê-lo disponível imediatamente para alienação, a conduta contábil correta quanto à mensuração e evidenciação subsequente consiste em:",
+      "a": [
+        "procedimento contábil de regularização extraorçamentária, dispensando a evidenciação de perdas de valor do bem até sua baixa definitiva",
+        "reclassificação do bem para o ativo circulante como estoque, mantida a depreciação até a assinatura do contrato de venda",
+        "baixa imediata do bem do ativo imobilizado, com registro de VPD pelo valor de avaliação, antes da conclusão da venda",
+        "apuração de perda por redução ao valor recuperável, se o valor contábil líquido exceder o justo menos custos de venda, e suspensão da depreciação"
+      ],
+      "c": 3,
+      "e": "Quando um bem de uso especial é desativado e mantido disponível para alienação imediata, a entidade avalia a redução ao valor recuperável: se o valor contábil líquido exceder o valor recuperável ou o valor justo menos os custos de venda, reconhece a perda (provisão para perdas) e suspende a depreciação. Dispensar a evidenciação de perdas até a baixa contraria a norma, e regularização extraorçamentária não é tratamento patrimonial de mensuração. Reclassificar como estoque é errado, pois o bem não é item de revenda do curso normal das atividades e a depreciação não continua indefinidamente. A baixa antes da alienação também é errada: o bem segue como ativo até a venda efetiva."
+    }
+  ],
+  "inativar": []
+}

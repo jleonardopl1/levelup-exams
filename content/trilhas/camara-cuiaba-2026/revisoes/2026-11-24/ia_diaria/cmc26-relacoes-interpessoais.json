@@ -1,0 +1,111 @@
+{
+  "slug": "cmc26-relacoes-interpessoais",
+  "revisadas": 8,
+  "questions": [
+    {
+      "id": "706999f3-3087-4060-84df-a75c2c1d8060",
+      "hash": "dc33f082bc45dbb263332d002232f012941954ddd687ad31e316b27b3d36cc8d",
+      "q": "Um servidor lotado no setor de atendimento presencial da Câmara Municipal de Cuiabá acolhe uma cidadã que se apresenta visivelmente angustiada com os impactos de uma obra pública em seu bairro. Ao aplicar a empatia como ferramenta indispensável ao bom atendimento público, o servidor mobiliza uma dimensão:",
+      "a": [
+        "Apenas cognitiva, pois consiste em compreender racionalmente o problema, sem considerar o aspecto emocional do munícipe",
+        "Apenas afetiva, pois consiste em sentir o mesmo sofrimento do munícipe e assumir integralmente a sua carga emocional",
+        "Cognitiva e afetiva, pois comporta compreender a perspectiva do munícipe e acolher suas emoções sem absorvê-las",
+        "Compassiva, pois leva o servidor a atender às exigências do munícipe para evitar desgaste no atendimento"
+      ],
+      "c": 2,
+      "e": "A empatia no atendimento tem componente cognitivo (compreender a perspectiva, a situação e o problema do outro) e afetivo (reconhecer e acolher os sentimentos do interlocutor, mantendo o equilíbrio profissional). A alternativa correta reúne as duas dimensões. A que a reduz à dimensão cognitiva ignora o acolhimento emocional. A que a reduz à dimensão afetiva confunde empatia com contágio emocional, ou seja, assumir o sofrimento do outro. A que fala em compassiva confunde empatia com condescendência, atendendo às exigências do cidadão para evitar desgaste e abandonando a legalidade e a imparcialidade."
+    },
+    {
+      "id": "0d0a111a-d68b-42bd-9f7e-a6b02a564de9",
+      "hash": "65970b532b4de3c764756e80b5b8c2c4c27a07cc6dd197d200c45248fe9d29d5",
+      "q": "Em uma reunião de trabalho para revisão do fluxo de tramitação de requerimentos legislativos na Câmara Municipal, servidores de dois setores distintos defendem propostas conflitantes. Um dos grupos aplica os preceitos da argumentação flexível e da negociação baseada em princípios (Escola de Harvard) para conduzir o debate. Nesse contexto, a conduta que reflete adequadamente a argumentação flexível e a negociação cooperativa é aquela que:",
+      "a": [
+        "defende com firmeza a posição inicial de cada setor, pois a negociação se resolve pela força dos argumentos",
+        "busca a concessão mútua entre as posições dos setores, dividindo a diferença para chegar a um acordo rápido",
+        "separa as pessoas do problema e orienta a discussão por interesses subjacentes e critérios objetivos",
+        "trata o outro setor como adversário e usa a pressão hierárquica para fazer prevalecer a proposta mais forte"
+      ],
+      "c": 2,
+      "e": "O modelo de negociação baseada em princípios (Harvard) preconiza separar as pessoas dos problemas, focar nos interesses subjacentes e não em posições, criar opções de ganho mútuo e usar critérios objetivos; isso despersonaliza o conflito e leva a soluções ganha-ganha. Defender a posição inicial de cada setor e dividir a diferença entre posições são formas de barganha posicional, que gera atrito e acordos frágeis. Tratar o outro setor como adversário e usar a pressão hierárquica é postura competitiva e autoritária, que contraria a cooperação e elimina a própria negociação."
+    },
+    {
+      "id": "11112be8-9e9a-4026-bba2-6f10ddda41f7",
+      "hash": "63f577403a12ed72cdbd306794c1b09a7fdb5381d3dfb072c97aa519aa4d625e",
+      "q": "Ao assumir a coordenação de uma equipe de apoio técnico na Câmara Municipal, um gestor percebeu que as disputas internas e a desmotivação decorriam do isolamento dos servidores e da falta de diálogo. Para reverter o quadro, passou a promover reuniões participativas, estimulou a cooperação nas tarefas, reconheceu publicamente as contribuições individuais e buscou compreender as aspirações de cada membro. Essa conduta gerencial alinha-se historicamente aos pressupostos teóricos da Escola de:",
+      "a": [
+        "Burocracia; ênfase na impessoalidade, nas normas escritas e na hierarquia formal como base das decisões",
+        "Teoria Clássica; foco na divisão do trabalho, na unidade de comando e nos princípios de organização da estrutura",
+        "Administração Científica; busca da eficiência pela padronização de tempos e movimentos e pelo incentivo salarial",
+        "Relações humanas; ênfase na participação do grupo, na comunicação e nas necessidades sociais do trabalhador"
+      ],
+      "c": 3,
+      "e": "A conduta do gestor (reuniões participativas, cooperação, reconhecimento individual e atenção às aspirações dos membros) alinha-se à Escola das Relações Humanas, originada dos estudos de Elton Mayo, que destacou grupos informais, liderança participativa, motivação socioemocional e integração interpessoal. A Burocracia (Weber) baseia-se em impessoalidade, legalidade e normas formais escritas. A Teoria Clássica (Fayol) prioriza a estrutura, a divisão do trabalho e a hierarquia formal. A Administração Científica (Taylor) foca no método racional de tempos, movimentos e incentivos salariais."
+    },
+    {
+      "id": "17b90014-bcae-4d57-b742-7ff3977e1cd6",
+      "hash": "2a91ba86eca69daba4eb41fa5e76817f5ef2d133d424893038f2ae93b7b5ec0c",
+      "q": "Uma servidora recém-empossada na área administrativa da Câmara Municipal passou a integrar a equipe de apoio técnico às comissões parlamentares. Durante as orientações transmitidas por um colega veterano sobre o fluxo dos projetos de lei, este utilizou repetidamente siglas institucionais e termos específicos de tramitação (como 'avulso', 'apensamento' e 'redação do vencido'), sem contextualizá-los. Como a nova servidora desconhecia tais vocábulos, ela executou incorretamente a indexação dos autos. No campo da comunicação interpessoal, o obstáculo que causou a distorção da mensagem classifica-se como uma barreira:",
+      "a": [
+        "Fisiológica, causada por dificuldade de audição ou de atenção do receptor durante as orientações orais",
+        "Semântica, decorrente do uso de siglas e termos técnicos da tramitação que a receptora não conhecia",
+        "Psicológica, decorrente da resistência emocional da servidora em aceitar orientações do colega veterano",
+        "Física, causada por ruídos do ambiente ou por falhas nos canais de transmissão da mensagem"
+      ],
+      "c": 1,
+      "e": "A barreira semântica ocorre quando o emissor usa códigos, siglas, jargões ou termos técnicos que o receptor não domina, gerando interpretação equivocada da mensagem; foi o que ocorreu com 'avulso', 'apensamento' e 'redação do vencido'. Não se trata de barreira fisiológica (limitação orgânica, como a auditiva), psicológica (predisposição emocional ou antipatia) nem física (ruído do ambiente ou falha do canal): a servidora ouviu a mensagem, mas não conhecia o sentido das palavras."
+    },
+    {
+      "id": "1acbf526-26a0-4fc1-9124-bf0366df93ff",
+      "hash": "84a30c6554a2b1bed7d42af71d8f71784efff2a35a8ba8740b16e19ec9c3dee3",
+      "q": "No ambiente de uma Câmara Municipal, um servidor propõe um novo fluxo de tramitação para requerimentos legislativos, mas outros servidores do setor apontam dificuldades operacionais na implementação. Sob a perspectiva da argumentação flexível e das relações interpessoais saudáveis, a conduta esperada do proponente consiste em:",
+      "a": [
+        "Manter a proposta original sem alterações, pois a coerência do argumento exige que ela seja defendida até o fim",
+        "Aceitar de imediato todas as objeções apresentadas e abandonar a proposta, para preservar o bom relacionamento no setor",
+        "Encaminhar a divergência à chefia imediata sem discuti-la com o grupo, para que a decisão seja tomada por hierarquia",
+        "Reconhecer as dificuldades apontadas e ajustar a proposta para incorporar as soluções viáveis sugeridas pelo grupo"
+      ],
+      "c": 3,
+      "e": "A argumentação flexível consiste em expor razões com clareza e, ao mesmo tempo, manter abertura para ouvir contra-argumentos, admitir os pontos válidos do interlocutor e reconfigurar a proposta em prol do objetivo comum. Manter a proposta inalterada é inflexibilidade e prejudica o relacionamento e a efetividade. Aceitar todas as objeções e abandonar a proposta é passividade, sem avaliar o que é viável. Encaminhar a divergência à chefia sem discuti-la contorna o diálogo e a cooperação."
+    },
+    {
+      "id": "48fcde69-8ac1-47a1-8068-2e6ebf25db99",
+      "hash": "1ae3ad4b2d6ed7cc1e4cb273479e5dd4764ba11c6f0d802a99fe12c901f2d38f",
+      "q": "No âmbito das teorias de relações interpessoais e comportamento organizacional (como a matriz de Kenneth Thomas e Ralph Kilmann sobre gestão de conflitos), sabe-se que as divergências no trabalho podem ser abordadas por diferentes estilos, a depender do grau de assertividade e de cooperação empregados. Quando duas chefias setoriais de um parlamento municipal discordam sobre a divisão de atribuições no atendimento aos munícipes e decidem sentar-se para dialogar, mapeando as preocupações de cada lado para criar em conjunto um fluxo inovador que atenda integralmente aos interesses de ambos os setores e da população, o estilo de resolução de conflito adotado corresponde ao(à):",
+      "a": [
+        "Colaboração, de alta assertividade e alta cooperação, que busca solução integradora para as partes",
+        "Competição, de alta assertividade e baixa cooperação, em que prevalece a posição de uma das duas chefias",
+        "Acomodação, de baixa assertividade e alta cooperação, em que uma chefia cede à outra para manter a harmonia",
+        "Evitação, de baixa assertividade e baixa cooperação, em que o enfrentamento do problema é adiado"
+      ],
+      "c": 0,
+      "e": "No modelo de Thomas-Kilmann, o estilo colaborativo combina alta assertividade (buscar os próprios interesses) com alta cooperação (buscar os interesses do outro): é a abordagem ganha-ganha, em que as partes exploram o problema juntas para chegar a uma solução integradora e inovadora, como no caso. A competição (forçamento) tem alta assertividade e nenhuma cooperação, impondo a vontade de uma parte pelo poder. A acomodação tem baixa assertividade e alta cooperação: uma parte cede unilateralmente, o que não ocorreu. A evitação tem baixa assertividade e baixa cooperação: os envolvidos ignoram ou adiam o enfrentamento."
+    },
+    {
+      "id": "8a5d1705-9a80-4494-aa7b-7af35c890db8",
+      "hash": "e35d034a91efabcc25dd5ce6a356b3ab497a07ae1fdcf48ea83cbedcfa06187a",
+      "q": "Um servidor recém-nomeado assume suas funções no setor de comissões da Câmara Municipal. Para assegurar uma integração interpessoal e organizacional efetiva, que favoreça a coesão do grupo e o clima organizacional, a liderança da unidade deve adotar a seguinte prática:",
+      "a": [
+        "Delegar de imediato as tarefas mais complexas da unidade, para que o novato demonstre autonomia desde o primeiro dia",
+        "Estimular a competição entre os membros da equipe, para que o novato aprenda mais rápido com o desempenho dos colegas",
+        "Limitar a participação do novato nas reuniões de alinhamento até que ele domine o regimento interno da Casa",
+        "Apresentar a equipe, esclarecer papéis e fluxos de trabalho e designar um tutor para o período inicial"
+      ],
+      "c": 3,
+      "e": "A integração (onboarding ou socialização organizacional) visa ambientar o novo membro na cultura, nos processos e nas relações da instituição: apresentar a equipe, esclarecer papéis, normas e fluxos e designar um colega experiente como tutor apoia a adaptação inicial. Delegar de imediato tarefas complexas desconsidera a curva de aprendizagem e gera estresse e insegurança. Estimular a competição interna fragmenta o grupo e prejudica o clima colaborativo. Limitar o acesso às reuniões de alinhamento retarda a socialização e compromete a integração funcional."
+    },
+    {
+      "id": "e3cdf7c2-033d-46d2-a98b-2bebba84616f",
+      "hash": "9fff5d2e398ef592a5e8dc8c20bfbbeb929432b4f67abc966dc8a043eb2ee1c4",
+      "q": "Um servidor da Câmara Municipal é abordado em um ambiente social fora do expediente por um líder comunitário que questiona, com veemência, detalhes de um parecer técnico ainda não publicado sobre zoneamento urbano. Considerando a postura profissional e a ética nas relações interpessoais no serviço público, assinale a alternativa que indica a atitude correta do servidor.",
+      "a": [
+        "O servidor deve emitir sua opinião técnica sobre o parecer, pois o controle social justifica antecipar informações ao cidadão.",
+        "O servidor pode comentar o parecer de modo informal, pois o sigilo funcional se limita ao horário e ao local de expediente.",
+        "O servidor deve preservar o sigilo sobre o parecer e evitar opiniões precipitadas, mesmo fora do expediente.",
+        "O servidor deve confirmar ao líder apenas os pontos favoráveis do parecer, pois o sigilo cobre somente as críticas técnicas."
+      ],
+      "c": 2,
+      "e": "A postura profissional do servidor vai além do recinto da repartição e do horário de expediente: exige reserva, discrição e sigilo funcional sobre documentos e matérias em tramitação ainda não públicos, zelando pela integridade da Administração. Emitir opinião antecipando o conteúdo do parecer, a pretexto de controle social, desrespeita o rito institucional e compromete a imparcialidade do órgão. Comentar de modo informal ignora que o sigilo não se limita ao expediente. Confirmar apenas os pontos favoráveis também revela o conteúdo do parecer, pois o sigilo cobre o documento inteiro, e não só as críticas."
+    }
+  ],
+  "inativar": []
+}

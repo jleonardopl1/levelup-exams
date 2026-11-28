@@ -1,0 +1,40 @@
+{
+  "slug": "cmc26-administracao-publica",
+  "questions": [
+    {
+      "id": "1b438ae7-b063-455b-be7c-a9d884f51eb7",
+      "hash": "96b006e342e413fa0d82a9e89214f1300cac1ad19bea7efe20a51c1c7e05f650",
+      "e": "A responsabilidade civil do Estado perante terceiros é objetiva (art. 37, § 6º, da CF), mas o direito de regresso contra o agente público causador do dano exige a comprovação de dolo ou culpa. A que diz que o Estado responde de forma subjetiva e o servidor de forma objetiva inverte as duas modalidades. A que prevê responsabilização patrimonial automática do servidor com a condenação do Município erra, pois o ressarcimento regressivo exige ação própria ou rito com contraditório e ampla defesa para apurar dolo ou culpa. A que permite ação direta e exclusiva contra o servidor também erra: no Tema 940 de Repercussão Geral (RE 1.027.633), o STF fixou que a ação deve ser ajuizada contra o Estado ou a prestadora de serviço público, sendo vedada a propositura diretamente contra o agente."
+    },
+    {
+      "id": "1f7a4b19-6a1f-472a-aabd-ca105f74c596",
+      "hash": "ddf7d218194a7bd84fe85004988eca3a976851ce1b6b74bbc3c9793c9ea4abad",
+      "e": "Nos termos do art. 37, XIX, da CF, a criação de fundação pública depende de lei específica que a autorize, cabendo à lei complementar definir suas áreas de atuação. Sendo instituída com personalidade de direito privado, sua existência civil começa com a inscrição dos atos constitutivos no registro competente (Registro Civil das Pessoas Jurídicas), e ela integra a Administração Indireta. A que fala em personalidade de direito público e impenhorabilidade típica das autarquias erra, pois a entidade tem personalidade de direito privado e seus bens, em regra, não gozam desse privilégio. A que a declara imune ao controle externo erra, pois a Administração Indireta se sujeita ao controle do Legislativo com auxílio do Tribunal de Contas (arts. 70 e 71 da CF). A que a trata como autarquia com quadro obrigatoriamente estatutário erra, pois fundações de direito privado admitem regime celetista (emprego público) e não se confundem com autarquias."
+    },
+    {
+      "id": "6586968a-aa60-4983-a3d9-c078b5ab8153",
+      "hash": "074d4e4d468ff1c6675e47ecb6139776fc45239718db412dff4d7278777eab02",
+      "e": "No Direito Administrativo, perfeição é a conclusão do ciclo de formação do ato; validade é a conformidade com o ordenamento (competência, finalidade, forma, motivo e objeto); eficácia é a aptidão para produzir efeitos. O ato que já concluiu sua formação, está de acordo com a lei, mas depende de termo inicial ou condição suspensiva, é perfeito, válido e ineficaz (eficácia pendente). As demais combinações erram porque o ato completou seu ciclo de formação, logo não é imperfeito, e observou todos os mandamentos legais, logo não é inválido."
+    },
+    {
+      "id": "b71f3281-b0f2-4b12-981f-e91dca3c97c2",
+      "hash": "a13079dcf696bb1bc41644b3c9c7aa663e5910f2ccad024f05e62aef0b554ba6",
+      "e": "O poder hierárquico é o instrumento de que dispõe o Poder Executivo para distribuir e escalonar as funções de seus órgãos, ordenar e rever a atuação dos agentes, estabelecendo subordinação interna. Manifesta-se por ordens, instruções, fiscalização, delegação e avocação de competências; a edição de portaria de delegação de competência é exemplo típico. A desapropriação de imóvel decorre da intervenção estatal na propriedade, e a licença ambiental decorre do poder de polícia. A permissão de uso de bem público é ato negocial de outorga de uso privativo a particular, que não reflete a relação de hierarquia interna."
+    },
+    {
+      "id": "ce18a437-ee8f-4753-895c-6644e901b0c1",
+      "hash": "7fb6e8df335882a8ed589f19e89d8c59fb73f1b4f284eb23f15fc5a59d6e0885",
+      "e": "A descentralização por delegação ou colaboração ocorre quando o Poder Público transfere apenas a execução de um serviço público a um particular (por contrato de concessão ou permissão, ou ato de autorização), conservando a titularidade do serviço. A que descreve a descentralização por serviços (outorga) trata de outro instituto: a lei transfere titularidade e execução a entidade da Administração Indireta criada por lei específica. As que falam em desconcentração erram, pois ela é mera distribuição interna de atribuições dentro da mesma pessoa jurídica, sem criar nova pessoa jurídica; por isso não transfere titularidade a órgãos com personalidade própria, e a concessão por contrato é descentralização por delegação, não desconcentração territorial."
+    },
+    {
+      "id": "d782b7e5-fec8-4bce-8d6d-2ece542dde19",
+      "hash": "52b23495673dfb7af4742a3275d3396804a9165d55f656fac29506487bc444c8",
+      "e": "Nos termos do art. 37, § 6º, da CF/1988, as pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos respondem pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa. Trata-se da teoria do risco administrativo (responsabilidade civil extracontratual objetiva), que dispensa a prova de dolo ou culpa da Administração. A que exige dolo ou culpa para gerar o dever de indenizar erra, pois essa prova só é exigida na ação de regresso contra o agente. A que exclui o direito de regresso erra, pois ele é expressamente assegurado quando há dolo ou culpa. A que invoca a reserva do possível erra, pois essa cláusula não afasta a reparação civil por conduta comissiva danosa."
+    },
+    {
+      "id": "dd3c3deb-040f-43d5-9387-180145c903fb",
+      "hash": "4789615f40bb2472619590f2e814a3618d7cb634fafc67a7f5748599509c62fe",
+      "e": "O vício de competência privativa ou exclusiva é defeito insanável e impede a convalidação (regra clássica do Direito Administrativo e do art. 55 da Lei 9.784/1999). Constatada a ilegalidade, impõe-se a anulação do ato, com efeitos ex tunc (retroativos), respeitados os direitos de terceiros de boa-fé, com base na autotutela (Súmula 473 do STF). A que fala em revogar com efeitos retroativos erra, pois a revogação se aplica a atos válidos por conveniência e oportunidade e gera efeitos ex nunc. A que mantém o ato por ausência de dolo e preclusão erra, pois a falta de dolo não sana ato praticado por autoridade sem a competência privativa. A que admite convalidação erra, pois a incompetência privativa não admite sanação."
+    }
+  ]
+}

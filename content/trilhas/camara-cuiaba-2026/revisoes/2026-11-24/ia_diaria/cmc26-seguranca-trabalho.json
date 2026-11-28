@@ -1,0 +1,163 @@
+{
+  "slug": "cmc26-seguranca-trabalho",
+  "revisadas": 12,
+  "questions": [
+    {
+      "id": "3121f2af-c7a3-414e-abd5-6011c520c7e0",
+      "hash": "95798a535289626588eff44d108fa9f539ea3174cd6483bd7a3cd0e9bee506cf",
+      "q": "Durante a fiscalização de engenharia em uma obra de reforma das instalações sanitárias da Câmara Municipal, o Analista de Segurança do Trabalho e Engenharia inspecionou o traçado hidrossanitário e de ventilação predial. Em relação aos fundamentos de projetos e instalações prediais de esgoto sanitário (conforme a ABNT NBR 8160 e preceitos de engenharia sanitária e ambiental), é correto afirmar:",
+      "a": [
+        "O ralo sifonado tem a função de acelerar a vazão das águas pluviais da cobertura, dispensando caixas de retenção.",
+        "As instalações prediais de esgoto devem ter tubulações de ventilação para impedir a perda do fecho hídrico dos desconectores.",
+        "O ramal de descarga de bacia sanitária convencional pode ter diâmetro nominal de 50 mm quando houver ventilação primária direta.",
+        "As colunas de ventilação do sistema predial podem ser interligadas aos dutos de ar-condicionado para reaproveitar o fluxo de exaustão."
+      ],
+      "c": 1,
+      "e": "Conforme a ABNT NBR 8160 (Sistemas prediais de esgoto sanitário - Projeto e execução), a ventilação predial mantém a pressão atmosférica no interior das tubulações de esgoto, evitando sobrepressões e subpressões (sifonagem induzida ou auto-sifonagem) que romperiam o fecho hídrico dos desconectores (sifões) e deixariam gases mefíticos e patógenos escaparem para os ambientes habitados. O ralo sifonado atende a efluentes domésticos de lavagem de pisos e aparelhos, e é proibido lançar águas pluviais na rede de esgoto sanitário. A redução do ramal de bacia sanitária para 50 mm erra, pois o diâmetro nominal mínimo do ramal de bacia sanitária convencional é DN 100, mesmo com ventilação primária. Ligar colunas de ventilação a dutos de ar-condicionado é vedado pelas normas técnicas de higiene e habitabilidade, pois levaria gases do esgoto ao ar ambiente."
+    },
+    {
+      "id": "cce125db-a2d8-4752-9b6a-f9c324b8c8aa",
+      "hash": "238100b7c9b6fce61dc2b133f676621b2a6daf8929e41e1323076b9fd7fef64d",
+      "q": "Em uma licitação de obras e serviços de engenharia regida pela Lei nº 14.133/2021, a fiscalização técnica de segurança do trabalho desempenha papel essencial no acompanhamento contratual. De acordo com o art. 117 da referida lei, cabe ao fiscal do contrato designado pela Administração:",
+      "a": [
+        "alterar o projeto básico de proteção coletiva por conta própria, sem necessidade de termo aditivo contratual.",
+        "aplicar diretamente à empreiteira a declaração de inidoneidade em caso de descumprimento pontual das NRs.",
+        "suspender o contrato por iniciativa própria, sem comunicação formal prévia à autoridade superior competente.",
+        "determinar a regularização das faltas e informar aos superiores o que ultrapassar sua competência."
+      ],
+      "c": 3,
+      "e": "Segundo o art. 117 da Lei nº 14.133/2021, a execução do contrato deve ser acompanhada e fiscalizada por um ou mais fiscais da Administração. O fiscal anota em registro próprio todas as ocorrências relacionadas à execução do contrato e determina o que for necessário para regularizar as faltas ou os defeitos observados, informando a seus superiores aquelas que ultrapassarem sua competência, para que sejam adotadas as medidas cabíveis. Não cabe ao fiscal alterar projeto ou encargos sem aditamento formal, aplicar diretamente penalidade grave como a declaração de inidoneidade (privativa da autoridade competente) nem suspender o contrato por conta própria, sem respaldo da autoridade superior."
+    },
+    {
+      "id": "f20ab12d-aa56-405d-a6f3-a17d692eed86",
+      "hash": "7ce675a7f179eef78ea06013df6343bd3e68fd34b3a7af25251c50adaa861222",
+      "q": "Em uma instalação de infraestrutura do setor público, trabalhadores da manutenção preventiva atuam em contato habitual com o armazenamento e o manuseio de inflamáveis e combustíveis líquidos em quantidades superiores aos limites estabelecidos na legislação. Segundo o art. 193 da Consolidação das Leis do Trabalho (CLT) e a Norma Regulamentadora nº 16 (NR-16), a caracterização da periculosidade e a concessão do respectivo adicional ocorrem:",
+      "a": [
+        "Por perícia no local de trabalho feita por médico ou engenheiro do trabalho, com adicional de 30% sobre o salário base.",
+        "Pela simples previsão da atividade no contrato de trabalho, com adicional de 40% sobre a remuneração integral do trabalhador.",
+        "Por livre acordo coletivo de trabalho, com adicional de 20% incidente sobre o salário mínimo regional da categoria.",
+        "Pela emissão da Comunicação de Acidente do Trabalho (CAT), com pagamento retroativo de 30% sobre o total dos proventos."
+      ],
+      "c": 0,
+      "e": "Nos termos do art. 193, § 1º, da CLT e da NR-16, o trabalho em condições de periculosidade assegura ao empregado um adicional de 30% sobre o salário sem os acréscimos resultantes de gratificações, prêmios ou participações nos lucros (salário base), e a caracterização exige perícia a cargo de médico do trabalho ou engenheiro do trabalho (art. 195 da CLT). Prever a atividade no contrato de trabalho não basta, e 40% sobre a remuneração integral confunde a periculosidade com o adicional máximo de insalubridade. Acordo coletivo não caracteriza a periculosidade, e 20% sobre o salário mínimo remete à insalubridade de grau médio. A CAT registra acidentes já ocorridos e não parametriza previamente a periculosidade nem gera adicional retroativo."
+    },
+    {
+      "id": "fff17669-6fd1-421b-a660-456473fcb141",
+      "hash": "4284b1a94fec822328900ba8dbc402ad11f47a164e9cb691cf0a420959b05a35",
+      "q": "No exercício da Engenharia e da fiscalização técnica de obras e serviços prediais, o instrumento da Anotação de Responsabilidade Técnica (ART), instituído pela Lei nº 6.496/1977, constitui elemento central da segurança jurídica e da responsabilidade profissional. A respeito da ART, é correto afirmar:",
+      "a": [
+        "A falta de ART em contratos de obras e serviços sujeita o profissional ou a empresa a multa e demais cominações legais.",
+        "O registro da ART é de competência exclusiva do órgão contratante, que responde por seu preenchimento perante o Crea.",
+        "A ART de segurança do trabalho em canteiros de obras só pode ser formalizada por técnico de segurança do trabalho habilitado.",
+        "A emissão da ART é facultativa em reformas prediais, sendo obrigatória apenas na construção de novas edificações."
+      ],
+      "c": 0,
+      "e": "Segundo o art. 1º da Lei nº 6.496/1977, todo contrato, escrito ou verbal, para a execução de obras ou prestação de quaisquer serviços profissionais referentes à Engenharia, à Arquitetura e à Agronomia fica sujeito à ART, e o art. 3º prevê que a falta de ART sujeita o profissional ou a empresa a multa e demais cominações legais. As demais estão incorretas: o preenchimento e o recolhimento cabem ao profissional ou à empresa executante, não ao órgão contratante; a ART é instrumento dos profissionais registrados no Sistema Confea/Crea (técnicos de nível médio possuem o TRT junto ao CRT/CFT); e a ART é obrigatória também em reformas e laudos, não só em novas edificações."
+    },
+    {
+      "id": "3ec3a7cb-eef2-4b62-a7bb-33b39c059fef",
+      "hash": "2aae7ede3e26eca69231550a56894c1c12dffac79beb24ccc26b3be0f18219ae",
+      "q": "A respeito da abordagem ergonômica preconizada pela Norma Regulamentadora nº 17 (NR-17), no que tange à Avaliação Ergonômica Preliminar (AEP) e à Análise Ergonômica do Trabalho (AET), assinale a afirmativa correta:",
+      "a": [
+        "A AET deve ser realizada quando houver necessidade de avaliação mais aprofundada após a AEP ou quando sugerida pelo PCMSO.",
+        "A AEP substitui em definitivo a AET nas atividades em que o PCMSO identificar adoecimento ou nexo causal com o trabalho.",
+        "A AET é dispensada mesmo quando a AEP indicar situações complexas de trabalho, desde que seja fornecido mobiliário ajustável.",
+        "A AET deve ser realizada obrigatoriamente para todos os postos de trabalho da organização, independentemente da AEP ou do PCMSO."
+      ],
+      "c": 0,
+      "e": "Conforme a NR-17, a organização deve realizar a AET quando for observada necessidade de avaliação mais aprofundada a partir da AEP, quando identificada inadequação ou insuficiência das ações adotadas, quando sugerida pelo acompanhamento de saúde do trabalhador no âmbito do PCMSO ou quando indicada em investigações de acidentes e doenças relacionadas ao trabalho. A AEP não substitui a AET quando o PCMSO aponta adoecimento ou nexo causal: nesses casos a AET é exigida. Fornecer mobiliário ajustável não dispensa a AET quando a AEP indica necessidade de aprofundamento. E a AET não é exigida para todos os postos, mas só nas hipóteses específicas previstas na norma."
+    },
+    {
+      "id": "464e7d86-2e51-4dc9-a499-73496c58bd2d",
+      "hash": "e2ea57ef9d3d979a73107789277808bb89539271ba10f0cbd98225216cfe6afe",
+      "q": "A Câmara Municipal programou a readequação dos espaços do arquivo legislativo e a instalação de estantes deslizantes de alta densidade no pavimento superior do prédio administrativo. O Analista de Segurança do Trabalho, em atuação conjunta com a equipe de engenharia civil, deve pautar sua conduta técnica e fiscalizatória nas normas de engenharia estrutural e segurança predial. A esse respeito, assinale a afirmativa correta:",
+      "a": [
+        "Intervenção que altere elementos estruturais de edificação pública exige projeto, memorial de cálculo e ART de profissional habilitado.",
+        "A demolição parcial de alvenarias não estruturais em prédios públicos dispensa inspeção prévia e laudo de estabilidade das lajes adjacentes.",
+        "A sobrecarga acidental em arquivos deslizantes e depósitos de documentos é padronizada e dispensa análise da capacidade de suporte das lajes.",
+        "A responsabilidade técnica pela segurança da estrutura em reformas de edificações existentes dispensa ART, bastando comunicação formal ao SESMT."
+      ],
+      "c": 0,
+      "e": "Conforme a legislação do Sistema Confea/Crea (Lei nº 5.194/1966 e Lei nº 6.496/1977) e as normas de reformas em edificações (como a ABNT NBR 16280), qualquer alteração ou sobrecarga que possa afetar a segurança da estrutura exige avaliação técnica prévia, projeto e dimensionamento e ART de profissional legalmente habilitado. Dispensar a ART e bastar comunicação ao SESMT contraria a Lei nº 6.496/1977. A demolição de alvenarias, mesmo de vedação, pode alterar a distribuição de esforços em vigas e lajes ou atingir instalações embutidas, e exige verificação técnica preventiva. A sobrecarga em arquivos deslizantes não é padronizada nem imutável: esses arquivos concentram cargas elevadas e pedem verificação do carregamento real frente à capacidade resistente da laje."
+    },
+    {
+      "id": "4913f45c-99e8-42e0-aac3-0ced4015efbb",
+      "hash": "64fb122c73c1f6845cbbc1475cf6b993d265e58666cefff038d30eb786588c7c",
+      "q": "A Consolidação das Leis do Trabalho (CLT), em suas disposições gerais e no Capítulo V do Título II, prevê regras basilares sobre a contratação e a proteção aos trabalhadores. A respeito do registro de empregados previsto na legislação trabalhista, assinale a afirmativa correta:",
+      "a": [
+        "O empregador tem até 30 dias úteis, contados da admissão, para anotar na CTPS a função e a remuneração do empregado.",
+        "O registro de empregados só pode ser feito em livro físico encadernado, com apenas os dados da admissão e da remuneração.",
+        "O registro pode ser feito em livros, fichas ou sistema eletrônico, com a qualificação do trabalhador e os dados da admissão.",
+        "A falta de registro de empregado não gera autuação administrativa se a empresa comprovar o fornecimento tempestivo dos EPIs adequados."
+      ],
+      "c": 2,
+      "e": "Conforme o art. 41 da CLT, em todas as atividades é obrigatório ao empregador o registro dos respectivos trabalhadores, em livros, fichas ou sistema eletrônico, conforme instruções do Ministério do Trabalho, com a qualificação civil ou profissional de cada trabalhador, os dados relativos à admissão no emprego, a duração e efetividade do trabalho, as férias, os acidentes e demais circunstâncias que interessem à proteção do trabalhador. O registro não se limita a livro físico nem a dados de admissão e remuneração. A falta de registro é infração autônoma (art. 47 da CLT), que independe do fornecimento de EPIs. E, com a Lei de Liberdade Econômica e o art. 29 da CLT, o empregador tem até 5 (cinco) dias úteis a partir da admissão para anotar a CTPS, não 30 dias úteis."
+    },
+    {
+      "id": "af405824-ca6d-4159-b401-f6b01c3e7016",
+      "hash": "c836e6080a635212084f297bb30f8e2f2f12f1b4611f60ba3c5d9ed0f48b734d",
+      "q": "Na reestruturação do serviço de Ouvidoria e Atendimento Telefônico ao Cidadão da Câmara Municipal, o Analista de Segurança do Trabalho realizou a análise da jornada e pausas dos operadores de teleatendimento/telemarketing com base no Anexo II da Norma Regulamentadora nº 17 (NR-17). De acordo com as disposições normativas específicas desse anexo, deve ser assegurada:",
+      "a": [
+        "uma jornada de 8 horas diárias em atendimento ininterrupto, com pausas opcionais a critério do operador.",
+        "um limite diário de 4 horas de teleatendimento, sendo vedada qualquer prorrogação da jornada.",
+        "uma jornada de 6 horas diárias, com duas pausas de 10 minutos e 20 minutos para repouso e alimentação.",
+        "uma jornada de 7 horas diárias, com intervalo de 1 hora para almoço e sem previsão de pausas de descanso."
+      ],
+      "c": 2,
+      "e": "Conforme o Anexo II da NR-17, o tempo de trabalho em efetiva atividade de teleatendimento é de no máximo 6 horas diárias, com duas pausas de 10 minutos contínuos fora do posto de trabalho e intervalo para repouso e alimentação de 20 minutos. O limite de 4 horas não existe, pois a jornada padrão prevista é de até 6 horas. Jornada de 8 horas com pausas opcionais e jornada de 7 horas só com intervalo de almoço desrespeitam o limite diário e o sistema de pausas obrigatórias do anexo."
+    },
+    {
+      "id": "bc4fb1cb-0189-496b-b4cb-304b6e6b01ba",
+      "hash": "aca826e2033bed3338c2c683c078c8cf7de4b95d96f283eb284aa1929c1d6cce",
+      "q": "Durante a execução de obras de engenharia civil em prédios públicos, a gestão de sustentabilidade e de meio ambiente do trabalho exige diretrizes para o manejo adequado dos resíduos sólidos gerados no canteiro, consoante a Resolução CONAMA nº 307/2002 e a Lei nº 12.305/2010. Em consonância com a legislação ambiental aplicável, constitui medida técnica e legalmente correta:",
+      "a": [
+        "a compostagem anaeróbica de resíduos orgânicos da obra, com dispensa de tratamento de efluentes líquidos.",
+        "a incineração a céu aberto de entulho inerte para reduzir o volume antes do transporte à destinação final.",
+        "a execução de Plano de Gerenciamento de Resíduos da Construção Civil, com prioridade à não geração.",
+        "o envio de todas as classes de resíduos do canteiro aos aterros sanitários municipais de lixo domiciliar."
+      ],
+      "c": 2,
+      "e": "A elaboração e a execução de Plano de Gerenciamento de Resíduos da Construção Civil (PGRCC), com foco na não geração, redução, reutilização e reciclagem, refletem a ordem de prioridade da Lei nº 12.305/2010 (Política Nacional de Resíduos Sólidos) e as diretrizes da Resolução CONAMA nº 307/2002. Enviar todas as classes de resíduos a aterros de lixo domiciliar é incorreto, pois os resíduos da construção civil têm destinações específicas conforme a classe e não devem sobrecarregar aterros de lixo doméstico. A incineração a céu aberto de entulho é prática vedada e tipificada como crime ambiental. A compostagem anaeróbica com dispensa de tratamento de efluentes é inviável tecnicamente e ilegal para resíduos mistos de obras."
+    },
+    {
+      "id": "bef804e3-b929-4f63-8505-876b61af7928",
+      "hash": "e04e10ca2d16eeb31ffc1287b5152cecb5123b6d1bc2d0dc2496ef544a95cdea",
+      "q": "Durante as obras de reforma e modernização do plenário da Câmara Municipal, o Analista Legislativo de Segurança do Trabalho realizou inspeção técnica no canteiro de obras para assegurar a conformidade com a Norma Regulamentadora nº 18 (NR-18 – Segurança e Saúde no Trabalho na Indústria da Construção). Com base nas exigências da NR-18, é correto afirmar que:",
+      "a": [
+        "O canteiro deve ter PGR elaborado exclusivamente pelo contratante principal, dispensada a integração com os prestadores de serviços terceirizados.",
+        "A área de vivência deve ter vestiário, instalações sanitárias e local para refeições, sendo proibido o uso de contêineres marítimos adaptados.",
+        "Em periferias e vãos abertos com risco de queda de materiais, é obrigatório sistema de proteção coletiva com rodapé, guarda-corpo e tela.",
+        "A circulação em rampas e passarelas provisórias dispensa dispositivos antiderrapantes quando a inclinação for inferior a 30 graus do plano horizontal."
+      ],
+      "c": 2,
+      "e": "A NR-18 exige que aberturas em pisos e periferias de lajes ou estruturas com risco de queda de trabalhadores ou de projeção de materiais tenham fechamento provisório resistente ou sistema de proteção coletiva contra quedas (SPCQ), com travessão superior, travessão intermediário, rodapé e tela ou vedação entre o rodapé e o travessão superior. A NR-18 permite módulos habitacionais e contêineres adaptados na área de vivência, desde que atendidos conforto térmico, ventilação, iluminação, pé-direito mínimo e ausência de contaminação química, então a proibição está errada. O PGR da obra deve contemplar os riscos de todas as empresas subcontratadas e terceirizadas no canteiro, então a dispensa de integração está errada. Rampas e passarelas provisórias devem oferecer condições seguras de circulação, com piso antiderrapante e proteção lateral, e não são dispensadas disso pela inclinação."
+    },
+    {
+      "id": "c526ab70-b6e9-4732-a42c-49a56a8e08af",
+      "hash": "8fee2c8071907ab631b3dbe5add914106ac1edc226de6dcb9d5fd9acbec35e52",
+      "q": "A fiscalização de uma obra de adaptação predial na sede da Câmara Municipal visa a assegurar a plena conformidade das instalações com os parâmetros de acessibilidade a pessoas com deficiência ou mobilidade reduzida, previstos na norma ABNT NBR 9050. A respeito desses parâmetros técnicos, assinale a afirmativa correta.",
+      "a": [
+        "As bacias sanitárias acessíveis devem ter descarga de fácil acionamento, por alavanca ou sensor, e barras de apoio firmes.",
+        "As portas de sanitários e áreas de circulação acessíveis devem ter largura livre mínima de sessenta centímetros para a passagem de cadeirantes.",
+        "O piso tátil direcional deve ser empregado exclusivamente no topo e na base de escadas fixas, sendo proibido seu uso em corredores.",
+        "A inclinação transversal de calçadas acessíveis deve ser de no mínimo cinco por cento para acelerar o escoamento das águas pluviais."
+      ],
+      "c": 0,
+      "e": "A NBR 9050 exige, em sanitários acessíveis, bacias com mecanismo de descarga de fácil acionamento (alavanca ou sensor) e barras de apoio firmes, horizontais e verticais, para a transferência e o apoio seguros da pessoa com deficiência. A inclinação transversal de cinco por cento está incorreta, pois a norma fixa que a inclinação transversal máxima em rotas acessíveis e calçadas não pode superar 2% (ou até 3% em pisos não drenantes). Sessenta centímetros para portas também está errado, pois a largura livre mínima exigida é de oitenta centímetros (0,80 m). Restringir o piso direcional ao topo de escadas está errado: topo e base de escadas recebem piso tátil de ALERTA, enquanto o DIRECIONAL orienta o percurso e o fluxo em corredores e espaços amplos."
+    },
+    {
+      "id": "fba4a5bd-24f1-4b1c-b471-3c367814c7b3",
+      "hash": "574e0a13a0c4f92c95ab18b5245bfb5320ed50ad28dccb41b89a973a3dc909be",
+      "q": "Em matéria de Higiene Ocupacional, a avaliação de riscos químicos nos ambientes laborais envolve conceitos técnicos cruciais para a caracterização da exposição dos trabalhadores. Analise as afirmativas a seguir:\n\nI. O Valor Teto (Ceiling) representa a concentração que não pode ser ultrapassada em nenhum momento da jornada de trabalho.\nII. A poeira total respirável é caracterizada pela totalidade de partículas suspensas que atingem exclusivamente a cavidade nasal e a faringe, sendo incapazes de penetrar na região alveolar.\nIII. A amostragem com bombas de amostragem de vazão constante associadas a filtros ou tubos adsorventes constitui metodologia ativa de coleta para a quantificação de contaminantes químicos no ar.\n\nAssinale a opção correta:",
+      "a": [
+        "Apenas I e II são verdadeiras.",
+        "Apenas II e III são verdadeiras.",
+        "Apenas I e III são verdadeiras.",
+        "Todas as afirmativas são verdadeiras."
+      ],
+      "c": 2,
+      "e": "A afirmativa I é verdadeira: na higiene ocupacional e nos anexos da NR-15 e normas da Fundacentro (NHO), o Valor Teto (Ceiling / TLV-C) representa a concentração máxima permitida, que não pode ser excedida em momento algum da jornada. A afirmativa II é falsa: a fração respirável é definida pelas partículas de menor diâmetro aerodinâmico (corte em 4 µm segundo a ACGIH/ISO), que penetram profundamente nas vias aéreas inferiores e alcançam bronquíolos e alvéolos; a fração que fica na cavidade nasal e na faringe é a inalável ou torácica superior. A afirmativa III é verdadeira: bombas de fluxo contínuo configuram método ativo (sucção mecânica do ar) com retenção em filtros ou tubos de carvão/adsorventes. Logo, apenas I e III são verdadeiras; qualquer combinação que inclua a II, ou que declare todas verdadeiras, está errada."
+    }
+  ],
+  "inativar": []
+}

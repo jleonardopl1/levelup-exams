@@ -39,7 +39,8 @@ Elenco e faixas: `AGENTS.md` e `.claude/agents/README.md`.
 ## Armadilhas conhecidas
 
 Regras estáveis de stack (Deno/CI, 402 do gateway, Lovable Cloud/`drizzle/`/Vault, `has_role`, NFKC, typecheck,
-Mentor texto puro, limite do Free em UTC, migration `20261120130000`) estão em `rules/stack/`.
+Mentor texto puro, limite do Free em UTC, migration `20261120130000`, revisão de questão já publicada
+na mesma posição) estão em `rules/stack/`.
 
 - 🧲 Skill escrita à mão com `!` + crase ou `$` + letra executa comando ao carregar (achado no `unslop`); o validador do radar recusa fora do gerador.
 - 🌐 Proxy da sessão na nuvem bloqueia no curl `trendshift.io`, `github.com/trending` e `gist.githubusercontent.com`; a tarefa semanal do radar roda no ambiente "Level Up" (rede liberada).
@@ -64,13 +65,29 @@ Mentor texto puro, limite do Free em UTC, migration `20261120130000`) estão em 
   4. Conferir `20261117120000_radar_concursos.sql` e a publicação de `radar-concursos` (D4); depois, Admin → Radar → Verificar agora e ampliar fontes com o `curador-conteudo`.
   5. `pagamentos` e Financeiro acompanham em homologação uma compra de Plus e uma de Passe (checkout → acesso → comissão) e registram divergências (D11).
   6. **Login em produção** (handoff de 2026-11-19): o DNS de `rxsovhyimflzvxggppal.supabase.co` dava `NXDOMAIN` e o Lovable Cloud acusava `database is possibly not accessible`. O responsável do projeto original no Lovable Cloud restaura o acesso (sem trocar para o homônimo do Supabase pessoal); depois o `tester` confirma DNS e login até a página protegida.
-- **P1** (detalhe em [docs/colaboracao/backlog.md](docs/colaboracao/backlog.md)): 4 auditar `ia_diaria` · 5 harness Vitest do front · 6 painel de custo/lições de IA · 7 reportes viram lições · 8 Sentry e alerta de 402/falhas · 8a `plus_internal_grants` vs produção · 8b Mercado Pago pronto e desligado · 8c PGlite na CI · 8d Mercado Pago fase 4 · 8e exclusão de conta no app · 8f movimento reduzido · 8g consentimento antes do modelo · 8h Radar publica fatos sem revisão · 8i Radar `nome`/`esfera` sem portão · 8j Mercado Pago prévia/lembretes · 8k docs defasados e `radarDb` · 8l campanha do simulado · 8m testar skills dos cargos · 8n licença ORA 2.3 · 8o Firecrawl `proxy: basic` · 8p Stripe/PRs de implantação · 8q hook hawkscan.
+  7. **Questões sem pista (Câmara de Cuiabá, prova em 20/12):** o dono aplica `20261128120000_revisao_pistas_cmc26.sql`
+     e publica `generate-track-questions`, em qualquer ordem. Até lá a fábrica antiga publica ~90/dia com a correta
+     mais longa em ~50%, e o teto de 35% tira mais de circulação a cada dia. NOTICE esperadas (projeção de 28/11):
+     0 autorais e 0 da fábrica com pista; ~8 inativadas por pista; ~12 pelo teto (Sonorização); banco antigo ~22 (P1.8r).
+- **P1** (detalhe em [docs/colaboracao/backlog.md](docs/colaboracao/backlog.md)): 4 auditar `ia_diaria` (pista e explicação com letra: feito, PR #37; gabarito em lote: falta) · 5 harness Vitest do front · 6 painel de custo/lições de IA · 7 reportes viram lições · 8 Sentry e alerta de 402/falhas · 8a `plus_internal_grants` vs produção · 8b Mercado Pago pronto e desligado · 8c PGlite na CI · 8d Mercado Pago fase 4 · 8e exclusão de conta no app · 8f movimento reduzido · 8g consentimento antes do modelo · 8h Radar publica fatos sem revisão · 8i Radar `nome`/`esfera` sem portão · 8j Mercado Pago prévia/lembretes · 8k docs defasados e `radarDb` · 8l campanha do simulado · 8m testar skills dos cargos · 8n licença ORA 2.3 · 8o Firecrawl `proxy: basic` · 8p Stripe/PRs de implantação · 8q hook hawkscan · 8r banco antigo (sem matéria) com pista · 8s erradas caricatas e métrica de chute.
 - **P2** (mesmo arquivo): 9 FSRS · 10 TRI · 11 Mentor com ferramentas · 12 app nas lojas (D5). **Referências:** 13–20 (17a: coletor JSON/RSS do Radar). **Pilotos do radar:** 21 Firecrawl (sem fonte-alvo; dono aplica `20261123120000` e `20261124120000`) · 22 elephant-goldfish · 23 unslop no Quiz · 24 ts-reset (`quizSession.ts:48`). **P3:** B2B, CAT, MCP de conteúdo.
 
 ---
 
 ## Handoff mais recente
 <!-- Sempre o topo = o mais recente. Template: docs/colaboracao/handoff-template.md -->
+
+### 2026-11-28 · Fim da pista de tamanho nas questões da Câmara de Cuiabá (`curador-conteudo` + `engenheiro-ia` + `supabase-db`)
+
+- **Objetivo da sessão:** alunos acertavam "no automático" porque a correta era a mais longa. Revisar toda a trilha e endurecer a fábrica no padrão da Selecon ([PR #37](https://github.com/jleonardopl1/levelup-exams/pull/37)).
+- **Diagnóstico:** correta mais longa em 66% das autorais (acaso = 25%) e 51% das `ia_diaria`; 10% das explicações da fábrica citavam letra.
+- **O que mudou:** régua `length-cue.ts` e teto de 35% por matéria na fábrica, no seed e na CI (`scripts/audit-questions.mjs`); prompts `elaborador`/`revisor@2026-11-24`. Conteúdo: 626 autorais (7–31% por matéria, 0 com pista), 233 da fábrica reescritas, 115 explicações sem letra, 1 inativada; gabarito e posição iguais. Migration `20261128120000` reproduzível (`--base 2442cf4`). Regras de revisão de questão publicada promovidas para `rules/stack/content-questions.md`; comandos e portão, para o `CLAUDE.md`.
+- **Testado:** `test:unit` 110/0 falhas; `deno test` 104; `deno check`; typecheck; lint 0 erros; build; CI verde; PGlite (revisão, Mercado Pago, proposta Plus); 234 `id`/`hash` conferidos em produção (só SELECT).
+- **Não testado:** a migration no banco real e a fábrica nova com modelo de verdade.
+- **Decisões tomadas:** nenhuma D nova. **Armadilhas novas:** nenhuma no estado vivo (foram direto para `rules/`).
+- **Bloqueios / pendências:** P0.7 (dono); P1.8r e 8s; dúvidas de conteúdo no PR #37.
+- **Próximo passo sugerido:** depois da publicação, repetir por 7 dias o SELECT de pista por matéria (P1.4) e o `curador-conteudo` tratar o P1.8s.
+- **Compactação (fechamento):** handoff de 2026-11-27 retirado (D16 já no `CLAUDE.md`); P0.7 e este handoff enxugados.
 
 ### 2026-11-28 · Compactação do estado vivo e plugins da conta (`gerente-contexto` + `coordenador`)
 
@@ -83,23 +100,3 @@ Mentor texto puro, limite do Free em UTC, migration `20261120130000`) estão em 
 - **Armadilhas novas:** nenhuma.
 - **Bloqueios / pendências:** o dono desliga plugins e conectores sem uso (custo fixo por sessão).
 - **Próximo passo sugerido:** orquestrador roda os validadores e corrige links; `frontend` resolve o P1.8k (`radarDb`).
-
-### 2026-11-27 · Modelo por faixa e economia de tokens (`coordenador` + `gerente-contexto`)
-
-- **Objetivo da sessão:** reduzir tokens e usar o modelo adequado por faixa.
-- **O que mudou:** os 17 agentes saem de `model: inherit` para `model` e `effort` por faixa; os 9 sem `tools` ganham lista explícita, sem MCP nem `Agent`. `explore.md` substitui o Explore embutido (Haiku) e `.claude/settings.json` define `CLAUDE_CODE_SUBAGENT_MODEL=sonnet`. Gatilhos e economia em `.claude/agents/README.md`. Handoffs de 10 para 3.
-- **Testado:** `bun run test:unit` → 106 aprovados, 2 pulados, 0 falhas; fichas, skills, referências e radar validados; `model`, `effort` e `tools` dos 18 agentes conferidos por script.
-- **Não testado:** a escolha real de modelo numa sessão nova; se todo modelo aceita o mesmo `effort`.
-- **Decisões tomadas:** D16.
-- **Armadilhas novas:** subagente sem `tools` herda tudo.
-- **Bloqueios / pendências:** o custo fixo vem de plugins e conectores da conta, fora do repositório; só o dono desliga, no claude.ai.
-
-### 2026-11-24 · Radar: Cebraspe e Selecon sem Firecrawl (`curador-conteudo`)
-
-- **Objetivo da sessão:** achar alternativa sem renderização para as duas fontes "dinâmicas" (backlog 17 e 21).
-- **O que mudou:** migration `20261124120000_radar_sources_urls_estaticas.sql` troca URL e nome das duas fontes desligadas, zera o retrato e deixa `render_mode = 'direto'`, sem ligar nenhuma (só toca fonte desligada e sem colisão de URL). Também `docs/RADAR_CONCURSOS.md` (limites, "Fontes conferidas") e `docs/PASSO_A_PASSO_DONO.md` §5. Evidências: `cebraspe.org.br/concursos/` é React vazio; `/noticias/` tem 73 links e os dados do concurso; a API JSON do Cebraspe responde sem token (item 17a); `selecao.net.br` só diz "Cliente não encontrado" e `*.selecao.net.br` tem Turnstile; `selecon.org.br/concursos/` lista 12 concursos; DOU e INLABS bloqueados; Querido Diário não substitui a banca.
-- **Testado:** PGlite com todas as migrations → `mercadopago.validate.mjs` e `proposta-plus/validate.mjs`: "Todos os testes passaram"; validação própria da migration, 18 verificações ok; `bun run test:unit` → 106 aprovados, 0 falhas, 2 pulados.
-- **Não testado:** primeira coleta real com Batedor e Verificador (sem modelo na sessão).
-- **Decisões tomadas:** nenhuma; ligar fontes é do dono (D4).
-- **Bloqueios / pendências:** dono aplica a `20261124120000` e decide ligar `cebraspe.org.br/noticias/` (guia §5.2–5.3); `edge-functions` + `engenheiro-ia`: 17a. Não re-rode a `20261117120000` (recria as URLs antigas, desligadas; inofensivo). Passos manuais do dono: `docs/PASSO_A_PASSO_DONO.md`.
-- **Próximo passo sugerido:** dono aplica e liga a fonte; o `curador-conteudo` confere em Admin → Radar a primeira coleta (PC/PE e SEAP/PE).

@@ -1,0 +1,25 @@
+{
+  "slug": "cmc26-raciocinio-logico",
+  "questions": [
+    {
+      "id": "16b7ad4a-4585-4263-9af2-bfbd72eb584d",
+      "hash": "8d9810da9de918f6b4a5490309f243e4bf4d4d7b45e104f58cbf82ad7d1941f6",
+      "e": "A declaração tem a estrutura de uma conjunção, p ∧ q, com p = 'a sessão plenária foi transmitida' e q = 'o relatório da CPI foi lido'. Pelas Leis de De Morgan, ~(p ∧ q) ≡ ~p ∨ ~q; logo, a negação é 'a sessão plenária não foi transmitida OU o relatório da CPI não foi lido'. A que mantém o 'e' e nega só o segundo termo, e a que mantém o 'e' e nega só o primeiro, não negam a conjunção. A condicional 'se foi transmitida, então foi lido' não é equivalente à negação."
+    },
+    {
+      "id": "32116310-7b9b-4475-b943-680c3333deed",
+      "hash": "3e76236aa5988d6d7da137c66102df0f39b4e140a949963c8adbbc2082bd77a4",
+      "e": "A disjunção inclusiva é comutativa, então (p ∨ q) tem a mesma tabela-verdade de (q ∨ p). Uma bicondicional é verdadeira sempre que os dois lados têm o mesmo valor lógico; como (p ∨ q) e (q ∨ p) coincidem nas 4 linhas, P é verdadeira em todas elas, ou seja, é uma tautologia. Dizer que P é contradição erra, pois ela nunca é falsa nem sempre falsa. Dizer que P é falsa em exatamente duas linhas erra, pois não há nenhuma linha falsa. Dizer que P é contingência dependente de p erra, pois seu valor não depende de p."
+    },
+    {
+      "id": "a923bf5c-3b19-4909-9aef-f0b4435169a2",
+      "hash": "10b7dfd40cf8841b0bd80c98204565665fd05a54a78735ef4ab2c98ceb2bfdff",
+      "e": "Em uma condicional p → q, o antecedente p é condição suficiente para o consequente q, e q é condição necessária para p. Aqui, p = 'a Câmara aprova o relatório financeiro' e q = 'as contas estão em dia'; logo, estar em dia com a prestação de contas é condição necessária para a aprovação do relatório. Dizer que estar em dia é condição suficiente para a aprovação inverte a suficiência. Dizer que a aprovação é condição necessária para estar em dia inverte a necessidade. Dizer que estar em dia é suficiente e necessária exigiria uma bicondicional ('se e somente se'), que não é o caso."
+    },
+    {
+      "id": "ad3eac54-1ff2-4e90-b415-898662b13c68",
+      "hash": "f255226e54debad658eee7b8a8186c17832d1e381907b91f556c0952b135632b",
+      "e": "O conjunto tem 7 algarismos distintos, {1, 2, 3, 5, 7, 8, 9}, e o código tem 3 algarismos distintos em que a ordem importa (123 é diferente de 321). É um arranjo simples de 7 elementos tomados 3 a 3: 7 opções para a primeira posição, 6 para a segunda e 5 para a terceira, ou seja, 7 × 6 × 5 = 210 códigos. Os valores 90, 120 e 240 não resultam desse produto e vêm de erros na contagem dos elementos ou na operação aritmética."
+    }
+  ]
+}

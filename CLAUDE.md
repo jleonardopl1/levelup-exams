@@ -80,8 +80,11 @@ Plataforma gamificada de estudos para concursos públicos, vestibulares e ENEM (
 - testes unitários (lógica pura do front + guardrails): `bun run test:unit` (`node --test`, Node 22.18+)
 - testes das Edge Functions: `bun run test:edge` (requer Deno 2)
 - testes de banco (PGlite, fora da CI): `npm i --no-save @electric-sql/pglite@0.5.16` e então
-  `node docs/proposta-plus/validate.mjs` e `node supabase/tests/mercadopago.validate.mjs`
+  `node docs/proposta-plus/validate.mjs`, `node supabase/tests/mercadopago.validate.mjs` e
+  `node supabase/tests/question-revision.validate.mjs <base> <migration>`
 - seed das trilhas: `bun run build:trilhas`
+- auditoria de pistas nas questões: `node scripts/audit-questions.mjs <trilha>` (roda no `test:unit` e no seed) ·
+  revisão de questão já publicada: `node scripts/build-question-revision.mjs` (`rules/stack/content-questions.md`)
 - skills dos cargos: `node ops/agentes/skills.mjs` (depois de mudar o catálogo; `--check` roda no `test:unit`)
 - radar de repositórios: `node ops/radar-repositorios/radar.mjs relatorio` (depois de mudar o catálogo; `validar` roda no `test:unit`)
 - migrations: `supabase db push` (remoto exige aprovação do dono) · deploy de função: `supabase functions deploy <nome>`
@@ -118,6 +121,8 @@ Plataforma gamificada de estudos para concursos públicos, vestibulares e ENEM (
 - **Fábrica de questões** (`generate-track-questions`): Elaborador → portão determinístico →
   Solucionador(es) **cego(s)** ∥ Revisor técnico → consenso → Árbitro só nas divergências →
   publicação; reprovações viram **lições** por matéria (`ai_lessons`) que voltam ao Elaborador.
+  O portão usa a régua de pista de tamanho (`length-cue.ts`, a mesma do seed e da CI) e o teto de 35%
+  de correta mais longa por matéria (`longestBudget`); padrão da banca em `rules/stack/content-questions.md`.
   Modelos por papel: `QUESTION_MODEL`, `QUESTION_REVIEW_MODEL`, `QUESTION_SOLVER_MODELS`,
   `QUESTION_ARBITER_MODEL`; `QUESTION_PIPELINE=classic` desliga solucionador/árbitro.
 - Mentor (`ai-mentor`, streaming, `MENTOR_MODEL`) e discursiva (`essay-review`, `ESSAY_MODEL`)
@@ -157,7 +162,8 @@ Utilidades em `_shared/` (CORS por lista de origens, auth, rate limit atômico, 
 
 Fundação multiagente (2026-11-16): governança AGENTS-COLLAB, CI, camada de IA compartilhada e
 fábrica de questões multiagente. Radar de Concursos (2026-11-17): monitoramento de editais e
-novas trilhas por um grupo de agentes hierárquico. Próximos passos e backlog priorizado em `AGENTS-COLLAB.md` e
+novas trilhas por um grupo de agentes hierárquico. Questões sem pista de forma (2026-11-28): régua de
+tamanho e teto por matéria na fábrica, seed e CI, e revisão de toda a trilha da Câmara de Cuiabá. Próximos passos e backlog priorizado em `AGENTS-COLLAB.md` e
 `docs/ARQUITETURA_MULTIAGENTE.md` §10.
 
 ## Fora de escopo

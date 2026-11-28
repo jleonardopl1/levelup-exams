@@ -5,8 +5,9 @@ O P0 e os títulos do P1 ficam em `AGENTS-COLLAB.md`; o detalhe mora aqui. **Os 
 
 ## P1 — próximas 2–4 semanas
 
-- 4. Auditar questões `ia_diaria` publicadas: explicação com letras (o embaralhamento quebra explicação que
-  cita letra; `shuffleAlternatives` já não embaralha nesse caso) e gabarito (Solucionador cego em lote).
+- 4. Auditar questões `ia_diaria` publicadas. **Feito em 2026-11-28** (PR #37): pista de tamanho e explicação
+  com letra nas 19 matérias da Câmara de Cuiabá. **Falta:** gabarito em lote (Solucionador cego) e repetir a
+  auditoria (`question_length_cue` + regex de letra, SELECT no PR #37) depois da fábrica nova publicada.
 - 5. Harness de testes do front (Vitest + Testing Library) para `lib/` e hooks críticos (`tester`).
 - 6. Painel admin: custo/latência por agente (de `ai_runs`) e curadoria de `ai_lessons`.
 - 7. Reportes de alunos resolvidos como "gabarito errado" viram lições (fonte `aluno`, cercadas).
@@ -62,6 +63,14 @@ O P0 e os títulos do P1 ficam em `AGENTS-COLLAB.md`; o detalhe mora aqui. **Os 
 - 8q. Hook do plugin `stackhawk-hawkscan` (da conta do dono, fora do projeto): procura "git commit" na
   saída inteira do Bash e injeta "Fix all findings, commit fixes, then rescan" até em agentes só de leitura.
   Não é instrução do dono. Decisão do dono: manter o plugin ou corrigir o filtro (`tool_input.command`).
+- 8r. **Banco antigo com pista:** 40 questões ativas sem matéria (anteriores às trilhas; 30 só em produção,
+  fora do repositório), ~22 com a correta muito mais longa. A migration `20261128120000` corrige a única que
+  vem de migration e conta as demais na NOTICE. Decidir com o dono: revisar (exportar por SELECT, mesmo fluxo
+  das `ia_diaria`) ou inativar.
+- 8s. **Erradas caricatas da fábrica antiga:** parte das `ia_diaria` (ex.: Cerimonial) tem erradas elimináveis
+  por bom senso; a revisão de 2026-11-28 tratou o tamanho e as que foram reescritas. A fábrica nova reprova isso
+  (prompt do Revisor). Medir no painel a "acurácia do chute pela forma" (marcar a mais longa; descartar a maior e
+  a menor) por matéria — script de referência no PR #37 — e revisar as matérias acima de 30%.
 
 ## P2 — próximos 1–3 meses
 

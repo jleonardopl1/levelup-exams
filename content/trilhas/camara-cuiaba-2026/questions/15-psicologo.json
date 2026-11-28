@@ -6,13 +6,14 @@
 "d": "Médio",
 "q": "A Lei nº 4.119/1962, que regulamenta a profissão de psicólogo, estabelece como função privativa do psicólogo a utilização de métodos e técnicas psicológicas com o objetivo de:",
 "a": [
-"diagnóstico psicológico, orientação e seleção profissional, orientação psicopedagógica e solução de problemas de ajustamento",
-"prescrição de medicamentos psiquiátricos",
-"realização de perícias médicas",
-"emissão de atestados de saúde física"
+"diagnóstico psicológico, orientação e seleção profissional",
+"diagnóstico de doenças orgânicas e prescrição de medicamentos",
+"perícia médico-legal e emissão de atestados de saúde física",
+"fiscalização do exercício profissional e aplicação de sanções"
 ],
 "c": 0,
-"e": "Art. 13, § 1º, da Lei 4.119/1962."
+"e": "Art. 13, § 1º, da Lei 4.119/1962: diagnóstico psicológico, orientação e seleção profissional, orientação psicopedagógica e solução de problemas de ajustamento. Diagnóstico de doenças e prescrição de medicamentos são atos médicos, a perícia médico-legal e o atestado de saúde física são atos da medicina, e a fiscalização do exercício profissional e a aplicação de sanções cabem aos Conselhos de Psicologia.",
+"k": "be667095455db7c9"
 },
 {
 "t": "Código de Ética",
@@ -32,52 +33,56 @@
 "d": "Médio",
 "q": "Segundo o Código de Ética do Psicólogo, nas situações em que se configure conflito entre as exigências decorrentes do sigilo e as afirmações dos princípios fundamentais, a decisão de quebra de sigilo deve basear-se:",
 "a": [
-"na busca do menor prejuízo, restringindo-se a prestar as informações estritamente necessárias",
-"na vontade da instituição empregadora",
-"na solicitação de qualquer familiar",
-"na conveniência do psicólogo"
+"na busca do menor prejuízo, revelando só o estritamente necessário",
+"na vontade da instituição empregadora, revelando o necessário ao serviço",
+"na solicitação de familiar do usuário, com relato integral do caso",
+"no juízo do próprio psicólogo, com revelação ampla ao interessado"
 ],
 "c": 0,
-"e": "Art. 10 e parágrafo único do Código de Ética."
+"e": "Art. 10 e parágrafo único do Código de Ética: a quebra do sigilo baseia-se na busca do menor prejuízo e restringe-se às informações estritamente necessárias. Nem a vontade da instituição empregadora, nem a solicitação de familiares, nem a conveniência do psicólogo justificam a quebra, e a revelação ampla ou integral do caso contraria a restrição ao estritamente necessário.",
+"k": "61d5ae3ca1d581c1"
 },
 {
 "t": "Código de Ética - vedações",
 "d": "Médio",
 "q": "É vedado ao psicólogo, segundo o Código de Ética:",
 "a": [
-"induzir a convicções políticas, filosóficas, morais, ideológicas, religiosas, de orientação sexual ou a qualquer tipo de preconceito",
-"prestar serviços em instituições públicas",
-"atuar em equipes multiprofissionais",
-"registrar seus atendimentos em prontuário"
+"induzir a convicções religiosas ou ideológicas no exercício da profissão",
+"recusar atendimento fora de sua competência técnica, encaminhando o usuário",
+"registrar a evolução dos atendimentos em prontuário, com sigilo",
+"atuar em equipe multiprofissional, compartilhando informações necessárias"
 ],
 "c": 0,
-"e": "Art. 2º, b, do Código de Ética."
+"e": "Art. 2º, b, do Código de Ética veda induzir a convicções políticas, filosóficas, morais, ideológicas, religiosas, de orientação sexual ou a qualquer tipo de preconceito no exercício profissional. Encaminhar o usuário quando a demanda foge da competência técnica, registrar os atendimentos e atuar em equipe multiprofissional (resguardado o sigilo) são condutas permitidas ou até exigidas pelo Código.",
+"k": "aa33a920d987706e"
 },
 {
 "t": "Código de Ética - crianças e adolescentes",
 "d": "Difícil",
 "q": "Para o atendimento não eventual de criança ou adolescente, o psicólogo deve, em regra, obter:",
 "a": [
-"autorização de ao menos um de seus responsáveis, observadas as determinações da legislação vigente",
-"autorização judicial em todos os casos",
-"autorização do Conselho Tutelar",
-"apenas o consentimento verbal da criança"
+"autorização de ao menos um de seus responsáveis legais",
+"autorização expressa de ambos os genitores, sem exceção",
+"autorização judicial prévia da Vara da Infância e Juventude",
+"comunicação prévia ao Conselho Tutelar da localidade"
 ],
 "c": 0,
-"e": "Art. 8º do Código de Ética. Na impossibilidade, comunicam-se as autoridades competentes, nos termos do ECA."
+"e": "Art. 8º do Código de Ética: exige-se a autorização de ao menos um dos responsáveis, observada a legislação vigente. Não se exige a anuência de ambos os genitores, nem autorização judicial ou do Conselho Tutelar como regra. Na impossibilidade de obter a autorização, comunicam-se as autoridades competentes, nos termos do ECA.",
+"k": "f38363642325ef93"
 },
 {
 "t": "Código de Ética - equipe",
 "d": "Médio",
 "q": "Ao trabalhar em equipe multiprofissional, o psicólogo, segundo o Código de Ética:",
 "a": [
-"compartilha somente as informações relevantes para qualificar o serviço prestado, resguardando o caráter confidencial das comunicações",
-"deve compartilhar todo o conteúdo dos atendimentos",
-"não pode compartilhar nenhuma informação",
-"subordina-se tecnicamente aos demais profissionais"
+"compartilha só as informações relevantes, resguardando a confidencialidade",
+"compartilha o conteúdo integral dos atendimentos com os demais membros",
+"compartilha informações somente mediante autorização judicial, mesmo na equipe",
+"compartilha informações relevantes, sem dever de manter o caráter confidencial"
 ],
 "c": 0,
-"e": "Art. 6º, b, do Código de Ética."
+"e": "Art. 6º, b, do Código de Ética: o psicólogo compartilha somente as informações relevantes para qualificar o serviço prestado, resguardando o caráter confidencial das comunicações. Compartilhar todo o conteúdo viola o sigilo; exigir autorização judicial para o diálogo dentro da equipe é desnecessário; e o dever de confidencialidade se mantém mesmo no compartilhamento.",
+"k": "9fdbfbea2a307433"
 },
 {
 "t": "Documentos psicológicos",
@@ -110,13 +115,14 @@
 "d": "Médio",
 "q": "O parecer psicológico, segundo a Resolução CFP nº 06/2019, caracteriza-se por:",
 "a": [
-"ser um pronunciamento técnico que responde a uma questão-problema específica do campo psicológico, fundamentado em referencial teórico",
-"registrar o comparecimento do usuário",
-"ser emitido somente após psicoterapia",
-"certificar aptidão para porte de arma, exclusivamente"
+"ser um pronunciamento técnico sobre questão específica, com fundamentação teórica",
+"ser o resultado de processo de avaliação psicológica, com análise e conclusões",
+"informar fatos objetivos do atendimento, sem registrar estado psicológico",
+"certificar uma condição psicológica do usuário, com base em avaliação prévia"
 ],
 "c": 0,
-"e": "O parecerista analisa a questão e manifesta-se tecnicamente, sem necessariamente realizar avaliação do sujeito."
+"e": "Pela Resolução CFP 06/2019, o parecer é um pronunciamento técnico que responde a uma questão-problema específica do campo psicológico, fundamentado em referencial teórico, sem necessariamente haver avaliação do sujeito. O resultado de processo de avaliação, com procedimentos, análise e conclusões, é o laudo; a informação de fatos objetivos sem estado psicológico é a declaração; a certificação de condição psicológica é o atestado.",
+"k": "b6170fcbd2ff6bbb"
 },
 {
 "t": "Documentos psicológicos",
@@ -136,13 +142,14 @@
 "d": "Médio",
 "q": "Segundo a LOAS (Lei nº 8.742/1993), a assistência social é:",
 "a": [
-"direito do cidadão e dever do Estado, política de seguridade social não contributiva",
-"benefício contributivo vinculado à previdência",
-"ação de caridade de entidades privadas",
-"política exclusiva para trabalhadores formais"
+"direito do cidadão e dever do Estado, de caráter não contributivo",
+"direito de quem contribui à previdência, de caráter contributivo",
+"dever do Estado, sem direito subjetivo do cidadão, de caráter não contributivo",
+"dever da sociedade civil, executada por entidades filantrópicas"
 ],
 "c": 0,
-"e": "Art. 1º da LOAS; integra o tripé da seguridade social com saúde e previdência (art. 194 da CF)."
+"e": "Art. 1º da LOAS: a assistência social é direito do cidadão e dever do Estado, política de seguridade social não contributiva, que integra o tripé da seguridade social com saúde e previdência (art. 194 da CF). Não depende de contribuição prévia, não é mera ação voluntária ou filantrópica e o cidadão tem direito a ela.",
+"k": "50d43af765846589"
 },
 {
 "t": "SUAS - proteção básica",
@@ -163,12 +170,13 @@
 "q": "O Serviço de Proteção e Atendimento Especializado a Famílias e Indivíduos (PAEFI), destinado a situações de violação de direitos, é ofertado no:",
 "a": [
 "CREAS, na Proteção Social Especial de Média Complexidade",
-"CRAS, na Proteção Social Básica",
-"abrigo institucional, na Alta Complexidade",
-"UBS, na Atenção Primária à Saúde"
+"CRAS, na Proteção Social Básica, de caráter preventivo",
+"abrigo, na Proteção Social Especial de Alta Complexidade",
+"CAPS, na Atenção Psicossocial especializada do SUS"
 ],
 "c": 0,
-"e": "Situações de violência, abuso, exploração e descumprimento de medidas protetivas são acompanhadas pelo PAEFI."
+"e": "O PAEFI é ofertado no CREAS, na Proteção Social Especial de Média Complexidade, e acompanha situações de violência, abuso, exploração e descumprimento de medidas protetivas. O CRAS oferta o PAIF na Proteção Social Básica; o abrigo integra a Alta Complexidade (acolhimento); o CAPS pertence à saúde, não à assistência social.",
+"k": "c6cd0f0b7e6c0dcc"
 },
 {
 "t": "SUAS - alta complexidade",
@@ -201,13 +209,14 @@
 "d": "Médio",
 "q": "O Benefício de Prestação Continuada (BPC) garante um salário mínimo mensal:",
 "a": [
-"à pessoa com deficiência e à pessoa idosa com 65 anos ou mais que comprovem não possuir meios de prover a própria manutenção nem de tê-la provida por sua família",
-"a todos os desempregados",
-"às gestantes de baixa renda, por 12 meses",
-"aos trabalhadores rurais aposentados"
+"à pessoa com deficiência e à pessoa idosa de 65 anos ou mais em situação de baixa renda",
+"à pessoa com deficiência e à pessoa idosa de 60 anos ou mais, mediante contribuição prévia ao INSS",
+"à pessoa idosa de 65 anos ou mais e à gestante, independentemente da renda familiar",
+"à pessoa desempregada e à pessoa idosa de 65 anos ou mais, por prazo de 12 meses"
 ],
 "c": 0,
-"e": "Art. 20 da LOAS. O critério de renda familiar per capita é de até 1/4 do salário mínimo, admitida flexibilização em regulamento."
+"e": "Art. 20 da LOAS: o BPC garante um salário mínimo mensal à pessoa com deficiência e à pessoa idosa com 65 anos ou mais que comprovem não possuir meios de prover a própria manutenção nem de tê-la provida por sua família. O critério de renda familiar per capita é de até 1/4 do salário mínimo, admitida flexibilização em regulamento. O benefício independe de contribuição, a idade é de 65 anos (não 60), exige comprovação de baixa renda e não tem prazo de 12 meses nem se destina a gestantes ou desempregados.",
+"k": "b6b7049747be44f5"
 },
 {
 "t": "Referência e contrarreferência",
@@ -227,13 +236,14 @@
 "d": "Médio",
 "q": "A psicologia sócio-histórica, desenvolvida no Brasil por Silvia Lane, entende o sujeito:",
 "a": [
-"como ser histórico e social, constituído nas relações sociais e na atividade, a partir de referenciais do materialismo histórico-dialético",
-"como entidade isolada e determinada apenas biologicamente",
-"como mero conjunto de reflexos condicionados",
-"a partir exclusivamente do inconsciente individual"
+"como ser histórico e social, constituído nas relações sociais e na atividade",
+"como produto de estágios biológicos universais, independentes das relações sociais",
+"como ser movido por pulsões inconscientes, que determinam sua vida social",
+"como ser que responde a estímulos do ambiente, sem consciência nem história"
 ],
 "c": 0,
-"e": "Categorias centrais: atividade, consciência, identidade, afetividade e linguagem."
+"e": "A psicologia sócio-histórica, de Silvia Lane, entende o sujeito como ser histórico e social, constituído nas relações sociais e na atividade, com base no materialismo histórico-dialético. Categorias centrais: atividade, consciência, identidade, afetividade e linguagem. A visão de estágios biológicos universais, a pulsional e a de resposta a estímulos pertencem a outras matrizes teóricas.",
+"k": "a9feff8015c5a6f7"
 },
 {
 "t": "Psicologia social",
@@ -253,39 +263,42 @@
 "d": "Médio",
 "q": "Na perspectiva da psicologia social comunitária, a atuação do psicólogo deve priorizar:",
 "a": [
-"o fortalecimento da participação, da autonomia e do protagonismo da comunidade na transformação de sua realidade",
-"a substituição da comunidade nas decisões",
-"o atendimento clínico individual exclusivo",
-"a culpabilização dos indivíduos por sua condição"
+"o fortalecimento da autonomia e do protagonismo da comunidade na transformação da realidade",
+"a transmissão de saberes técnicos, cabendo à comunidade adotar as soluções do profissional",
+"a adaptação dos indivíduos às condições existentes, com foco no atendimento clínico individual",
+"a condução das ações por lideranças externas, com decisões tomadas pela equipe técnica"
 ],
 "c": 0,
-"e": "A Psicologia da Libertação (Martín-Baró) e a psicologia comunitária latino-americana enfatizam conscientização e transformação social."
+"e": "Na psicologia social comunitária, o psicólogo prioriza o fortalecimento da participação, da autonomia e do protagonismo da comunidade na transformação de sua realidade. A Psicologia da Libertação (Martín-Baró) e a psicologia comunitária latino-americana enfatizam conscientização e transformação social, e não a adaptação, a tutela técnica ou a decisão externa.",
+"k": "0406ebb01f9674d2"
 },
 {
 "t": "Grupos",
 "d": "Médio",
 "q": "Na teoria do grupo operativo de Pichon-Rivière, o grupo é definido como um conjunto de pessoas reunidas em torno de uma:",
 "a": [
-"tarefa, com objetivos comuns, articuladas por mútua representação interna",
-"liderança autoritária",
-"terapia individual compartilhada",
-"competição entre membros"
+"tarefa comum, articuladas por mútua representação interna",
+"figura de autoridade, articuladas por vínculos de obediência",
+"norma institucional, articuladas por vínculos de subordinação",
+"afinidade pessoal, articuladas pela amizade entre os membros"
 ],
 "c": 0,
-"e": "Conceitos: tarefa explícita e implícita, emergente, porta-voz, papéis, verticalidade e horizontalidade."
+"e": "Para Pichon-Rivière, o grupo operativo é um conjunto de pessoas com objetivos comuns, reunidas em torno de uma tarefa e articuladas por mútua representação interna. Não se define pela autoridade, pela subordinação a normas nem pela amizade. Conceitos: tarefa explícita e implícita, emergente, porta-voz, papéis, verticalidade e horizontalidade.",
+"k": "44d108ac12830e73"
 },
 {
 "t": "Desenvolvimento humano - Piaget",
 "d": "Médio",
 "q": "Segundo Piaget, a fase em que a criança desenvolve a conservação de quantidades e a reversibilidade do pensamento, operando sobre objetos concretos, é a:",
 "a": [
-"operatória concreta (aproximadamente dos 7 aos 11/12 anos)",
-"sensório-motora (0 a 2 anos)",
-"pré-operatória (2 a 7 anos)",
-"operatória formal (a partir dos 12 anos)"
+"operatória concreta (aproximadamente 7 a 11 anos)",
+"sensório-motora (aproximadamente 0 a 2 anos)",
+"pré-operatória (aproximadamente 2 a 7 anos)",
+"operatória formal (aproximadamente 12 anos em diante)"
 ],
 "c": 0,
-"e": "O pensamento hipotético-dedutivo surge na fase operatória formal."
+"e": "Na fase operatória concreta (cerca de 7 a 11/12 anos), a criança conquista a conservação de quantidades e a reversibilidade do pensamento, operando sobre objetos concretos. Na sensório-motora (0 a 2 anos) ainda não há operações, na pré-operatória (2 a 7 anos) falta a reversibilidade, e o pensamento hipotético-dedutivo surge na operatória formal.",
+"k": "09785d010f75adc4"
 },
 {
 "t": "Desenvolvimento humano - Vygotsky",
@@ -293,12 +306,13 @@
 "q": "Para Vygotsky, a distância entre o que a criança consegue fazer sozinha e o que consegue fazer com a ajuda de outra pessoa mais experiente é a:",
 "a": [
 "zona de desenvolvimento proximal",
-"assimilação",
-"fase de latência",
-"estrutura do ego"
+"zona de desenvolvimento real",
+"mediação semiótica instrumental",
+"assimilação e acomodação cognitivas"
 ],
 "c": 0,
-"e": "Conceito central da teoria histórico-cultural, que destaca a mediação social e a linguagem."
+"e": "Para Vygotsky, a zona de desenvolvimento proximal é a distância entre o que a criança faz sozinha e o que faz com a ajuda de alguém mais experiente. O nível de desenvolvimento real corresponde ao que ela já realiza sozinha; a mediação semiótica é o papel dos signos e instrumentos; assimilação e acomodação são conceitos de Piaget. A zona é conceito central da teoria histórico-cultural, que destaca a mediação social e a linguagem.",
+"k": "6c36daa4e8553f84"
 },
 {
 "t": "Desenvolvimento humano - Erikson",
@@ -331,26 +345,28 @@
 "d": "Médio",
 "q": "Na abordagem centrada na pessoa, de Carl Rogers, as condições facilitadoras da relação terapêutica são:",
 "a": [
-"congruência, aceitação positiva incondicional e compreensão empática",
-"interpretação, transferência e resistência",
-"reforço, extinção e punição",
-"confrontação, diretividade e aconselhamento"
+"congruência, aceitação incondicional e compreensão empática",
+"interpretação, análise da transferência e manejo da resistência",
+"reforço positivo, extinção e modelagem do comportamento",
+"diretividade, aconselhamento e confrontação das defesas"
 ],
 "c": 0,
-"e": "Essas atitudes também orientam a escuta qualificada em contextos psicossociais."
+"e": "Na abordagem centrada na pessoa, de Carl Rogers, as condições facilitadoras são congruência, aceitação positiva incondicional e compreensão empática. Interpretação, transferência e resistência remetem à psicanálise; reforço, extinção e modelagem, ao behaviorismo; e a diretividade e a confrontação contrariam a não diretividade rogeriana. Essas atitudes também orientam a escuta qualificada em contextos psicossociais.",
+"k": "7c6007ed5ae5a8ed"
 },
 {
 "t": "Teorias da personalidade - Bowlby",
 "d": "Médio",
 "q": "A teoria do apego, de John Bowlby, destaca:",
 "a": [
-"a importância do vínculo afetivo seguro com figuras de cuidado na infância para o desenvolvimento emocional",
-"que o desenvolvimento independe das relações iniciais",
-"que o apego é prejudicial ao desenvolvimento",
-"que somente fatores genéticos determinam a personalidade"
+"a importância do vínculo seguro com figuras de cuidado nos primeiros anos",
+"o desenvolvimento emocional como resultado do reforço dado pelo cuidador",
+"a independência precoce da criança como condição da saúde emocional",
+"a determinação hereditária do desenvolvimento, sem peso das relações iniciais"
 ],
 "c": 0,
-"e": "A teoria fundamenta práticas de convivência familiar e de acolhimento de crianças."
+"e": "A teoria do apego, de John Bowlby, destaca a importância do vínculo afetivo seguro com figuras de cuidado na infância para o desenvolvimento emocional. Ela não explica o apego por reforço, não vê a independência precoce como condição de saúde emocional e não nega o peso das relações iniciais. A teoria fundamenta práticas de convivência familiar e de acolhimento de crianças.",
+"k": "4479bc1a67cc7106"
 },
 {
 "t": "Psicopatologia",
@@ -383,91 +399,98 @@
 "d": "Médio",
 "q": "No Sistema Único de Saúde, o serviço estratégico da Rede de Atenção Psicossocial (RAPS) para pessoas com transtornos mentais graves e persistentes é o:",
 "a": [
-"CAPS — Centro de Atenção Psicossocial",
-"CRAS",
-"CREAS",
-"Conselho Tutelar"
+"CAPS — Centro de Atenção Psicossocial do SUS",
+"CRAS — Centro de Referência de Assistência Social",
+"CEO — Centro de Especialidades Odontológicas",
+"Conselho Tutelar — órgão de proteção à infância"
 ],
 "c": 0,
-"e": "A Lei 10.216/2001 (Reforma Psiquiátrica) privilegia o tratamento em serviços comunitários."
+"e": "O CAPS é o serviço estratégico da RAPS para pessoas com transtornos mentais graves e persistentes; a Lei 10.216/2001 (Reforma Psiquiátrica) privilegia o tratamento em serviços comunitários. O CRAS integra a assistência social, o CEO atende saúde bucal e o Conselho Tutelar zela pelos direitos de crianças e adolescentes; nenhum deles é serviço da RAPS.",
+"k": "c9cfadee324046c7"
 },
 {
 "t": "Intervenções psicossociais",
 "d": "Médio",
 "q": "O acolhimento, nas políticas públicas de saúde e assistência social, deve ser entendido como:",
 "a": [
-"postura ética de escuta qualificada, reconhecimento das necessidades e responsabilização pelo encaminhamento, presente em todo o atendimento",
-"mera triagem burocrática na recepção",
-"atividade exclusiva do psicólogo",
-"ação realizada somente uma vez, na primeira visita"
+"postura ética de escuta qualificada, presente em todo o atendimento",
+"etapa de triagem do usuário, realizada apenas no primeiro atendimento",
+"procedimento administrativo de cadastro, a cargo da equipe de recepção",
+"atividade privativa do psicólogo, restrita aos casos de maior gravidade"
 ],
 "c": 0,
-"e": "Acolher envolve vínculo, escuta e resolutividade, não apenas 'receber' o usuário."
+"e": "O acolhimento é postura ética de escuta qualificada, reconhecimento das necessidades e responsabilização pelo encaminhamento, presente em todo o atendimento, e não apenas em etapa inicial. Acolher envolve vínculo, escuta e resolutividade, não apenas receber o usuário; não se reduz a triagem, cadastro ou a ato privativo do psicólogo.",
+"k": "50bb365acf8c3ada"
 },
 {
 "t": "Intervenções psicossociais - entrevista",
 "d": "Médio",
 "q": "Na entrevista psicológica semiestruturada:",
 "a": [
-"há um roteiro de temas, mas com flexibilidade para explorar conteúdos trazidos pelo entrevistado",
-"as perguntas são fixas e devem ser feitas na mesma ordem, sem desvios",
-"não há qualquer planejamento",
-"só se usam perguntas fechadas de sim/não"
+"há roteiro de temas, mas com flexibilidade para explorar o relato",
+"as perguntas seguem ordem fixa, sem espaço para aprofundar o relato",
+"o entrevistador conduz livremente, sem temas definidos antes do encontro",
+"o roteiro é aplicado por escrito, sem interação direta com o entrevistado"
 ],
 "c": 0,
-"e": "Combina direcionamento e abertura, sendo muito usada em contextos institucionais."
+"e": "A entrevista semiestruturada combina direcionamento e abertura: há um roteiro de temas, com flexibilidade para explorar os conteúdos trazidos pelo entrevistado, e por isso é muito usada em contextos institucionais. A de ordem fixa é a estruturada, a sem temas prévios é a livre, e a aplicada por escrito, sem interação, se aproxima de um questionário.",
+"k": "5200d5059e8c58b8"
 },
 {
 "t": "Intervenções psicossociais - visita domiciliar",
 "d": "Médio",
 "q": "Na realização de visitas domiciliares pelo psicólogo no contexto socioassistencial, é adequado:",
 "a": [
-"ter objetivo definido, respeitar a privacidade e a autonomia da família e registrar as informações pertinentes de forma ética",
-"realizar a visita sem aviso para 'flagrar' a família",
-"fotografar a residência sem consentimento",
-"usar a visita para fiscalizar a família em nome da polícia"
+"ter objetivo definido, respeitando a privacidade e a autonomia da família",
+"ter caráter fiscalizatório, verificando o cumprimento das condições pela família",
+"dispensar o registro, para preservar o sigilo das informações da família",
+"incluir fotografias da residência, sem necessidade de consentimento da família"
 ],
 "c": 0,
-"e": "A visita é instrumento de conhecimento da realidade e de fortalecimento de vínculos, não de controle punitivo."
+"e": "Na visita domiciliar, o psicólogo define o objetivo, respeita a privacidade e a autonomia da família e registra as informações pertinentes de forma ética. A visita é instrumento de conhecimento da realidade e de fortalecimento de vínculos, não de controle punitivo; dispensar o registro e fotografar a residência sem consentimento contrariam o Código de Ética.",
+"k": "0055f6d86d39db49"
 },
 {
 "t": "Convivência familiar e comunitária",
 "d": "Médio",
 "q": "O Serviço de Convivência e Fortalecimento de Vínculos (SCFV) caracteriza-se por:",
 "a": [
-"atividades em grupos, organizadas por ciclos de vida, para prevenir situações de risco e fortalecer vínculos familiares e comunitários",
-"atendimento clínico psicoterápico individual",
-"acolhimento institucional de longa duração",
-"cumprimento de medidas socioeducativas de internação"
+"atividades em grupo, organizadas por ciclos de vida, para fortalecer vínculos",
+"atendimento individual de psicoterapia, organizado por diagnóstico clínico",
+"acolhimento institucional, organizado por ciclos de vida, para proteção integral",
+"atividades de média complexidade, para o acompanhamento de violações de direitos"
 ],
 "c": 0,
-"e": "O SCFV integra a Proteção Social Básica e é referenciado ao CRAS."
+"e": "O SCFV caracteriza-se por atividades em grupos, organizadas por ciclos de vida, para prevenir situações de risco e fortalecer vínculos familiares e comunitários. Integra a Proteção Social Básica e é referenciado ao CRAS; psicoterapia individual é da saúde, o acolhimento institucional é de Alta Complexidade e o acompanhamento de violações é do PAEFI, na Média Complexidade.",
+"k": "dc821559bff7b0e1"
 },
 {
 "t": "Mediação de conflitos",
 "d": "Médio",
 "q": "São princípios da mediação, segundo a Lei nº 13.140/2015:",
 "a": [
-"imparcialidade do mediador, isonomia entre as partes, oralidade, informalidade, autonomia da vontade, busca do consenso, confidencialidade e boa-fé",
-"decisão imposta pelo mediador às partes",
-"publicidade obrigatória de tudo o que for dito",
-"julgamento de mérito pelo mediador"
+"imparcialidade do mediador, oralidade, informalidade e confidencialidade",
+"imparcialidade do mediador, oralidade, formalidade e publicidade dos atos",
+"isonomia entre as partes, informalidade, boa-fé e decisão pelo mediador",
+"autonomia da vontade, oralidade, confidencialidade e dever de acordo"
 ],
 "c": 0,
-"e": "Art. 2º da Lei 13.140/2015. O mediador facilita o diálogo; não decide."
+"e": "Art. 2º da Lei 13.140/2015: a mediação orienta-se pela imparcialidade do mediador, isonomia entre as partes, oralidade, informalidade, autonomia da vontade, busca do consenso, confidencialidade e boa-fé. Formalidade e publicidade dos atos contrariam a informalidade e a confidencialidade; o mediador facilita o diálogo e não decide; e o acordo não é um dever, pois vale a autonomia da vontade.",
+"k": "558ce995196cdf48"
 },
 {
 "t": "Trabalho em rede",
 "d": "Médio",
 "q": "O trabalho intersetorial em rede na proteção social pressupõe:",
 "a": [
-"articulação entre políticas (assistência, saúde, educação, justiça) e serviços, com fluxos e corresponsabilidade pelo atendimento",
-"que cada serviço atue isoladamente",
-"que o psicólogo resolva sozinho todas as demandas",
-"a centralização de todas as ações em um único órgão"
+"articulação entre políticas e serviços, com fluxos e corresponsabilidade",
+"autonomia de cada serviço, com encaminhamentos sem retorno de informação",
+"centralização das decisões no serviço de maior complexidade da rede",
+"atuação em um único setor, com apoio eventual de outras políticas"
 ],
 "c": 0,
-"e": "A intersetorialidade responde à complexidade das situações de vulnerabilidade."
+"e": "O trabalho intersetorial em rede pressupõe a articulação entre políticas (assistência, saúde, educação, justiça) e serviços, com fluxos e corresponsabilidade pelo atendimento. A intersetorialidade responde à complexidade das situações de vulnerabilidade; atuação isolada, encaminhamentos sem retorno, centralização e atuação em um só setor a negam.",
+"k": "d46e1bc301ce0a82"
 },
 {
 "t": "ECA",
@@ -487,39 +510,42 @@
 "d": "Médio",
 "q": "Segundo o ECA, os casos de suspeita ou confirmação de castigo físico, tratamento cruel ou degradante e de maus-tratos contra criança ou adolescente serão obrigatoriamente comunicados ao:",
 "a": [
-"Conselho Tutelar da respectiva localidade, sem prejuízo de outras providências legais",
-"Ministério do Trabalho",
-"Conselho Regional de Psicologia apenas",
-"diretor da escola, exclusivamente"
+"Conselho Tutelar da respectiva localidade, sem prejuízo de outras providências",
+"Conselho Municipal dos Direitos da Criança, sem prejuízo de outras providências",
+"Ministério Público da comarca, sem prejuízo de outras providências legais",
+"juiz da Infância e da Juventude, após a apuração prévia pela equipe do serviço"
 ],
 "c": 0,
-"e": "Art. 13 do ECA: a comunicação ao Conselho Tutelar é obrigatória, sem prejuízo de outras providências legais (ex.: notificação ao serviço de saúde e à autoridade policial)."
+"e": "Art. 13 do ECA: a comunicação ao Conselho Tutelar da respectiva localidade é obrigatória, sem prejuízo de outras providências legais (ex.: notificação ao serviço de saúde e à autoridade policial). O Conselho Municipal dos Direitos é órgão de formulação de políticas, e o Ministério Público e o juiz podem atuar, mas não são o destinatário obrigatório fixado nesse artigo, nem cabe apuração prévia pela equipe.",
+"k": "533236c73bfe0923"
 },
 {
 "t": "Escuta protegida",
 "d": "Difícil",
 "q": "A Lei nº 13.431/2017 distingue a escuta especializada do depoimento especial. A escuta especializada é:",
 "a": [
-"o procedimento de entrevista sobre situação de violência com criança ou adolescente perante órgão da rede de proteção, limitado ao estritamente necessário para cumprir sua finalidade",
-"a oitiva da criança perante autoridade policial ou judiciária",
-"o interrogatório do agressor",
-"uma perícia psiquiátrica obrigatória"
+"o procedimento de entrevista sobre situação de violência perante órgão da rede de proteção",
+"o procedimento de oitiva da vítima perante autoridade policial ou judiciária, para produção de prova",
+"o procedimento de avaliação psicológica da vítima, para fixar a responsabilidade do agressor",
+"o procedimento de entrevista com o agressor, realizado pelo órgão da rede de proteção"
 ],
 "c": 0,
-"e": "Arts. 7º e 8º da Lei 13.431/2017: evita a revitimização."
+"e": "Arts. 7º e 8º da Lei 13.431/2017: a escuta especializada é a entrevista sobre situação de violência com criança ou adolescente perante órgão da rede de proteção, limitada ao estritamente necessário para cumprir sua finalidade, de modo a evitar a revitimização. A oitiva perante autoridade policial ou judiciária é o depoimento especial; ela não é avaliação para responsabilizar o agressor nem entrevista com ele.",
+"k": "53c0e79a1bf873e6"
 },
 {
 "t": "ECA - medidas socioeducativas",
 "d": "Médio",
 "q": "Entre as medidas socioeducativas previstas no ECA, a de internação:",
 "a": [
-"não comporta prazo determinado, devendo ser reavaliada no máximo a cada 6 meses, e não pode exceder 3 anos",
-"pode durar até 10 anos",
-"é aplicada a crianças",
-"dispensa reavaliação periódica"
+"não comporta prazo determinado, com reavaliação no máximo a cada 6 meses e limite de 3 anos",
+"tem prazo determinado na sentença, com reavaliação no máximo a cada 12 meses e limite de 3 anos",
+"não comporta prazo determinado, com reavaliação no máximo a cada 6 meses e limite de 5 anos",
+"tem prazo mínimo de 3 anos, com reavaliação no máximo a cada 6 meses"
 ],
 "c": 0,
-"e": "Art. 121 do ECA, regida pelos princípios da brevidade e da excepcionalidade."
+"e": "Art. 121 do ECA: a internação não comporta prazo determinado, deve ser reavaliada no máximo a cada 6 meses e não pode exceder 3 anos, regida pelos princípios da brevidade e da excepcionalidade. Os 3 anos são o limite máximo (não mínimo), a reavaliação não é anual e não existe limite de 5 anos. A medida é aplicável a adolescentes, não a crianças.",
+"k": "e22ca1091b5de4d1"
 },
 {
 "t": "Estatuto da Pessoa Idosa",
@@ -539,143 +565,154 @@
 "d": "Médio",
 "q": "Pelo Estatuto da Pessoa Idosa, os casos de suspeita ou confirmação de violência praticada contra pessoa idosa serão objeto de notificação compulsória pelos serviços de saúde e comunicados, entre outros, a:",
 "a": [
-"autoridade policial, Ministério Público e Conselhos Municipal, Estadual ou Nacional da Pessoa Idosa",
-"somente ao cartório",
-"somente à família",
-"Receita Federal"
+"autoridade policial, Ministério Público e Conselho Municipal da Pessoa Idosa",
+"autoridade policial, Ministério Público e Conselho Tutelar do município",
+"Defensoria Pública, Conselho Tutelar e Conselho Municipal da Pessoa Idosa",
+"Conselho Tutelar, juiz da Infância e Conselho Municipal da Pessoa Idosa"
 ],
 "c": 0,
-"e": "Art. 19 do Estatuto da Pessoa Idosa."
+"e": "Art. 19 do Estatuto da Pessoa Idosa: a violência contra a pessoa idosa é comunicada, entre outros, à autoridade policial, ao Ministério Público e aos Conselhos Municipal, Estadual e Nacional da Pessoa Idosa. O Conselho Tutelar e o juiz da Infância atuam na proteção de crianças e adolescentes, e a Defensoria Pública não consta como destinatária da comunicação.",
+"k": "79b6f37637d6485d"
 },
 {
 "t": "LBI",
 "d": "Médio",
 "q": "Segundo a Lei Brasileira de Inclusão (Lei nº 13.146/2015), a avaliação da deficiência, quando necessária, será:",
 "a": [
-"biopsicossocial, realizada por equipe multiprofissional e interdisciplinar",
-"exclusivamente médica, com base no CID",
-"feita pelo próprio interessado",
-"feita somente pela família"
+"biopsicossocial, por equipe multiprofissional e interdisciplinar",
+"exclusivamente médica, por perícia de um único profissional da saúde",
+"psicológica, por meio de testes aplicados pelo psicólogo da rede",
+"social, por estudo realizado pelo assistente social do serviço"
 ],
 "c": 0,
-"e": "Art. 2º, § 1º, da LBI, que considera impedimentos, fatores ambientais e participação."
+"e": "Art. 2º, § 1º, da LBI: a avaliação da deficiência, quando necessária, é biopsicossocial, realizada por equipe multiprofissional e interdisciplinar, e considera impedimentos, fatores ambientais e participação. Avaliação exclusivamente médica, apenas psicológica ou apenas social, por um único profissional, não atende a esse modelo.",
+"k": "c81d2c580a422ac6"
 },
 {
 "t": "LBI",
 "d": "Difícil",
 "q": "Segundo a LBI, a deficiência:",
 "a": [
-"não afeta a plena capacidade civil da pessoa, inclusive para casar, exercer direitos sexuais e reprodutivos e exercer a guarda de filhos",
-"implica incapacidade absoluta",
-"impede o casamento",
-"exige curatela em todos os casos"
+"não afeta a plena capacidade civil, inclusive para casar e exercer direitos reprodutivos",
+"implica incapacidade civil absoluta, impedindo casar e exercer direitos reprodutivos",
+"limita a capacidade civil para casar, mas não para exercer direitos reprodutivos",
+"exige curatela para o exercício da guarda de filhos e dos direitos sexuais e reprodutivos"
 ],
 "c": 0,
-"e": "Art. 6º da LBI. A curatela é medida extraordinária; há também a tomada de decisão apoiada."
+"e": "Art. 6º da LBI: a deficiência não afeta a plena capacidade civil da pessoa, inclusive para casar ou constituir união estável, exercer direitos sexuais e reprodutivos e exercer a guarda de filhos. A curatela é medida extraordinária, restrita a atos de natureza patrimonial e negocial, e há também a tomada de decisão apoiada; não é exigida em todos os casos.",
+"k": "00ad572b2ab6279c"
 },
 {
 "t": "Avaliação de intervenções",
 "d": "Médio",
 "q": "Na avaliação de programas e serviços psicossociais, indicadores de resultado diferem de indicadores de processo porque:",
 "a": [
-"os de resultado medem as mudanças produzidas nos usuários/comunidade, e os de processo medem a execução das atividades",
-"são sinônimos",
-"os de processo medem impacto social",
-"os de resultado medem apenas o número de atendimentos"
+"os de resultado medem mudanças nos usuários, e os de processo, a execução das ações",
+"os de resultado medem a execução das ações, e os de processo, mudanças nos usuários",
+"os de resultado medem os recursos aplicados, e os de processo, o impacto na comunidade",
+"ambos medem a execução das ações, diferindo apenas pela periodicidade da coleta"
 ],
 "c": 0,
-"e": "Contar atendimentos é processo; medir fortalecimento de vínculos ou redução de violações é resultado."
+"e": "Indicadores de resultado medem as mudanças produzidas nos usuários ou na comunidade, e os de processo medem a execução das atividades. Contar atendimentos é processo; medir fortalecimento de vínculos ou redução de violações é resultado. As demais alternativas invertem os conceitos, confundem com insumos ou os tratam como equivalentes.",
+"k": "eed45b14d9173ee0"
 },
 {
 "t": "Planejamento socioassistencial",
 "d": "Médio",
 "q": "Na elaboração de um projeto de intervenção psicossocial, o diagnóstico inicial deve:",
 "a": [
-"identificar demandas, necessidades, potencialidades e recursos do território e dos usuários",
-"ser dispensado para ganhar tempo",
-"basear-se apenas na opinião da chefia",
-"limitar-se a dados de outros municípios"
+"identificar demandas, necessidades, potencialidades e recursos do território",
+"restringir-se às carências do território, sem considerar potencialidades",
+"ocorrer só ao final do projeto, para confirmar os resultados alcançados",
+"partir de metas definidas pela gestão, adaptando o território ao projeto"
 ],
 "c": 0,
-"e": "O diagnóstico orienta objetivos, metas, atividades, indicadores e avaliação."
+"e": "O diagnóstico inicial deve identificar demandas, necessidades, potencialidades e recursos do território e dos usuários, e orienta objetivos, metas, atividades, indicadores e avaliação. Por isso não se limita às carências, não é feito só ao final e não parte de metas impostas sem conhecer o território.",
+"k": "e026ab3c5d250bf1"
 },
 {
 "t": "Educação permanente",
 "d": "Médio",
 "q": "A educação permanente no SUAS, segundo a Política Nacional de Educação Permanente (PNEP/SUAS), tem como perspectiva:",
 "a": [
-"a formação a partir da reflexão sobre a prática e os processos de trabalho, valorizando o saber dos trabalhadores",
-"cursos esporádicos desvinculados do cotidiano",
-"apenas treinamentos técnicos individuais",
-"a substituição das equipes por voluntários"
+"a formação a partir da reflexão sobre a prática e os processos de trabalho",
+"capacitações pontuais, definidas pela gestão e desvinculadas das práticas",
+"a transmissão de conteúdos por especialistas externos, sem partir do cotidiano",
+"a formação restrita à titulação individual, por meio de pós-graduações"
 ],
 "c": 0,
-"e": "Busca qualificar serviços e fortalecer o trabalho interdisciplinar."
+"e": "A educação permanente no SUAS (PNEP/SUAS) parte da reflexão sobre a prática e os processos de trabalho, valorizando o saber dos trabalhadores, e busca qualificar serviços e fortalecer o trabalho interdisciplinar. Capacitações pontuais desvinculadas, transmissão externa de conteúdos e foco em titulação individual não correspondem a essa perspectiva.",
+"k": "99e1695b14df3757"
 },
 {
 "t": "Atuação em serviços públicos",
 "d": "Médio",
 "q": "No atendimento a servidores ou cidadãos em um órgão público, o psicólogo deve:",
 "a": [
-"respeitar o sigilo profissional, mesmo perante a chefia institucional, e compartilhar apenas o necessário para a finalidade do serviço",
-"repassar à chefia o conteúdo integral dos atendimentos",
-"emitir laudos sem avaliação, se solicitado",
-"usar os atendimentos para avaliação de desempenho funcional sem o conhecimento do servidor"
+"respeitar o sigilo mesmo perante a chefia, compartilhando apenas o necessário ao serviço",
+"repassar à chefia o conteúdo dos atendimentos, por se tratar de serviço prestado ao órgão",
+"emitir laudos e pareceres solicitados pela chefia, ainda que sem avaliação prévia",
+"informar à chefia as queixas dos atendidos, para subsidiar a avaliação funcional"
 ],
 "c": 0,
-"e": "O vínculo institucional não afasta os deveres do Código de Ética."
+"e": "O vínculo institucional não afasta os deveres do Código de Ética: o psicólogo respeita o sigilo profissional, mesmo perante a chefia, e compartilha apenas o necessário para a finalidade do serviço. Repassar o conteúdo dos atendimentos, emitir documento sem avaliação e usar queixas para avaliação de desempenho funcional violam o sigilo e as normas sobre documentos psicológicos.",
+"k": "e68f49547684e8b9"
 },
 {
 "t": "Psicologia organizacional",
 "d": "Médio",
 "q": "No âmbito da saúde do trabalhador em órgãos públicos, a atuação preventiva do psicólogo diante de riscos psicossociais (sobrecarga, assédio, conflitos) envolve:",
 "a": [
-"diagnóstico das condições de trabalho, ações coletivas de prevenção e encaminhamentos, além do acolhimento individual",
-"apenas atendimento individual após o adoecimento",
-"a identificação de culpados para punição",
-"a recomendação de exoneração dos servidores adoecidos"
+"diagnóstico das condições de trabalho, ações coletivas de prevenção e acolhimento",
+"atendimento individual após o adoecimento, com foco na adaptação do servidor ao trabalho",
+"identificação dos servidores com baixo desempenho, para encaminhamento à chefia",
+"recomendação de afastamento dos servidores em sofrimento, sem ações sobre o trabalho"
 ],
 "c": 0,
-"e": "A perspectiva da saúde do trabalhador privilegia a organização do trabalho, e não apenas o indivíduo."
+"e": "A atuação preventiva em saúde do trabalhador envolve diagnóstico das condições de trabalho, ações coletivas de prevenção e encaminhamentos, além do acolhimento individual, pois a perspectiva privilegia a organização do trabalho e não apenas o indivíduo. Atendimento só após o adoecimento, foco em desempenho e afastamento sem intervir no trabalho deslocam o problema para o servidor.",
+"k": "e1a90de3dcad2150"
 },
 {
 "t": "Diversidade e direitos",
 "d": "Médio",
 "q": "Segundo resoluções do Conselho Federal de Psicologia, os psicólogos não colaborarão com eventos ou serviços que proponham:",
 "a": [
-"tratamento e cura de orientações sexuais não heterossexuais ou de identidades trans",
-"acolhimento de pessoas LGBTQIA+",
-"atendimento psicológico a famílias",
-"pesquisas sobre diversidade"
+"tratamento e cura das orientações sexuais não heterossexuais",
+"orientação a famílias para o acolhimento de filhos LGBTQIA+",
+"pesquisas sobre a saúde mental de pessoas LGBTQIA+",
+"grupos de apoio a pessoas LGBTQIA+ em sofrimento psíquico"
 ],
 "c": 0,
-"e": "Resoluções CFP 01/1999 e 01/2018: orientação sexual e identidade de gênero não são patologias."
+"e": "Resoluções CFP 01/1999 e 01/2018: orientação sexual e identidade de gênero não são patologias, e os psicólogos não colaboram com eventos ou serviços que proponham tratamento e cura de orientações sexuais não heterossexuais ou de identidades trans. O acolhimento de famílias, as pesquisas e os grupos de apoio são atuações permitidas.",
+"k": "fcbeaff63704b043"
 },
 {
 "t": "Racismo",
 "d": "Médio",
 "q": "Pela Resolução CFP nº 18/2002, os psicólogos atuarão segundo os princípios éticos da profissão:",
 "a": [
-"contribuindo com seu conhecimento para uma reflexão sobre o preconceito e para a eliminação do racismo",
-"sem qualquer relação com o tema do racismo",
-"apenas em pesquisas acadêmicas",
-"somente quando solicitados judicialmente"
+"contribuindo com seu conhecimento para refletir sobre o preconceito e eliminar o racismo",
+"restringindo sua atuação ao atendimento individual de vítimas de discriminação racial",
+"mantendo neutralidade diante do tema, por ser questão alheia ao exercício da profissão",
+"utilizando a classificação racial como critério de avaliação psicológica dos usuários"
 ],
 "c": 0,
-"e": "A norma veda práticas que favoreçam discriminação racial."
+"e": "Resolução CFP 18/2002: os psicólogos atuam contribuindo com seu conhecimento para uma reflexão sobre o preconceito e para a eliminação do racismo. A norma veda práticas que favoreçam discriminação racial, de modo que a neutralidade, a restrição ao atendimento de vítimas e o uso de critério racial em avaliação contrariam o que ela dispõe.",
+"k": "f8bd4ac0f84f7e37"
 },
 {
 "t": "Registro documental",
 "d": "Médio",
 "q": "O registro documental dos atendimentos psicológicos (prontuário ou registro), conforme o CFP, é:",
 "a": [
-"obrigatório, devendo conter informações essenciais e ser guardado com sigilo",
-"facultativo",
-"público, podendo ser consultado por qualquer servidor",
-"dispensável em serviços públicos"
+"obrigatório, com guarda sigilosa e conteúdo restrito ao essencial",
+"facultativo, exigido apenas em serviços de natureza clínica",
+"obrigatório, com acesso franqueado a todos os servidores do órgão",
+"dispensável nos serviços públicos, cujo registro cabe à instituição"
 ],
 "c": 0,
-"e": "Resolução CFP 01/2009: o registro é obrigatório e o acesso é restrito."
+"e": "Resolução CFP 01/2009: o registro documental é obrigatório, deve conter informações essenciais e ter acesso restrito, com guarda sigilosa. Não é facultativo nem restrito à clínica, não pode ser aberto a servidores do órgão e não é dispensado nos serviços públicos.",
+"k": "b6a7e88707468e3b"
 }
 ]
 }
