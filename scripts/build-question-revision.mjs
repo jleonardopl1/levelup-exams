@@ -393,6 +393,7 @@ DECLARE
   v_autoral integer;
   v_ia integer;
   v_antigo integer;
+  v_letra integer;
 BEGIN
   SELECT count(*) FILTER (WHERE origem = 'autoral' AND subject_id IS NOT NULL),
          count(*) FILTER (WHERE origem = 'ia_diaria'),
@@ -402,11 +403,11 @@ BEGIN
   WHERE is_active AND public.question_length_cue(alternativas, correta);
   RAISE NOTICE 'revisao de pistas: % autorais de trilha e % ia_diaria ativas ainda com pista (esperado: 0 e 0)', v_autoral, v_ia;
   RAISE NOTICE 'revisao de pistas: % questoes do banco antigo (sem materia, fora das trilhas) ainda com pista — revisar a parte', v_antigo;
-  SELECT count(*) INTO v_antigo FROM public.questions
+  SELECT count(*) INTO v_letra FROM public.questions
   WHERE is_active AND origem = 'ia_diaria'
     AND (explicacao ~* '(alternativas?|letras?|op[cç](ão|ões)|assertivas?)\\s*\\(?[A-D]\\)?([^[:alnum:]]|$)'
          OR explicacao ~ '(^|[\\s(])\\(?[A-D]\\)\\s' OR explicacao ~ '\\m[A-D] e [A-D]\\M');
-  RAISE NOTICE 'revisao de pistas: % questoes da fabrica com explicacao que ainda cita letra', v_antigo;
+  RAISE NOTICE 'revisao de pistas: % questoes da fabrica com explicacao que ainda cita letra', v_letra;
 END $$;
 `);
 
