@@ -1,18 +1,39 @@
-{"slug":"cmc26-raciocinio-logico","revisadas":2,"questions":[
-{"id":"0ede0f2e-84af-48f8-b406-5c77653dd668","hash":"de14ef3715c2cf9e9d48422d86cfc2bfdccc88401afa2b71a38929559324d351",
-"q":"Considere a seguinte afirmação formulada pelo diretor de recursos humanos da Câmara Municipal de Cuiabá:\n\n\"Todo servidor do setor de protocolo que tem estabilidade cumpre a jornada integralmente.\"\n\nDo ponto de vista da lógica dos quantificadores, a negação lógica dessa afirmação é:",
-"a":["Existe servidor estável do setor de protocolo que não cumpre a jornada integralmente.",
-"Algum servidor do setor de protocolo estável cumpre a jornada integralmente.",
-"Todo servidor do setor de protocolo que tem estabilidade não cumpre a jornada integralmente.",
-"Nenhum servidor do setor de protocolo tem estabilidade e cumpre a jornada integralmente."],
-"c":0,
-"e":"A proposição é universal afirmativa: \"Todo A que tem B cumpre C\", ou seja, para todo x no conjunto dos servidores estáveis do protocolo, x cumpre a jornada integralmente.\nA negação de uma universal afirmativa (Todo x tem a propriedade Q) é uma existencial com o predicado negado (Existe x que não tem Q / Algum x não tem Q). Portanto, a negação correta é: existe servidor estável do setor de protocolo que não cumpre a jornada integralmente.\n\nAnálise das demais:\n- \"Algum servidor estável cumpre a jornada integralmente\": é uma particular afirmativa; não nega a universal, pois é compatível com ela (se a universal é verdadeira em universo não vazio, essa também é).\n- \"Todo servidor estável não cumpre a jornada integralmente\": é a universal negativa, contrária (e não contraditória) à original; ambas podem ser falsas ao mesmo tempo, quando alguns cumprem e outros não.\n- \"Nenhum servidor estável cumpre a jornada integralmente\": também é a universal negativa, só contrária à original, e não a sua negação."},
-{"id":"1a5a32e6-5cc8-4d6b-ae29-806ce6ed2ef5","hash":"4d67d95db8d2d6333dc52e441b65e85cf0899f532a87fe04d250e3bfb3f150dd",
-"q":"Em uma reunião com a equipe de gabinete da Câmara Municipal de Cuiabá, o chefe de gabinete fez a seguinte afirmação categórica:\n\"Todos os assessores parlamentares foram promovidos no último mês.\"\nDo ponto de vista da lógica dos quantificadores, a negação lógica correta dessa afirmação é:",
-"a":["Existe assessor parlamentar que não foi promovido no último mês.",
-"Nenhum assessor parlamentar foi promovido no último mês, sem exceção.",
-"Todos os assessores parlamentares deixaram de ser promovidos no último mês.",
-"Pelo menos um assessor parlamentar foi promovido no último mês."],
-"c":0,
-"e":"A negação lógica de uma proposição universal afirmativa do tipo \"Todo A é B\" (∀x (A(x) → B(x))) é a existencial com predicado negado: \"Existe pelo menos um A que não é B\" (ou \"Algum A não é B\"). A negação de \"Todos foram promovidos\" é \"existe assessor que não foi promovido\". Por isso as demais estão erradas: \"nenhum foi promovido\" e \"todos deixaram de ser promovidos\" são universais negativas, contrárias à afirmação, não a sua negação contraditória; e \"pelo menos um foi promovido\" é compatível com a afirmação original (é verdadeira se todos foram promovidos), logo não a nega."}
-],"inativar":[]}
+{
+  "slug": "cmc26-raciocinio-logico",
+  "revisadas": 2,
+  "questions": [
+    {
+      "id": "0ede0f2e-84af-48f8-b406-5c77653dd668",
+      "hash": "de14ef3715c2cf9e9d48422d86cfc2bfdccc88401afa2b71a38929559324d351",
+      "q": "Considere a seguinte afirmação formulada pelo diretor de recursos humanos da Câmara Municipal de Cuiabá:\n\n\"Todo servidor do setor de protocolo que tem estabilidade cumpre a jornada integralmente.\"\n\nDo ponto de vista da lógica dos quantificadores, a negação lógica dessa afirmação é:",
+      "a": [
+        "Existe servidor estável do setor de protocolo que não cumpre a jornada integralmente.",
+        "Algum servidor do setor de protocolo estável cumpre a jornada integralmente.",
+        "Todo servidor do setor de protocolo que tem estabilidade não cumpre a jornada integralmente.",
+        "Nenhum servidor do setor de protocolo tem estabilidade e cumpre a jornada integralmente."
+      ],
+      "c": 0,
+      "e": "A proposição é universal afirmativa: \"Todo A que tem B cumpre C\", ou seja, para todo x no conjunto dos servidores estáveis do protocolo, x cumpre a jornada integralmente.\nA negação de uma universal afirmativa (Todo x tem a propriedade Q) é uma existencial com o predicado negado (Existe x que não tem Q / Algum x não tem Q). Portanto, a negação correta é: existe servidor estável do setor de protocolo que não cumpre a jornada integralmente.\n\nAnálise das demais:\n- \"Algum servidor estável cumpre a jornada integralmente\": é uma particular afirmativa; não nega a universal, pois é compatível com ela (se a universal é verdadeira em universo não vazio, essa também é).\n- \"Todo servidor estável não cumpre a jornada integralmente\": é a universal negativa, contrária (e não contraditória) à original; ambas podem ser falsas ao mesmo tempo, quando alguns cumprem e outros não.\n- \"Nenhum servidor estável cumpre a jornada integralmente\": também é a universal negativa, só contrária à original, e não a sua negação."
+    },
+    {
+      "id": "1a5a32e6-5cc8-4d6b-ae29-806ce6ed2ef5",
+      "hash": "4d67d95db8d2d6333dc52e441b65e85cf0899f532a87fe04d250e3bfb3f150dd",
+      "q": "Em uma reunião com a equipe de gabinete da Câmara Municipal de Cuiabá, o chefe de gabinete fez a seguinte afirmação categórica:\n\"Todos os assessores parlamentares foram promovidos no último mês.\"\nDo ponto de vista da lógica dos quantificadores, a negação lógica correta dessa afirmação é:",
+      "a": [
+        "Existe assessor parlamentar que não foi promovido no último mês.",
+        "Nenhum assessor parlamentar foi promovido no último mês, sem exceção.",
+        "Todos os assessores parlamentares deixaram de ser promovidos no último mês.",
+        "Pelo menos um assessor parlamentar foi promovido no último mês."
+      ],
+      "c": 0,
+      "e": "A negação lógica de uma proposição universal afirmativa do tipo \"Todo A é B\" (∀x (A(x) → B(x))) é a existencial com predicado negado: \"Existe pelo menos um A que não é B\" (ou \"Algum A não é B\"). A negação de \"Todos foram promovidos\" é \"existe assessor que não foi promovido\". Por isso as demais estão erradas: \"nenhum foi promovido\" e \"todos deixaram de ser promovidos\" são universais negativas, contrárias à afirmação, não a sua negação contraditória; e \"pelo menos um foi promovido\" é compatível com a afirmação original (é verdadeira se todos foram promovidos), logo não a nega."
+    }
+  ],
+  "inativar": [
+    {
+      "id": "370e9fcc-0e07-4184-bfc7-4c185fe468e3",
+      "hash": "c37a2aba269cae0a7df078324cc6bdb277ce57fa0fdc6d2db34052ea99b421ee",
+      "motivo": "Gabarito errado e sem alternativa correta: pelos dados do enunciado, exatamente um sistema = 17 + 14 + 11 = 42, que não está entre as opções (32, 38, 24, 46); 24 é o total de exatamente dois."
+    }
+  ]
+}

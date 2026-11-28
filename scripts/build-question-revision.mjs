@@ -3,8 +3,8 @@
  * Migration de revisão de questões JÁ PUBLICADAS de uma trilha (autorais e ia_diaria).
  *
  *   node scripts/build-question-revision.mjs camara-cuiaba-2026 \
- *     --base <git-ref antes da revisão> --batch 2026-11-24 \
- *     --out 20261124130000_revisao_pistas_cmc26.sql
+ *     --base 2442cf4 --batch 2026-11-24 \
+ *     --out 20261128120000_revisao_pistas_cmc26.sql   (--base: git-ref antes da revisão)
  *
  * Autorais: compara content/trilhas/<slug>/questions/*.json com a versão de `--base` (mesma
  * quantidade e ordem de questões, mesmo gabarito). Para cada questão reescrita:

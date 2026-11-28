@@ -83,6 +83,27 @@ for (const rev of iaRevs) {
     );
   }
 }
+// Revisões só de explicação (citavam letra): questão sintética com o hash antigo e explicação com letra.
+const expIds = [];
+for (const batch of fs.existsSync(revDir) ? fs.readdirSync(revDir) : []) {
+  const d = path.join(revDir, batch, 'ia_explicacoes');
+  if (!fs.existsSync(d)) continue;
+  for (const f of fs.readdirSync(d).filter((x) => x.endsWith('.json'))) {
+    const rev = JSON.parse(fs.readFileSync(path.join(d, f), 'utf8'));
+    const { rows: [s] } = await db.query(`SELECT id FROM public.subjects WHERE slug = $1`, [rev.slug]);
+    for (const q of rev.questions) {
+      const exists = await db.query(`SELECT 1 FROM public.questions WHERE id = $1`, [q.id]);
+      if (exists.rows.length) continue; // também reescrita por inteiro: a reescrita prevalece
+      expIds.push(q.id);
+      await db.query(
+        `INSERT INTO public.questions (id, enunciado, alternativas, correta, categoria, dificuldade, explicacao, subject_id, origem, content_hash, is_active)
+         VALUES ($1, $2, ARRAY['alfa um','beta um','gama um','delt um'], 1, 'x', 'Médio', 'A alternativa B está correta; A e C erram.', $3, 'ia_diaria', $4, true)`,
+        [q.id, `questao explicacao ${q.id}`, s.id, q.hash],
+      );
+    }
+  }
+}
+
 // Uma ia_diaria nova (gerada depois da exportação) com pista: a rede de segurança tem de pegar.
 await db.query(
   `INSERT INTO public.questions (enunciado, alternativas, correta, categoria, dificuldade, explicacao, subject_id, origem, content_hash, is_active)
@@ -92,7 +113,10 @@ await db.query(
 
 // Teto por matéria: 30 ia_diaria numa matéria, 20 com a correta mais longa "por pouco" (sem pista
 // individual). Com N = 30 e L = 20, saem k = ceil((20 - 0,35·30) / 0,65) = 15 (as de maior margem).
-const { rows: [rl] } = await db.query(`SELECT id FROM public.subjects WHERE slug = 'cmc26-raciocinio-logico'`);
+// Matéria própria do teste, para as revisões reais não entrarem na conta.
+const { rows: [rl] } = await db.query(`INSERT INTO public.subjects (career_category_id, name, icon, display_order, slug)
+  SELECT career_category_id, 'Teste do teto', icon, 999, 'teste-teto' FROM public.subjects WHERE slug = 'cmc26-raciocinio-logico'
+  RETURNING id`);
 for (let i = 0; i < 30; i++) {
   const longest = i < 20;
   const alts = longest
@@ -145,6 +169,12 @@ if (iaCount) {
     const { rows: [off] } = await db.query(`SELECT count(*) AS n FROM public.questions WHERE NOT is_active AND id = ANY($1::uuid[])`, [offIds]);
     check(Number(off.n) === offIds.length, `produção: ${off.n}/${offIds.length} ia_diaria inativadas`);
   }
+}
+
+if (expIds.length) {
+  const { rows: [ex] } = await db.query(`SELECT count(*) FILTER (WHERE explicacao NOT LIKE 'A alternativa B%') AS novas, count(*) AS total
+    FROM public.questions WHERE id = ANY($1::uuid[])`, [expIds]);
+  check(Number(ex.novas) === expIds.length, `produção: ${ex.novas}/${ex.total} explicações (só explicação) trocadas`);
 }
 
 // Idempotência e ordem com o seed novo reaplicado depois.
