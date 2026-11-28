@@ -7,7 +7,9 @@ O P0 e os títulos do P1 ficam em `AGENTS-COLLAB.md`; o detalhe mora aqui. **Os 
 
 - 4. Auditar questões `ia_diaria` publicadas. **Feito em 2026-11-28** (PR #37): pista de tamanho e explicação
   com letra nas 19 matérias da Câmara de Cuiabá. **Falta:** gabarito em lote (Solucionador cego) e repetir a
-  auditoria (`question_length_cue` + regex de letra, SELECT no PR #37) depois da fábrica nova publicada.
+  auditoria (`question_length_cue` + regex de letra, SELECT no PR #37) depois da fábrica nova publicada. Refazer na mesma
+  posição as 3 reescritas puladas pela guarda do gabarito: `aba57f3c` (Cerimonial, inativada), `d649ef9e`
+  (Controlador, explicação cita letra) e `bfc0884d` (Analista Legislativo).
 - 5. Harness de testes do front (Vitest + Testing Library) para `lib/` e hooks críticos (`tester`).
 - 6. Painel admin: custo/latência por agente (de `ai_runs`) e curadoria de `ai_lessons`.
 - 7. Reportes de alunos resolvidos como "gabarito errado" viram lições (fonte `aluno`, cercadas).
@@ -63,10 +65,11 @@ O P0 e os títulos do P1 ficam em `AGENTS-COLLAB.md`; o detalhe mora aqui. **Os 
 - 8q. Hook do plugin `stackhawk-hawkscan` (da conta do dono, fora do projeto): procura "git commit" na
   saída inteira do Bash e injeta "Fix all findings, commit fixes, then rescan" até em agentes só de leitura.
   Não é instrução do dono. Decisão do dono: manter o plugin ou corrigir o filtro (`tool_input.command`).
-- 8r. **Banco antigo com pista:** 40 questões ativas sem matéria (anteriores às trilhas; 30 só em produção,
-  fora do repositório), ~22 com a correta muito mais longa. A migration `20261128120000` corrige a única que
-  vem de migration e conta as demais na NOTICE. Decidir com o dono: revisar (exportar por SELECT, mesmo fluxo
-  das `ia_diaria`) ou inativar.
+- 8r. **Banco antigo com pista (P0.8):** em produção, 1.015 questões autorais ativas em 49 matérias sem `slug`
+  (dez/2025–fev/2026, sem `content_hash`) e 40 sem matéria, fora das trilhas e do repositório. 423 entregam a
+  resposta pelo tamanho; a correta é a mais longa em 57–63%. A migration `20261128120000` só corrigiu a única que
+  vem de migration. Decidir com o dono: revisar (exportar por SELECT, mesmo fluxo das `ia_diaria`, com
+  `content_hash` calculado na revisão) ou inativar as que têm pista.
 - 8s. **Erradas caricatas da fábrica antiga:** parte das `ia_diaria` (ex.: Cerimonial) tem erradas elimináveis
   por bom senso; a revisão de 2026-11-28 tratou o tamanho e as que foram reescritas. A fábrica nova reprova isso
   (prompt do Revisor). Medir no painel a "acurácia do chute pela forma" (marcar a mais longa; descartar a maior e
@@ -107,8 +110,8 @@ O P0 e os títulos do P1 ficam em `AGENTS-COLLAB.md`; o detalhe mora aqui. **Os 
 - 21. ✅ aprovado (2026-11-23) · Firecrawl para as fontes do Radar montadas por JavaScript: código pronto e
   desligado. **Sem fonte-alvo desde 2026-11-24:** Cebraspe e Selecon resolvidas sem renderização (item 17);
   a Selecon nem é JS (raiz vazia, concursos com anti-robô). O dono **não** precisa criar conta nem secret.
-  Falta: dono aplicar `20261123120000` e `20261124120000` e decidir ligar a fonte
-  `cebraspe.org.br/noticias/` (D4, guia do dono §5).
+  Migrations `20261123120000` e `20261124120000` aplicadas (coluna `render_mode` em produção em 2026-11-28).
+  Falta: o dono decidir ligar a fonte `cebraspe.org.br/noticias/` (D4, guia do dono §5).
 - 22. ✅ aprovado (2026-11-23) · elephant-goldfish: piloto rodado com `ops/radar-repositorios/egm-drift.sh`
   (plugin fixado, só na execução); passou no critério e gerou os itens 8h–8k. Uso sob demanda.
 - 23. ✅ aprovado (2026-11-23) · unslop instalado (`/unslop`, só auditoria). Falta: `designer` rodar no

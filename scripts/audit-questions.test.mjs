@@ -3,7 +3,7 @@ import { readdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
-import { auditTrack, questionFlaws } from "./audit-questions.mjs";
+import { auditTrack, buildVerifySql, questionFlaws } from "./audit-questions.mjs";
 import { altsMd5, contentHash, formatContentJson, publishedOrder } from "./lib/track-content.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -39,4 +39,19 @@ test("chave de ordem k: questão reescrita mantém a ordem publicada no banco", 
 test("altsMd5 e formatContentJson: formatos estáveis", () => {
   assert.equal(altsMd5(["a", "b"]).length, 32);
   assert.equal(formatContentJson({ slug: "x", questions: [{ a: ["1", "2"] }] }), '{\n"slug": "x",\n"questions": [\n{\n"a": [\n"1",\n"2"\n]\n}\n]\n}');
+});
+
+test("buildVerifySql: confere id, hash e gabarito; inativação e explicação só por id e hash", () => {
+  const id = "00000000-0000-4000-8000-000000000001";
+  const id2 = "00000000-0000-4000-8000-000000000002";
+  const h = "a".repeat(64);
+  const sql = buildVerifySql({
+    questions: [{ id, hash: h, c: 2, a: ["a", "b", "c", "d"] }],
+    inativar: [{ id: id2, hash: h, motivo: "gabarito errado" }],
+  });
+  assert.ok(sql.includes("2 AS esperados"));
+  assert.ok(sql.includes(`(id::text, content_hash, correta) IN (('${id}','${h}',2))`));
+  assert.ok(sql.includes(`(id::text, content_hash) IN (('${id2}','${h}'))`));
+  assert.ok(buildVerifySql({ questions: [{ id, hash: h, e: "explicação nova" }] }).includes("(id::text, content_hash) IN"));
+  assert.ok(buildVerifySql({}).includes("AND (false);"));
 });
