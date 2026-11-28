@@ -7,25 +7,25 @@
 "q": "Segundo o art. 70 da Constituição, a fiscalização contábil, financeira, orçamentária, operacional e patrimonial será exercida quanto à:",
 "a": [
 "legalidade, legitimidade, economicidade, aplicação das subvenções e renúncia de receitas",
-"conveniência política, oportunidade e eficiência",
-"lucratividade, liquidez e rentabilidade",
-"moralidade, publicidade e impessoalidade, apenas"
+"legalidade, oportunidade, conveniência, transferências voluntárias e dívida ativa",
+"legalidade, eficiência, efetividade, concessão de empréstimos e operações de crédito",
+"legitimidade, moralidade, publicidade, aplicação das subvenções e despesas de pessoal"
 ],
 "c": 0,
-"e": "Exercida pelo controle externo (Legislativo com auxílio do Tribunal de Contas) e pelo sistema de controle interno de cada Poder."
+"e": "Exercida pelo controle externo (Legislativo com auxílio do Tribunal de Contas) e pelo sistema de controle interno de cada Poder. O art. 70 da CF enumera legalidade, legitimidade, economicidade, aplicação das subvenções e renúncia de receitas. Conveniência, oportunidade, transferências voluntárias e dívida ativa não são parâmetros do art. 70; eficiência, efetividade e operações de crédito também não constam dessa enumeração; moralidade e publicidade são princípios do art. 37, e a lista omite a legalidade e inclui despesas de pessoal, que não são parâmetro do art. 70."
 },
 {
 "t": "Controle interno - CF art. 74",
 "d": "Médio",
 "q": "É finalidade do sistema de controle interno, segundo o art. 74 da Constituição:",
 "a": [
-"avaliar o cumprimento das metas previstas no PPA, a execução dos programas de governo e dos orçamentos",
-"julgar as contas dos administradores",
-"aplicar sanções aos gestores por ilegalidade de despesa",
-"sustar contratos administrativos"
+"avaliar o cumprimento das metas do PPA, a execução dos programas de governo e dos orçamentos",
+"julgar as contas dos administradores e demais responsáveis por dinheiros públicos",
+"aplicar aos responsáveis as sanções previstas em lei em caso de ilegalidade de despesa",
+"sustar a execução de contratos administrativos, solicitando medidas ao Poder Executivo"
 ],
 "c": 0,
-"e": "Também: comprovar a legalidade e avaliar resultados (eficácia e eficiência), controlar operações de crédito, avais e garantias, e apoiar o controle externo."
+"e": "Também: comprovar a legalidade e avaliar resultados (eficácia e eficiência), controlar operações de crédito, avais e garantias, e apoiar o controle externo (art. 74 da CF). Julgar contas de administradores e aplicar sanções por ilegalidade de despesa são competências do Tribunal de Contas (art. 71), não do controle interno; sustar contratos é ato do Poder Legislativo, que solicita as medidas ao Executivo (art. 71, § 1º)."
 },
 {
 "t": "Controle interno - CF art. 74",
@@ -45,52 +45,52 @@
 "d": "Fácil",
 "q": "Segundo a Constituição, é parte legítima para, na forma da lei, denunciar irregularidades ou ilegalidades perante o Tribunal de Contas:",
 "a": [
-"qualquer cidadão, partido político, associação ou sindicato",
-"apenas o Ministério Público",
-"somente os vereadores",
-"exclusivamente o controlador interno"
+"qualquer cidadão, partido político, associação ou sindicato, na forma da lei",
+"somente o Ministério Público e os partidos com representação no Legislativo",
+"apenas o cidadão eleitor e o partido político com representação na Câmara",
+"exclusivamente associações e sindicatos, mediante representação do Ministério Público"
 ],
 "c": 0,
-"e": "Art. 74, § 2º, da CF."
+"e": "Art. 74, § 2º, da CF: qualquer cidadão, partido político, associação ou sindicato é parte legítima para denunciar irregularidades ou ilegalidades perante o Tribunal de Contas. Restringir a legitimidade ao Ministério Público, ao cidadão eleitor, aos partidos com representação ou apenas a associações e sindicatos contraria a amplitude do dispositivo."
 },
 {
 "t": "Controle interno - conceitos",
 "d": "Médio",
 "q": "O controle interno administrativo, entendido como processo integrado, tem como objetivos, segundo o COSO:",
 "a": [
-"eficácia e eficiência das operações, confiabilidade das informações (relatórios) e conformidade com leis e regulamentos",
-"apenas a detecção de fraudes após sua ocorrência",
-"exclusivamente o cumprimento do orçamento",
-"a substituição do controle externo"
+"eficácia e eficiência das operações, confiabilidade dos relatórios e conformidade com as leis",
+"eficácia das operações, redução da carga tributária e conformidade com o plano plurianual vigente",
+"confiabilidade dos relatórios, detecção de fraudes após sua ocorrência e fiscalização externa",
+"eficiência das operações, maximização do lucro e conformidade apenas com o orçamento anual"
 ],
 "c": 0,
-"e": "O COSO I também orienta a gestão de riscos no setor público, incorporado por normas como a IN Conjunta MP/CGU 01/2016 (federal)."
+"e": "Os três objetivos do COSO são operações (eficácia e eficiência), informação/relatórios (confiabilidade) e conformidade com leis e regulamentos. Redução da carga tributária e maximização do lucro não são objetivos do controle interno; a detecção de fraudes só após a ocorrência é visão restrita e a fiscalização externa não é função do controle interno; conformidade se refere a leis e regulamentos em geral, não apenas ao orçamento ou ao plano plurianual. O COSO I também orienta a gestão de riscos no setor público, incorporado por normas como a IN Conjunta MP/CGU 01/2016 (federal)."
 },
 {
 "t": "Controle interno - COSO",
 "d": "Médio",
 "q": "São componentes do controle interno, segundo o modelo COSO:",
 "a": [
-"ambiente de controle, avaliação de riscos, atividades de controle, informação e comunicação, e atividades de monitoramento",
-"planejamento, organização, direção e controle",
-"legalidade, legitimidade e economicidade",
-"auditoria, inspeção e levantamento"
+"ambiente de controle, avaliação de riscos, atividades de controle, informação e comunicação e monitoramento",
+"ambiente de controle, planejamento de riscos, atividades de controle, informação e comunicação e auditoria",
+"ambiente de controle, avaliação de riscos, supervisão hierárquica, informação e comunicação e monitoramento",
+"governança corporativa, avaliação de riscos, atividades de controle, informação e comunicação e monitoramento"
 ],
 "c": 0,
-"e": "O ambiente de controle (integridade, valores, estrutura) é a base dos demais componentes."
+"e": "Os cinco componentes do COSO são ambiente de controle, avaliação de riscos, atividades de controle, informação e comunicação, e atividades de monitoramento; o ambiente de controle (integridade, valores, estrutura) é a base dos demais. Planejamento de riscos e auditoria, supervisão hierárquica e governança corporativa não são componentes do modelo: cada uma dessas listas troca um dos cinco por conceito vizinho."
 },
 {
 "t": "Controle interno - três linhas",
 "d": "Médio",
 "q": "No Modelo das Três Linhas (IIA, 2020), a auditoria interna corresponde:",
 "a": [
-"à terceira linha, oferecendo avaliação e assessoria independentes e objetivas",
-"à primeira linha, que executa as operações",
-"à segunda linha, responsável pela gestão de riscos operacional",
-"ao órgão de governança que define a estratégia"
+"à terceira linha, que presta avaliação e assessoria independentes e objetivas",
+"à segunda linha, que presta apoio especializado e monitora a conformidade das operações",
+"à primeira linha, que gerencia riscos e executa as operações do dia a dia",
+"ao órgão de governança, que presta contas às partes interessadas e define a estratégia"
 ],
 "c": 0,
-"e": "Primeira linha: gestores operacionais; segunda: gestão de riscos/conformidade; terceira: auditoria interna, que se reporta ao órgão de governança."
+"e": "Primeira linha: gestores operacionais; segunda: gestão de riscos/conformidade; terceira: auditoria interna, que se reporta ao órgão de governança. A auditoria interna não executa operações nem gerencia riscos (isso é da primeira e da segunda linha) e não se confunde com o órgão de governança, que define a estratégia e supervisiona."
 },
 {
 "t": "Controle interno - segregação",
@@ -110,26 +110,26 @@
 "d": "Médio",
 "q": "Quanto ao momento, o controle exercido antes da prática do ato, como a análise prévia de minuta de edital, é denominado controle:",
 "a": [
-"prévio (preventivo, a priori)",
-"concomitante",
-"posterior (a posteriori)",
-"corretivo"
+"prévio (preventivo, a priori, antes da prática do ato)",
+"concomitante (exercido durante a execução do ato)",
+"posterior (exercido após a conclusão do ato)",
+"corretivo (exercido para sanar a ilegalidade detectada)"
 ],
 "c": 0,
-"e": "Concomitante: durante a execução (acompanhamento); posterior: após a conclusão (ex.: auditoria de contas)."
+"e": "Concomitante: durante a execução (acompanhamento); posterior: após a conclusão (ex.: auditoria de contas). O controle exercido antes da prática do ato, como a análise prévia de minuta de edital, é o prévio (preventivo). Corretivo classifica o controle pela finalidade (sanar falhas), não pelo momento em que o ato é examinado."
 },
 {
 "t": "Auditoria - conceitos",
 "d": "Médio",
 "q": "A auditoria de conformidade (compliance), no setor público, tem por objetivo principal:",
 "a": [
-"verificar se as atividades, transações e informações estão de acordo com as normas e regulamentos aplicáveis",
-"avaliar a economicidade, eficiência, eficácia e efetividade de programas",
-"emitir opinião sobre as demonstrações financeiras",
-"investigar crimes"
+"verificar a conformidade das atividades e informações com as normas e regulamentos aplicáveis",
+"avaliar a economicidade, a eficiência e a efetividade dos programas e das atividades públicas",
+"emitir opinião sobre a fidedignidade das demonstrações contábeis e financeiras de cada exercício",
+"apurar responsabilidades e quantificar o dano ao erário decorrente de desvios detectados"
 ],
 "c": 0,
-"e": "As ISSAI dividem as auditorias em financeira, de conformidade e operacional (de desempenho)."
+"e": "As ISSAI dividem as auditorias em financeira, de conformidade e operacional (de desempenho). Avaliar economicidade, eficiência e efetividade é a auditoria operacional; opinar sobre demonstrações contábeis é a auditoria financeira; apurar responsabilidades e quantificar dano ao erário é objeto da tomada de contas especial, não da auditoria de conformidade."
 },
 {
 "t": "Auditoria - operacional",
@@ -137,38 +137,38 @@
 "q": "A auditoria operacional (de desempenho) examina:",
 "a": [
 "a economicidade, a eficiência, a eficácia e a efetividade de programas, órgãos e atividades",
-"exclusivamente a legalidade dos atos",
-"somente a fidedignidade dos balanços",
-"apenas a documentação de despesas com diárias"
+"a conformidade dos atos com as normas e a regularidade das despesas de pessoal",
+"a fidedignidade das demonstrações contábeis e a adequação dos saldos dos balanços",
+"o cumprimento dos prazos de prestação de contas e a regularidade da documentação de despesas"
 ],
 "c": 0,
-"e": "Os '4 Es' do desempenho, com foco em melhoria da gestão."
+"e": "Os '4 Es' do desempenho (economicidade, eficiência, eficácia e efetividade), com foco em melhoria da gestão. Conformidade dos atos e regularidade de despesas são objeto da auditoria de conformidade; fidedignidade de balanços, da auditoria financeira; prazos de prestação de contas e documentação de despesas também são verificações de regularidade, não de desempenho."
 },
 {
 "t": "Auditoria - planejamento",
 "d": "Médio",
 "q": "Na fase de planejamento da auditoria, entre outros elementos, o auditor deve:",
 "a": [
-"conhecer o objeto, avaliar riscos e controles, definir escopo, questões, critérios e procedimentos (matriz de planejamento)",
-"emitir o relatório final",
-"aplicar penalidades aos gestores",
-"executar diretamente as atividades do auditado"
+"conhecer o objeto, avaliar riscos e controles e definir escopo, critérios e procedimentos",
+"emitir opinião sobre as evidências obtidas e comunicar os achados ao gestor",
+"monitorar o atendimento das recomendações e verificar os benefícios obtidos",
+"aplicar as sanções cabíveis ao gestor e determinar a restituição dos valores apurados"
 ],
 "c": 0,
-"e": "A matriz de planejamento relaciona questões de auditoria, informações requeridas, fontes, procedimentos e possíveis achados."
+"e": "A matriz de planejamento relaciona questões de auditoria, informações requeridas, fontes, procedimentos e possíveis achados. Emitir opinião e comunicar achados pertence à fase de relatório; monitorar recomendações é a fase de monitoramento; aplicar sanções e determinar restituição não é função do auditor."
 },
 {
 "t": "Auditoria - papéis de trabalho",
 "d": "Médio",
 "q": "Os papéis de trabalho de auditoria são:",
 "a": [
-"a documentação que registra o planejamento, os procedimentos aplicados, as evidências obtidas e as conclusões alcançadas",
-"os documentos pessoais do auditor",
-"as notas fiscais do auditado",
-"o relatório publicado ao cidadão, exclusivamente"
+"o registro do planejamento, dos procedimentos, das evidências e das conclusões do trabalho",
+"o relatório final dirigido ao gestor, com as recomendações e o prazo para seu atendimento",
+"a síntese das opiniões do auditado sobre os achados, dispensada a documentação das evidências",
+"o registro apenas das conclusões e recomendações, sem a descrição dos procedimentos aplicados"
 ],
 "c": 0,
-"e": "Devem ser suficientes para que outro auditor experiente compreenda o trabalho e as conclusões."
+"e": "Devem ser suficientes para que outro auditor experiente compreenda o trabalho e as conclusões. Por isso não se resumem ao relatório final, às opiniões do auditado ou apenas às conclusões: precisam registrar planejamento, procedimentos, evidências e conclusões."
 },
 {
 "t": "Auditoria - evidências",
@@ -176,38 +176,38 @@
 "q": "Segundo as normas de auditoria, as evidências devem ser:",
 "a": [
 "suficientes (quantidade) e apropriadas (qualidade: relevância e confiabilidade)",
-"sempre obtidas por declaração verbal do gestor",
-"dispensáveis quando houver opinião do auditor",
-"exclusivamente documentais"
+"suficientes (relevância) e apropriadas (quantidade e volume de documentos reunidos)",
+"suficientes (confiabilidade) e apropriadas (quantidade), com preferência para as orais",
+"exclusivamente documentais (relevância) e obtidas junto ao próprio auditado (suficiência)"
 ],
 "c": 0,
-"e": "Evidências externas e documentais tendem a ser mais confiáveis que as internas e orais."
+"e": "Suficiência é a quantidade; adequação (apropriação) é a qualidade, medida por relevância e confiabilidade. Evidências externas e documentais tendem a ser mais confiáveis que as internas e orais. As demais alternativas invertem os conceitos, preferem as orais ou limitam a evidência a documentos do próprio auditado."
 },
 {
 "t": "Auditoria - técnicas",
 "d": "Médio",
 "q": "A técnica de auditoria que consiste em obter confirmação, por escrito, de terceiros externos à entidade (ex.: bancos, fornecedores) sobre saldos ou informações é a:",
 "a": [
-"circularização (confirmação externa)",
-"inspeção física",
-"recálculo",
-"indagação oral"
+"circularização (confirmação externa junto a terceiros)",
+"inspeção física (exame direto de bens tangíveis)",
+"reexecução (refazimento independente dos controles)",
+"indagação (perguntas ao pessoal do auditado)"
 ],
 "c": 0,
-"e": "Outras técnicas: inspeção, observação, recálculo, reexecução, procedimentos analíticos e indagação."
+"e": "Circularização é a confirmação escrita obtida de terceiros externos à entidade (bancos, fornecedores). Outras técnicas: inspeção (exame de bens), observação, recálculo, reexecução (refazer procedimentos de controle) e procedimentos analíticos; a indagação consiste em perguntas ao pessoal da própria entidade, sem confirmação por terceiros."
 },
 {
 "t": "Auditoria - fraude e erro",
 "d": "Médio",
 "q": "Diferencia-se fraude de erro porque:",
 "a": [
-"a fraude é ato intencional de omissão ou manipulação, enquanto o erro é não intencional",
-"o erro é sempre doloso",
-"a fraude não causa prejuízo",
-"ambos são sinônimos para fins de auditoria"
+"a fraude é ato intencional de omissão ou manipulação, e o erro é não intencional",
+"o erro é ato intencional de manipulação, e a fraude decorre de falha não intencional",
+"a fraude exige conluio de duas ou mais pessoas, enquanto o erro envolve um só agente",
+"a fraude se limita à apropriação de ativos, e o erro, à manipulação das demonstrações"
 ],
 "c": 0,
-"e": "NBC TA 240. O auditor deve manter ceticismo profissional diante de indícios de fraude."
+"e": "NBC TA 240: a distinção está na intencionalidade — fraude é intencional, erro não. Inverter os conceitos está errado; a fraude pode ser praticada por uma só pessoa e abrange tanto a apropriação de ativos quanto a manipulação de demonstrações. O auditor deve manter ceticismo profissional diante de indícios de fraude."
 },
 {
 "t": "Auditoria - risco",
@@ -279,39 +279,39 @@
 "d": "Médio",
 "q": "Uma diferença fundamental entre a gestão pública e a privada é que:",
 "a": [
-"na gestão pública o administrador só pode agir conforme a lei e em busca do interesse público, enquanto o privado pode fazer o que a lei não proíbe, visando ao lucro",
-"a gestão pública dispensa planejamento",
-"a gestão privada está sujeita a licitação obrigatória",
-"não há diferença de finalidade"
+"na gestão pública o administrador só age conforme a lei, em busca do interesse público; na privada, pode fazer o que a lei não proíbe",
+"na gestão pública o administrador pode fazer o que a lei não proíbe, visando ao interesse coletivo; na privada, só age conforme a lei",
+"a gestão pública se orienta pelo lucro e pela eficiência, enquanto a privada deve observar a legalidade estrita e a impessoalidade",
+"a gestão pública é livre para contratar sem licitação, enquanto a privada deve observar procedimento licitatório obrigatório"
 ],
 "c": 0,
-"e": "Legalidade estrita e finalidade pública marcam a administração pública."
+"e": "Legalidade estrita e finalidade pública marcam a administração pública; o particular pode fazer tudo o que a lei não proíbe, visando ao lucro. As demais alternativas invertem a regra da legalidade, atribuem lucro à gestão pública ou invertem a exigência de licitação, que se aplica à Administração, não à gestão privada."
 },
 {
 "t": "Orçamento - técnicas",
 "d": "Médio",
 "q": "O orçamento base zero caracteriza-se por:",
 "a": [
-"exigir justificativa de todas as despesas a cada novo orçamento, sem tomar como base os valores do exercício anterior",
-"repetir o orçamento anterior com reajuste inflacionário",
-"dispensar o planejamento",
-"ser sinônimo de orçamento incremental"
+"exigir justificativa de todas as despesas a cada orçamento, sem partir dos valores do exercício anterior",
+"partir dos valores do exercício anterior, justificando apenas os acréscimos propostos",
+"vincular cada despesa a programas e metas de desempenho, com foco nos resultados obtidos",
+"fixar as despesas por percentual da receita do exercício anterior, sem justificativa individual"
 ],
 "c": 0,
-"e": "O orçamento incremental parte da base anterior; o OBZ reavalia cada programa desde o início."
+"e": "O orçamento incremental parte da base anterior e justifica só os acréscimos; o orçamento base zero reavalia cada programa desde o início, justificando todas as despesas. Vincular despesas a programas e metas é a lógica do orçamento-programa/por desempenho; fixar despesas por percentual da receita anterior, sem justificativa, não caracteriza o OBZ."
 },
 {
 "t": "Orçamento participativo",
 "d": "Médio",
 "q": "O orçamento participativo caracteriza-se por:",
 "a": [
-"permitir a participação direta da população na definição de prioridades de investimento, em geral por meio de assembleias e conselhos",
-"substituir a aprovação da LOA pela Câmara",
-"ser obrigatório por lei federal para todos os Municípios",
-"dispensar o PPA"
+"permitir à população participar diretamente da definição das prioridades de investimento",
+"transferir à população a aprovação final da LOA, dispensada a votação na Câmara",
+"substituir o PPA e a LDO pelas deliberações da população reunida em conselhos e assembleias",
+"limitar a participação popular à fiscalização da execução, sem influência nas prioridades"
 ],
 "c": 0,
-"e": "É mecanismo de democracia participativa; a LOA continua sendo aprovada pelo Legislativo."
+"e": "É mecanismo de democracia participativa, em geral por meio de assembleias e conselhos; a LOA continua sendo aprovada pelo Legislativo. O orçamento participativo não substitui a votação da Câmara nem o PPA e a LDO, e vai além da mera fiscalização, pois a população influi na definição das prioridades."
 },
 {
 "t": "Receita - restituição",
@@ -344,13 +344,13 @@
 "d": "Médio",
 "q": "Segundo a LRF, a criação, expansão ou aperfeiçoamento de ação governamental que acarrete aumento da despesa será acompanhado de:",
 "a": [
-"estimativa do impacto orçamentário-financeiro no exercício e nos dois subsequentes e declaração do ordenador de adequação orçamentária e compatibilidade com PPA e LDO",
-"autorização do Tribunal de Contas",
-"aprovação por plebiscito",
-"parecer do Ministério Público"
+"estimativa de impacto no exercício e nos dois seguintes e declaração do ordenador de adequação à LOA e compatibilidade com PPA e LDO",
+"estimativa de impacto apenas no exercício corrente e declaração do ordenador de adequação à LOA e compatibilidade com PPA e LDO",
+"estimativa de impacto no exercício e nos quatro seguintes e declaração do Tribunal de Contas de compatibilidade com PPA e LDO",
+"estimativa de impacto no exercício e nos dois seguintes e parecer prévio do Ministério Público de adequação à LOA e ao PPA"
 ],
 "c": 0,
-"e": "Art. 16 da LRF: estimativa de impacto no exercício e nos dois seguintes, e declaração de adequação orçamentária e financeira com a LOA e compatibilidade com PPA e LDO."
+"e": "Art. 16 da LRF: estimativa de impacto orçamentário-financeiro no exercício em que deva entrar em vigor e nos dois seguintes, e declaração do ordenador de despesa de adequação orçamentária e financeira com a LOA e compatibilidade com PPA e LDO. Limitar a estimativa ao exercício corrente, estendê-la a quatro exercícios ou atribuir a declaração ao Tribunal de Contas ou ao Ministério Público contraria o dispositivo."
 },
 {
 "t": "LRF - despesa obrigatória continuada",
@@ -370,26 +370,26 @@
 "d": "Médio",
 "q": "O convênio administrativo caracteriza-se por:",
 "a": [
-"acordo entre entes ou entidades com interesses comuns e convergentes, visando a objetivos de interesse recíproco, em regime de mútua cooperação",
-"contrato com interesses opostos, em que uma parte busca lucro",
-"ato unilateral de delegação de serviço",
-"instrumento exclusivo de compras governamentais"
+"acordo entre entes com interesses comuns e convergentes, em regime de mútua cooperação",
+"contrato entre partes com interesses contrapostos, em que cada uma busca vantagem econômica própria",
+"ajuste em que um ente delega a outro, por ato unilateral, a prestação de serviço público",
+"instrumento de compra, com contraprestação em preço, precedido obrigatoriamente de licitação"
 ],
 "c": 0,
-"e": "Nos contratos, os interesses são contrapostos; no convênio, convergentes. Parcerias com OSC seguem a Lei 13.019/2014."
+"e": "Nos contratos, os interesses são contrapostos; no convênio, convergentes. Delegação unilateral de serviço não é convênio, e compra com pagamento de preço é contrato, não convênio. Parcerias com OSC seguem a Lei 13.019/2014."
 },
 {
 "t": "Direito Administrativo - poder de polícia",
 "d": "Médio",
 "q": "A atuação do Município na fiscalização de obras particulares, exigindo alvará e embargando construções irregulares, é manifestação do:",
 "a": [
-"poder de polícia administrativa, relativo a urbanismo",
-"poder hierárquico",
-"poder disciplinar",
-"poder regulamentar autônomo"
+"poder de polícia administrativa, que condiciona o uso da propriedade urbana",
+"poder hierárquico, que ordena a atuação dos agentes municipais de fiscalização",
+"poder disciplinar, exercido sobre os particulares que mantêm vínculo com o Município",
+"poder regulamentar, que permite ao Município editar normas gerais de construção"
 ],
 "c": 0,
-"e": "O Município tem competência para promover o ordenamento territorial (art. 30, VIII, CF)."
+"e": "Exigir alvará e embargar obras particulares é poder de polícia administrativa em matéria urbanística, que limita direitos individuais em favor do interesse público. O Município tem competência para promover o ordenamento territorial (art. 30, VIII, CF). O poder hierárquico organiza a relação entre agentes; o disciplinar pune quem tem vínculo especial com a Administração; o regulamentar detalha leis, e nenhum deles fundamenta a fiscalização de obras de particulares."
 },
 {
 "t": "Direito Administrativo - fundações",
@@ -397,103 +397,103 @@
 "q": "As fundações públicas de direito público:",
 "a": [
 "são espécie do gênero autarquia (fundações autárquicas), criadas por lei específica",
-"são pessoas jurídicas de direito privado com finalidade lucrativa",
-"não integram a administração indireta",
-"dependem apenas de escritura pública"
+"são pessoas jurídicas de direito privado, com criação autorizada por lei e registro dos atos",
+"integram a administração indireta, mas sua criação depende apenas de decreto do Chefe do Executivo",
+"são espécie de empresa estatal, exploram atividade econômica e seguem o regime das empresas privadas"
 ],
 "c": 0,
-"e": "As fundações públicas de direito privado têm a criação autorizada por lei e registro de seus atos constitutivos."
+"e": "As fundações públicas de direito público são autarquias (fundações autárquicas), criadas por lei específica. As de direito privado têm a criação autorizada por lei e registro de seus atos constitutivos, e não finalidade lucrativa; decreto isolado não cria fundação pública, e fundação não é empresa estatal."
 },
 {
 "t": "Organização do Município",
 "d": "Médio",
 "q": "Segundo a Constituição, o controle externo da Câmara Municipal sobre o Município será exercido com o auxílio:",
 "a": [
-"dos Tribunais de Contas dos Estados ou do Município ou dos Conselhos/Tribunais de Contas dos Municípios, onde houver",
-"exclusivamente do TCU",
-"da Controladoria-Geral da União",
-"do Ministério Público de Contas, apenas"
+"do Tribunal de Contas do Estado ou do Município, ou de Conselho ou Tribunal de Contas dos Municípios, onde houver",
+"do Tribunal de Contas da União, em todos os Municípios, por delegação do Tribunal de Contas do Estado",
+"da Controladoria-Geral do Município, órgão do Executivo que emite parecer prévio sobre as contas",
+"do Ministério Público estadual, que emite parecer prévio sobre as contas do Prefeito"
 ],
 "c": 0,
-"e": "Art. 31, § 1º, da CF. Em Mato Grosso, o TCE-MT exerce esse papel."
+"e": "Art. 31, § 1º, da CF: o controle externo da Câmara é exercido com o auxílio dos Tribunais de Contas dos Estados ou do Município, ou dos Conselhos ou Tribunais de Contas dos Municípios, onde houver. Em Mato Grosso, o TCE-MT exerce esse papel. O TCU não fiscaliza as contas municipais por delegação; a controladoria do Executivo é controle interno; o Ministério Público não emite o parecer prévio."
 },
 {
 "t": "Bens municipais",
 "d": "Médio",
 "q": "A alienação de bens imóveis da Administração, segundo a Lei nº 14.133/2021, depende, em regra, de:",
 "a": [
-"existência de interesse público justificado, avaliação prévia, autorização legislativa e licitação na modalidade leilão",
-"simples decisão do gestor",
-"autorização judicial",
-"pregão eletrônico"
+"interesse público justificado, avaliação prévia, autorização legislativa e licitação na modalidade leilão",
+"interesse público justificado, avaliação prévia, autorização do Tribunal de Contas e licitação na modalidade concorrência",
+"interesse público justificado, laudo de avaliação, autorização legislativa e licitação na modalidade pregão",
+"interesse público justificado, autorização legislativa e licitação na modalidade leilão, dispensada a avaliação prévia"
 ],
 "c": 0,
-"e": "Art. 76, I, da Lei 14.133/2021, ressalvadas as hipóteses de dispensa previstas."
+"e": "Art. 76, I, da Lei 14.133/2021, ressalvadas as hipóteses de dispensa previstas: interesse público justificado, avaliação prévia, autorização legislativa e leilão. A autorização não é do Tribunal de Contas, a modalidade não é concorrência nem pregão, e a avaliação prévia não pode ser dispensada na regra."
 },
 {
 "t": "Licitações - pregão",
 "d": "Médio",
 "q": "Na Lei nº 14.133/2021, o pregão adota como critérios de julgamento:",
 "a": [
-"menor preço ou maior desconto",
-"técnica e preço",
-"melhor técnica",
-"maior retorno econômico"
+"menor preço ou maior desconto, conforme previsto no edital",
+"técnica e preço, com pontuação mínima na proposta técnica",
+"melhor técnica ou conteúdo artístico, avaliados por comissão",
+"maior retorno econômico, com remuneração variável por desempenho"
 ],
 "c": 0,
-"e": "Art. 6º, XLI. O pregão é obrigatório para bens e serviços comuns, incluídos os serviços comuns de engenharia."
+"e": "Art. 6º, XLI. O pregão é obrigatório para bens e serviços comuns, incluídos os serviços comuns de engenharia, e só admite julgamento por menor preço ou maior desconto. Técnica e preço, melhor técnica ou conteúdo artístico e maior retorno econômico são critérios de outras modalidades ou contratações, não do pregão."
 },
 {
 "t": "Licitações - pregão",
 "d": "Médio",
 "q": "Na forma eletrônica do pregão, a fase de lances caracteriza-se por:",
 "a": [
-"disputa em que os licitantes ofertam lances sucessivos, em modo aberto, fechado ou combinado, conforme o edital",
-"entrega de envelopes lacrados abertos em sessão sem disputa",
-"sorteio entre os participantes",
-"negociação apenas com o primeiro inscrito"
+"disputa em que os licitantes apresentam lances sucessivos, em modo aberto, fechado ou combinado, conforme o edital",
+"apresentação de propostas em envelope lacrado, abertas em sessão pública, sem lances sucessivos",
+"disputa em que só o licitante de menor preço pode ofertar lances, vedada a participação dos demais",
+"sucessão de lances apenas verbais em sessão presencial, com sorteio para desempate entre propostas iguais"
 ],
 "c": 0,
-"e": "Art. 56 da Lei 14.133/2021. Após a disputa, admite-se negociação com o primeiro colocado (art. 61)."
+"e": "Art. 56 da Lei 14.133/2021: os modos de disputa são aberto, fechado ou combinado, conforme o edital. Após a disputa, admite-se negociação com o primeiro colocado (art. 61). Envelopes lacrados sem lances, lances restritos a um só licitante e sessão presencial apenas verbal não descrevem a fase de lances do pregão eletrônico."
 },
 {
 "t": "Licitações - planejamento",
 "d": "Médio",
 "q": "O plano de contratações anual, previsto na Lei nº 14.133/2021, tem como objetivo:",
 "a": [
-"racionalizar as contratações, garantir o alinhamento ao planejamento estratégico e subsidiar a elaboração das leis orçamentárias",
-"substituir o processo licitatório",
-"dispensar o estudo técnico preliminar",
-"definir os vencimentos dos servidores"
+"racionalizar as contratações, alinhá-las ao planejamento estratégico e subsidiar as leis orçamentárias",
+"centralizar as contratações em um único órgão, dispensando a licitação de objetos de menor valor",
+"definir o preço máximo de cada objeto, dispensando a pesquisa de preços e o estudo técnico preliminar",
+"estabelecer o calendário de pagamento a fornecedores e a ordem cronológica das obrigações contratuais"
 ],
 "c": 0,
-"e": "Art. 12, VII, da Lei 14.133/2021."
+"e": "Art. 12, VII, da Lei 14.133/2021. O plano de contratações anual não centraliza compras nem dispensa licitação, não dispensa pesquisa de preços ou estudo técnico preliminar, e não fixa o calendário de pagamentos a fornecedores."
 },
 {
 "t": "Licitações - contratos",
 "d": "Médio",
 "q": "O controle interno, nas contratações públicas, segundo a Lei nº 14.133/2021, integra:",
 "a": [
-"a segunda linha de defesa, ao lado da assessoria jurídica",
-"a primeira linha, executando as compras",
-"a terceira linha, exclusivamente",
-"nenhuma das linhas de defesa"
+"à segunda linha de defesa, ao lado da assessoria jurídica",
+"à primeira linha de defesa, ao lado dos agentes de licitação e das autoridades",
+"à terceira linha de defesa, exclusivamente ao lado do tribunal de contas",
+"a nenhuma linha de defesa, atuando apenas como consultor do tribunal de contas"
 ],
 "c": 0,
-"e": "Art. 169 da Lei 14.133/2021: 1ª linha — servidores e autoridades; 2ª — assessoria jurídica e controle interno; 3ª — órgão central de controle interno e tribunal de contas."
+"e": "Art. 169 da Lei 14.133/2021: 1ª linha — servidores e autoridades; 2ª — assessoria jurídica e controle interno do próprio órgão; 3ª — órgão central de controle interno e tribunal de contas. O controle interno do órgão não integra a primeira linha, não se limita à terceira ao lado do tribunal de contas e não fica fora das linhas de defesa."
 },
 {
 "t": "Gestão de pessoas",
 "d": "Médio",
 "q": "No setor público, o recrutamento externo para cargos efetivos ocorre obrigatoriamente por meio de:",
 "a": [
-"concurso público de provas ou de provas e títulos",
-"entrevista com a chefia",
-"indicação política",
-"análise de currículo apenas"
+"concurso público de provas ou de provas e títulos, conforme a natureza do cargo",
+"processo seletivo simplificado, com análise de currículo e entrevista pela chefia",
+"concurso interno de títulos, restrito aos servidores comissionados já em exercício",
+"indicação da autoridade competente, com posterior homologação pelo Poder Legislativo"
 ],
 "c": 0,
-"e": "Art. 37, II, da CF e art. 7º da LC 235/2011."
+"e": "Art. 37, II, da CF e art. 7º da LC 235/2011: investidura em cargo efetivo exige concurso público de provas ou de provas e títulos. Seleção simplificada, concurso interno restrito a comissionados e indicação homologada pelo Legislativo não atendem à exigência constitucional."
 },
 {
 "t": "Gestão de pessoas - avaliação",
@@ -501,25 +501,25 @@
 "q": "A avaliação de desempenho 360 graus caracteriza-se por:",
 "a": [
 "reunir avaliações de chefia, pares, subordinados, autoavaliação e, eventualmente, usuários",
-"ser feita exclusivamente pela chefia imediata",
-"considerar apenas a assiduidade",
-"ser realizada somente na admissão"
+"combinar a avaliação da chefia imediata com a de comitê externo, dispensada a autoavaliação",
+"limitar-se à autoavaliação do servidor e à nota atribuída pela unidade de recursos humanos",
+"ser aplicada apenas a cargos de chefia, com nota única atribuída pela chefia superior"
 ],
 "c": 0,
-"e": "A LC 235/2011 prevê avaliação com autoavaliação, colegas do setor e Secretário (art. 12, §§ 3º a 6º)."
+"e": "A avaliação 360 graus reúne múltiplas fontes: chefia, pares, subordinados, autoavaliação e, eventualmente, usuários. A LC 235/2011 prevê avaliação com autoavaliação, colegas do setor e Secretário (art. 12, §§ 3º a 6º). As demais alternativas concentram a avaliação em uma ou duas fontes ou a restringem a cargos de chefia."
 },
 {
 "t": "Gestão de pessoas - desenvolvimento",
 "d": "Médio",
 "q": "Diferencia-se treinamento de desenvolvimento de pessoas porque:",
 "a": [
-"o treinamento foca o desempenho no cargo atual, no curto prazo; o desenvolvimento prepara para desafios futuros e crescimento na carreira",
-"são sinônimos",
-"o desenvolvimento é sempre obrigatório e o treinamento opcional",
-"o treinamento só ocorre fora do trabalho"
+"o treinamento foca o desempenho no cargo atual, no curto prazo, e o desenvolvimento prepara para desafios futuros",
+"o treinamento prepara para cargos futuros, no longo prazo, e o desenvolvimento foca o cargo atual",
+"o treinamento é voltado à alta gestão, e o desenvolvimento, aos servidores operacionais",
+"o treinamento exige formação em instituição externa, e o desenvolvimento ocorre só no posto de trabalho"
 ],
 "c": 0,
-"e": "A aprendizagem organizacional integra ambos, promovendo a melhoria contínua."
+"e": "O treinamento visa ao desempenho no cargo atual, em curto prazo; o desenvolvimento prepara para desafios futuros e crescimento na carreira. A aprendizagem organizacional integra ambos, promovendo a melhoria contínua. A diferença não está no público (alta gestão ou operacional) nem no local de realização."
 },
 {
 "t": "Gestão por competências",
@@ -539,13 +539,13 @@
 "d": "Médio",
 "q": "Na classificação ABC de estoques, os itens da classe A são aqueles que:",
 "a": [
-"representam pequena quantidade de itens e grande parcela do valor total do estoque, exigindo controle rigoroso",
-"representam a maioria dos itens e pequena parcela do valor",
-"não precisam de controle",
-"são sempre de consumo imediato"
+"representam pequena quantidade dos itens e grande parcela do valor, exigindo controle rigoroso",
+"representam a maioria dos itens e pequena parcela do valor, exigindo controle simplificado",
+"representam quantidade e valor intermediários, exigindo controle de rigor moderado",
+"representam os itens de maior giro, independentemente do valor, com reposição automática"
 ],
 "c": 0,
-"e": "Baseada no princípio de Pareto (80/20)."
+"e": "Baseada no princípio de Pareto (80/20): a classe A concentra poucos itens e grande valor; a classe B é intermediária; a classe C reúne a maioria dos itens com pouco valor. A classificação ABC se baseia no valor de consumo, não no giro."
 },
 {
 "t": "Gestão de materiais",
@@ -553,12 +553,12 @@
 "q": "O lote econômico de compra (LEC) é a quantidade que:",
 "a": [
 "minimiza o custo total, equilibrando os custos de pedido e de armazenagem",
-"maximiza o estoque disponível",
-"corresponde ao consumo anual integral",
-"elimina a necessidade de estoque de segurança"
+"minimiza o custo de aquisição, reduzindo o preço unitário pelo volume comprado",
+"corresponde ao consumo do período de reposição, acrescido do estoque de segurança",
+"elimina o custo de armazenagem, concentrando as compras em um único pedido anual"
 ],
 "c": 0,
-"e": "Fórmula clássica: LEC = √(2 × D × Cp / Ca), em que D é a demanda, Cp o custo por pedido e Ca o custo de armazenagem por unidade."
+"e": "Fórmula clássica: LEC = √(2 × D × Cp / Ca), em que D é a demanda, Cp o custo por pedido e Ca o custo de armazenagem por unidade. O LEC não busca preço unitário menor por volume, não é o consumo do período de reposição (ponto de pedido) e não elimina a armazenagem nem o estoque de segurança."
 },
 {
 "t": "Gestão de materiais",
@@ -566,25 +566,25 @@
 "q": "O estoque de segurança (estoque mínimo) tem como finalidade:",
 "a": [
 "proteger contra variações de consumo e atrasos no reabastecimento, evitando a falta de material",
-"aumentar os gastos com armazenagem sem benefício",
-"substituir o planejamento de compras",
-"eliminar a necessidade de inventário"
+"reduzir o custo de armazenagem, limitando o estoque ao consumo médio do período de reposição",
+"antecipar a compra do lote econômico, definindo o momento em que o pedido deve ser emitido",
+"garantir o consumo previsto no período de reposição, dispensando margem para imprevistos"
 ],
 "c": 0,
-"e": "O ponto de pedido considera consumo médio, tempo de reposição e estoque de segurança."
+"e": "O ponto de pedido considera consumo médio, tempo de reposição e estoque de segurança. O estoque de segurança existe justamente para cobrir imprevistos; limitá-lo ao consumo médio, confundi-lo com a definição do momento do pedido ou dispensar a margem para imprevistos contraria sua finalidade."
 },
 {
 "t": "Patrimônio público",
 "d": "Médio",
 "q": "Na gestão patrimonial de bens móveis, o tombamento consiste em:",
 "a": [
-"registrar o bem no patrimônio, atribuindo-lhe número de identificação (plaqueta) e responsável pela guarda",
-"declarar o bem como patrimônio histórico",
-"alienar o bem por leilão",
-"baixar o bem por inservível"
+"registrar o bem no patrimônio, com número de identificação (plaqueta) e responsável pela guarda",
+"retirar o bem do patrimônio por inservibilidade, com baixa contábil e autorização da autoridade",
+"conferir o bem fisicamente, confrontando o registro com a existência real em cada unidade",
+"transferir o bem entre unidades, com termo de responsabilidade do novo detentor"
 ],
 "c": 0,
-"e": "O inventário periódico confronta o registro com a existência física dos bens."
+"e": "Tombamento, na gestão patrimonial, é o registro e a identificação do bem. Retirar o bem do patrimônio é baixa; conferir o registro com a existência física é o inventário periódico; transferir entre unidades é movimentação. O tombamento histórico (patrimônio cultural) é outro instituto."
 },
 {
 "t": "Patrimônio público",
@@ -592,38 +592,38 @@
 "q": "Os bens patrimoniais classificados como inservíveis, conforme seu estado, podem ser classificados como:",
 "a": [
 "ociosos, recuperáveis, antieconômicos ou irrecuperáveis",
-"novos, usados e seminovos",
-"permanentes e de consumo",
-"móveis e imóveis apenas"
+"ociosos, obsoletos, amortizados ou inventariados",
+"recuperáveis, depreciados, reavaliados ou desmobilizados",
+"antieconômicos, fungíveis, depreciáveis ou alienáveis"
 ],
 "c": 0,
-"e": "A classificação orienta a destinação: redistribuição, recuperação, alienação ou descarte."
+"e": "A classificação orienta a destinação: redistribuição, recuperação, alienação ou descarte. As categorias são ocioso, recuperável, antieconômico e irrecuperável; as demais listas misturam termos contábeis (depreciação, reavaliação, amortização) ou jurídicos (fungível, alienável) que não classificam o estado do bem inservível."
 },
 {
 "t": "Contabilidade pública",
 "d": "Médio",
 "q": "Sob o enfoque patrimonial, as variações patrimoniais aumentativas (VPA) representam:",
 "a": [
-"aumentos no patrimônio líquido, como reconhecimento de tributos pela competência e doações recebidas",
-"entradas de caixa de qualquer natureza",
-"receitas orçamentárias arrecadadas, exclusivamente",
-"reduções do passivo por pagamento"
+"aumentos no patrimônio líquido, como tributos reconhecidos pela competência e doações recebidas",
+"ingressos de recursos no caixa, como a arrecadação de receitas e as operações de crédito",
+"reduções do ativo, como a depreciação dos bens móveis e as perdas com estoques de materiais",
+"empenhos liquidados no período, como as despesas de pessoal e os serviços de terceiros"
 ],
 "c": 0,
-"e": "VPA e VPD compõem a DVP, que apura o resultado patrimonial."
+"e": "VPA e VPD compõem a DVP, que apura o resultado patrimonial. A VPA aumenta o patrimônio líquido e segue o regime de competência, independentemente do caixa; reduções do ativo (depreciação, perdas) são VPD, e despesas liquidadas não são variações aumentativas."
 },
 {
 "t": "Contabilidade pública - demonstrações",
 "d": "Médio",
 "q": "A demonstração contábil aplicada ao setor público que apresenta o resultado patrimonial do exercício é a:",
 "a": [
-"Demonstração das Variações Patrimoniais (DVP)",
-"Balanço Financeiro",
-"Balanço Orçamentário",
-"Demonstração dos Fluxos de Caixa"
+"Demonstração das Variações Patrimoniais (DVP), que confronta as VPA e as VPD",
+"Balanço Financeiro, que evidencia ingressos e dispêndios do exercício",
+"Balanço Orçamentário, que compara a receita e a despesa previstas com as realizadas",
+"Demonstração dos Fluxos de Caixa, que evidencia a geração e o uso de caixa"
 ],
 "c": 0,
-"e": "Resultado patrimonial = VPA − VPD; integra o patrimônio líquido no Balanço Patrimonial."
+"e": "Resultado patrimonial = VPA − VPD; integra o patrimônio líquido no Balanço Patrimonial. O Balanço Financeiro mostra ingressos e dispêndios, o Balanço Orçamentário compara previsão e execução, e a Demonstração dos Fluxos de Caixa trata da movimentação de caixa; nenhum apura o resultado patrimonial."
 },
 {
 "t": "Prestação de contas",
@@ -631,51 +631,51 @@
 "q": "Segundo a Constituição, prestará contas qualquer pessoa física ou jurídica, pública ou privada, que:",
 "a": [
 "utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos",
-"seja contribuinte de impostos municipais",
-"tenha contrato com empresa privada",
-"resida no Município"
+"arrecade tributos municipais, desde que seja agente público ocupante de cargo efetivo",
+"contrate com a Administração, desde que o valor ultrapasse o limite da dispensa de licitação",
+"exerça cargo em comissão ou função de confiança, ainda que não gerencie recursos públicos"
 ],
 "c": 0,
-"e": "Art. 70, parágrafo único, da CF."
+"e": "Art. 70, parágrafo único, da CF: o critério é a gestão de dinheiros, bens e valores públicos, e não a condição de contribuinte, o vínculo funcional ou o valor de um contrato. Ocupar cargo em comissão, sem administrar recursos públicos, não gera o dever de prestar contas."
 },
 {
 "t": "Tomada de contas especial",
 "d": "Difícil",
 "q": "A tomada de contas especial é instaurada para:",
 "a": [
-"apurar os fatos, identificar os responsáveis e quantificar o dano ao erário, quando houver omissão no dever de prestar contas, desvio, desfalque ou prejuízo",
-"conceder prêmios a servidores",
-"aprovar o orçamento anual",
-"avaliar o desempenho de servidores em estágio probatório"
+"apurar os fatos, identificar os responsáveis e quantificar o dano ao erário, em caso de omissão na prestação de contas, desvio ou desfalque",
+"apurar infrações disciplinares, identificar os servidores faltosos e aplicar a penalidade cabível, em caso de abandono de cargo ou desídia",
+"avaliar os resultados da gestão, identificar as causas de desempenho insatisfatório e quantificar a economia obtida, em caso de metas não atingidas",
+"apreciar as contas anuais do Prefeito, emitir parecer prévio e recomendar sua aprovação, em caso de execução orçamentária regular"
 ],
 "c": 0,
-"e": "O Controlador da Câmara revisa e emite parecer sobre tomadas de contas especiais (art. 6º-A, XVI, da LC 235/2011)."
+"e": "A TCE apura fatos, responsáveis e dano ao erário quando há omissão no dever de prestar contas, desvio, desfalque ou prejuízo. Infrações disciplinares são apuradas em processo administrativo disciplinar; avaliação de resultados é auditoria operacional; o parecer prévio sobre as contas do Prefeito é do Tribunal de Contas. O Controlador da Câmara revisa e emite parecer sobre tomadas de contas especiais (art. 6º-A, XVI, da LC 235/2011)."
 },
 {
 "t": "Controlador Interno - atribuições",
 "d": "Médio",
 "q": "Entre as atribuições do Controlador Interno da Câmara de Cuiabá previstas na LC nº 235/2011, está:",
 "a": [
-"acompanhar a divulgação dos instrumentos de transparência da gestão fiscal, em especial o RREO e o RGF, aferindo a consistência das informações",
-"julgar as contas do Presidente da Câmara",
-"aprovar a LOA",
-"nomear servidores efetivos"
+"acompanhar a divulgação do RREO e do RGF, aferindo a consistência das informações",
+"julgar as contas do Presidente da Câmara, com auxílio do Tribunal de Contas",
+"aprovar a LOA, após o exame do RREO e do RGF pela Câmara",
+"nomear servidores efetivos aprovados em concurso público e dar-lhes posse"
 ],
 "c": 0,
-"e": "Art. 6º-A, X, da LC 235/2011."
+"e": "Art. 6º-A, X, da LC 235/2011: acompanhar a divulgação dos instrumentos de transparência da gestão fiscal, em especial o RREO e o RGF, aferindo a consistência das informações. Julgar contas é função do Legislativo com auxílio do Tribunal de Contas, a LOA é aprovada pela Câmara, e a nomeação de servidores não é atribuição do Controlador Interno."
 },
 {
 "t": "Atendimento ao cidadão e ética",
 "d": "Médio",
 "q": "No atendimento ao cidadão e na atuação do controle interno, a ética e a responsabilidade social exigem:",
 "a": [
-"independência técnica, imparcialidade, sigilo das informações obtidas e foco no interesse público",
-"atuação alinhada a interesses político-partidários",
-"divulgação de informações sigilosas de auditoria antes da conclusão",
-"tratamento diferenciado a gestores aliados"
+"independência técnica, imparcialidade, sigilo das informações e foco no interesse público",
+"independência técnica, alinhamento às orientações da chefia política, sigilo das informações e foco no interesse público",
+"imparcialidade, publicidade imediata dos achados preliminares, sigilo apenas dos valores e foco na imagem do órgão",
+"objetividade, lealdade ao gestor auditado, discrição quanto às irregularidades e foco na imagem institucional"
 ],
 "c": 0,
-"e": "Independência e objetividade são princípios fundamentais da atividade de controle e auditoria."
+"e": "Independência e objetividade são princípios fundamentais da atividade de controle e auditoria. Alinhar-se à chefia política compromete a independência; divulgar achados preliminares viola o sigilo; lealdade ao gestor auditado e proteção da imagem institucional contrariam a imparcialidade e o foco no interesse público."
 }
 ]
 }

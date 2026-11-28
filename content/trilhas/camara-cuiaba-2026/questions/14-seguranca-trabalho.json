@@ -7,38 +7,38 @@
 "q": "O art. 7º, XXII, da Constituição Federal assegura aos trabalhadores:",
 "a": [
 "a redução dos riscos inerentes ao trabalho, por meio de normas de saúde, higiene e segurança",
-"adicional de 100% para horas extras",
-"estabilidade absoluta no emprego",
-"jornada máxima de 6 horas diárias"
+"o adicional de, no mínimo, 100% sobre a hora normal pelo trabalho em jornada extraordinária",
+"a estabilidade absoluta no emprego, salvo em caso de falta grave devidamente apurada",
+"a jornada máxima de seis horas diárias e trinta e seis semanais para todas as categorias"
 ],
 "c": 0,
-"e": "O inciso XXIII prevê adicional de remuneração para atividades penosas, insalubres ou perigosas."
+"e": "O inciso XXII garante a redução dos riscos inerentes ao trabalho, por meio de normas de saúde, higiene e segurança. O adicional de hora extra previsto na Constituição é de, no mínimo, 50% (e não 100%) sobre a hora normal. A Constituição protege contra a dispensa arbitrária ou sem justa causa, mas não prevê estabilidade absoluta no emprego. A jornada constitucional é de até 8 horas diárias e 44 semanais, não de 6 horas para todas as categorias. O inciso XXIII, por sua vez, prevê adicional de remuneração para atividades penosas, insalubres ou perigosas."
 },
 {
 "t": "CLT",
 "d": "Médio",
 "q": "Segundo a CLT, não é permitida a acumulação dos adicionais de insalubridade e periculosidade, cabendo ao empregado:",
 "a": [
-"optar pelo adicional que lhe for mais vantajoso",
-"receber os dois integralmente",
-"receber apenas o de insalubridade",
-"receber a média dos dois"
+"optar, entre os dois, pelo adicional que lhe for mais vantajoso",
+"receber ambos, quando os agentes forem de naturezas distintas",
+"receber apenas o de periculosidade, por ter percentual fixo e previsível",
+"receber a média aritmética dos dois, calculada pelo empregador"
 ],
 "c": 0,
-"e": "Art. 193, § 2º, da CLT, entendimento confirmado pelo TST (IRR 239-55.2011.5.02.0319)."
+"e": "Art. 193, § 2º, da CLT: o empregado pode optar pelo adicional que lhe for mais vantajoso, vedada a acumulação; entendimento confirmado pelo TST (IRR 239-55.2011.5.02.0319). Receber os dois, mesmo com agentes de naturezas distintas, é acumulação vedada. Não cabe ao empregador impor um dos adicionais, nem a lei determina o de periculosidade ou o de insalubridade como o devido: a escolha é do empregado. Também não existe pagamento pela média dos dois."
 },
 {
 "t": "Lei 8.213/1991",
 "d": "Médio",
 "q": "Segundo a Lei nº 8.213/1991, equipara-se ao acidente do trabalho:",
 "a": [
-"o acidente sofrido pelo segurado no percurso da residência para o local de trabalho ou deste para aquela (acidente de trajeto)",
-"a doença degenerativa",
-"a doença inerente a grupo etário",
-"a doença endêmica adquirida sem exposição decorrente do trabalho"
+"o acidente sofrido pelo segurado no trajeto entre a residência e o local de trabalho, ou vice-versa",
+"a doença degenerativa, ainda que sem relação com a atividade exercida pelo segurado",
+"a doença inerente a grupo etário, desde que diagnosticada durante o contrato de trabalho",
+"a doença endêmica adquirida em região onde ela se desenvolva, sem prova de exposição pelo trabalho"
 ],
 "c": 0,
-"e": "Art. 21, IV, d. As doenças do art. 20, § 1º (degenerativa, etária, que não produza incapacidade, endêmica) não são consideradas doenças do trabalho."
+"e": "Art. 21, IV, d, da Lei 8.213/1991: o acidente de trajeto equipara-se ao acidente do trabalho. As doenças do art. 20, § 1º não são consideradas doenças do trabalho: a degenerativa, a inerente a grupo etário, a que não produza incapacidade laborativa e a endêmica adquirida por segurado habitante de região em que ela se desenvolva, salvo comprovação de que resulta de exposição ou contato direto determinado pela natureza do trabalho. O momento do diagnóstico não altera essa exclusão."
 },
 {
 "t": "Lei 8.213/1991 - CAT",
@@ -46,12 +46,12 @@
 "q": "A Comunicação de Acidente do Trabalho (CAT) deve ser emitida pela empresa:",
 "a": [
 "até o primeiro dia útil seguinte ao da ocorrência e, em caso de morte, de imediato",
-"em até 30 dias",
-"somente se houver afastamento superior a 15 dias",
-"apenas se o empregado solicitar"
+"em até cinco dias úteis contados da ocorrência e, em caso de morte, em até 24 horas",
+"até o décimo quinto dia seguinte ao da ocorrência, inclusive nos casos de morte",
+"até o primeiro dia útil após o 15º dia de afastamento e, em caso de morte, de imediato"
 ],
 "c": 0,
-"e": "Art. 22 da Lei 8.213/1991. Na falta da empresa, podem emitir o próprio acidentado, dependentes, sindicato, médico ou autoridade pública."
+"e": "Art. 22 da Lei 8.213/1991: a empresa comunica o acidente até o primeiro dia útil seguinte ao da ocorrência e, em caso de morte, de imediato, sob pena de multa. O prazo corre da ocorrência, não de um afastamento superior a 15 dias: a CAT é devida mesmo sem afastamento. Não há prazo de cinco dias úteis, nem de 15 dias, nem tratamento igual para os casos de morte. Na falta da empresa, podem emitir o próprio acidentado, dependentes, sindicato, médico ou autoridade pública."
 },
 {
 "t": "Lei 8.213/1991",
@@ -59,51 +59,51 @@
 "q": "O segurado que sofreu acidente do trabalho tem garantida a manutenção do contrato de trabalho na empresa pelo prazo mínimo de:",
 "a": [
 "12 meses após a cessação do auxílio por incapacidade temporária acidentário",
-"6 meses após o acidente",
-"24 meses após o retorno",
-"3 meses, independentemente de afastamento"
+"12 meses contados da data do acidente, independentemente de afastamento",
+"24 meses após a cessação do auxílio por incapacidade temporária acidentário",
+"6 meses após a alta médica, desde que o afastamento tenha superado 15 dias"
 ],
 "c": 0,
-"e": "Art. 118 da Lei 8.213/1991 (estabilidade acidentária)."
+"e": "Art. 118 da Lei 8.213/1991 (estabilidade acidentária): o segurado tem garantida, pelo prazo mínimo de 12 meses, a manutenção do contrato após a cessação do auxílio por incapacidade temporária acidentário, independentemente de percepção de auxílio-acidente. O prazo não se conta da data do acidente, não é de 24 meses nem de 6 meses, e não depende de o afastamento ter superado 15 dias."
 },
 {
 "t": "NR-1 - GRO/PGR",
 "d": "Médio",
 "q": "Segundo a NR-1, o Programa de Gerenciamento de Riscos (PGR) deve conter, no mínimo:",
 "a": [
-"o inventário de riscos e o plano de ação",
-"apenas o mapa de riscos",
-"o PCMSO e o LTCAT",
-"a ata de eleição da CIPA"
+"o inventário de riscos ocupacionais e o plano de ação",
+"o mapa de riscos e o cronograma de treinamentos da CIPA",
+"o PPRA e o laudo de insalubridade do estabelecimento",
+"o PCMSO e o laudo técnico das condições ambientais"
 ],
 "c": 0,
-"e": "NR-1, item 1.5.7. O PGR materializa o Gerenciamento de Riscos Ocupacionais (GRO)."
+"e": "NR-1, item 1.5.7: o PGR deve conter, no mínimo, o inventário de riscos ocupacionais e o plano de ação, e materializa o Gerenciamento de Riscos Ocupacionais (GRO). O mapa de riscos e o cronograma de treinamentos da CIPA não são o conteúdo mínimo do PGR. O PPRA foi substituído pelo PGR e não integra mais o programa. O PCMSO (NR-7) e o laudo técnico das condições ambientais (LTCAT) são documentos distintos, e não o conteúdo mínimo do PGR."
 },
 {
 "t": "NR-1 - hierarquia de controle",
 "d": "Médio",
 "q": "Na hierarquia das medidas de prevenção prevista na NR-1, a utilização de EPI deve ocorrer:",
 "a": [
-"quando as medidas de eliminação/redução na fonte, de proteção coletiva e administrativas forem inviáveis, insuficientes ou estiverem em implantação",
-"como primeira e principal medida",
-"somente em atividades administrativas",
-"em substituição aos EPC, sempre"
+"quando as medidas coletivas e administrativas forem inviáveis, insuficientes ou ainda estiverem em implantação",
+"antes das medidas coletivas, por ser de implantação mais rápida e menos custosa para o empregador",
+"somente quando as medidas administrativas forem inviáveis, dispensando-se as medidas coletivas",
+"sempre que o empregado assinar termo de responsabilidade, em substituição às medidas coletivas"
 ],
 "c": 0,
-"e": "Ordem: eliminação, substituição/redução, proteção coletiva (engenharia), medidas administrativas e, por fim, EPI."
+"e": "Pela hierarquia da NR-1, vêm primeiro a eliminação e a redução do risco na fonte, depois as medidas de proteção coletiva, em seguida as medidas administrativas e, por último, o EPI, usado quando as demais forem inviáveis, insuficientes ou estiverem em implantação. O EPI não vem em primeiro lugar por ser mais barato ou rápido, não dispensa as medidas coletivas e não pode substituí-las por simples termo de responsabilidade do empregado."
 },
 {
 "t": "NR-1 - riscos psicossociais",
 "d": "Médio",
 "q": "Com a atualização da NR-1 (Portaria MTE nº 1.419/2024), o gerenciamento de riscos ocupacionais passou a abranger expressamente:",
 "a": [
-"os fatores de risco psicossociais relacionados ao trabalho",
-"somente os riscos químicos",
-"apenas acidentes de trânsito",
-"exclusivamente riscos biológicos hospitalares"
+"os fatores de risco psicossociais relacionados à organização do trabalho",
+"os riscos físicos, químicos e biológicos, com exclusão dos psicossociais",
+"os riscos de acidentes e ergonômicos, com dispensa de avaliar a organização do trabalho",
+"os riscos psicossociais, mas apenas após o registro de afastamento por doença mental"
 ],
 "c": 0,
-"e": "Estresse, assédio, sobrecarga e organização do trabalho devem ser identificados e avaliados no GRO."
+"e": "A atualização da NR-1 pela Portaria MTE nº 1.419/2024 passou a exigir que o GRO identifique e avalie os fatores de risco psicossociais relacionados ao trabalho, como estresse, assédio, sobrecarga e organização do trabalho. Por isso não é correto excluí-los, nem dispensar a avaliação da organização do trabalho, nem condicionar a avaliação ao registro prévio de afastamento por doença mental, já que o gerenciamento é preventivo."
 },
 {
 "t": "NR-5 - CIPA",
@@ -111,12 +111,12 @@
 "q": "Após a reformulação da NR-5, a sigla CIPA passou a significar:",
 "a": [
 "Comissão Interna de Prevenção de Acidentes e de Assédio",
-"Comissão Interna de Proteção Ambiental",
-"Comissão Integrada de Prevenção de Acidentes",
-"Comissão Intersetorial de Primeiros Auxílios"
+"Comissão Interna de Prevenção de Acidentes e de Doenças Ocupacionais",
+"Comissão Interna de Segurança, Saúde e Prevenção de Assédio",
+"Comissão Interna de Prevenção de Acidentes e de Medicina do Trabalho"
 ],
 "c": 0,
-"e": "Mudança decorrente da Lei 14.457/2022, que incluiu a prevenção ao assédio sexual e outras violências."
+"e": "A Lei 14.457/2022 incluiu a prevenção ao assédio sexual e a outras formas de violência no trabalho entre as atribuições da CIPA, e a NR-5 passou a denominá-la Comissão Interna de Prevenção de Acidentes e de Assédio. As demais denominações não correspondem à da norma."
 },
 {
 "t": "NR-5 - CIPA",
@@ -137,38 +137,38 @@
 "q": "O empregado eleito para cargo de direção da CIPA tem estabilidade provisória:",
 "a": [
 "desde o registro da candidatura até 1 ano após o final do mandato",
-"apenas durante o mandato",
-"por 2 anos após a posse",
-"nenhuma"
+"desde a posse até 6 meses após o término do respectivo mandato",
+"desde o registro da candidatura até 2 anos após o final do mandato",
+"desde a posse até o final do mandato, sem garantia após o seu término"
 ],
 "c": 0,
-"e": "Art. 10, II, a, do ADCT e NR-5."
+"e": "Art. 10, II, a, do ADCT e NR-5: o empregado eleito para cargo de direção da CIPA não pode sofrer dispensa arbitrária ou sem justa causa desde o registro da candidatura até 1 ano após o final do mandato. A garantia não começa só na posse, não se limita ao período do mandato e o prazo posterior não é de 6 meses nem de 2 anos."
 },
 {
 "t": "NR-6 - EPI",
 "d": "Fácil",
 "q": "Segundo a NR-6, o EPI somente pode ser comercializado ou utilizado se possuir:",
 "a": [
-"Certificado de Aprovação (CA) emitido pelo órgão nacional competente em SST",
-"nota fiscal do fabricante",
-"registro no INMETRO apenas",
-"laudo do médico do trabalho"
+"Certificado de Aprovação (CA) emitido pelo órgão nacional competente em matéria de SST",
+"nota fiscal e manual de instruções do fabricante, sem necessidade de outra certificação",
+"registro no INMETRO, sem necessidade de qualquer outro certificado",
+"laudo de conformidade assinado pelo médico do trabalho do empregador"
 ],
 "c": 0,
-"e": "O empregador deve fornecer EPI adequado, gratuitamente, em perfeito estado, e exigir e orientar seu uso."
+"e": "Pela NR-6, o EPI só pode ser comercializado ou utilizado se possuir Certificado de Aprovação (CA) emitido pelo órgão nacional competente em matéria de segurança e saúde no trabalho. Nota fiscal e manual do fabricante, ou o registro no INMETRO por si só, não substituem o CA, e o laudo do médico do trabalho do empregador não é requisito de comercialização. O empregador deve fornecer EPI adequado, gratuitamente, em perfeito estado, e exigir e orientar seu uso."
 },
 {
 "t": "NR-6 - EPI",
 "d": "Médio",
 "q": "É obrigação do empregado, quanto ao EPI, segundo a NR-6:",
 "a": [
-"usá-lo apenas para a finalidade a que se destina, responsabilizar-se por sua guarda e conservação e comunicar qualquer alteração que o torne impróprio",
-"comprar o próprio EPI",
-"emitir o Certificado de Aprovação",
-"definir o EPI adequado ao risco"
+"usá-lo apenas para a finalidade a que se destina e comunicar qualquer alteração que o torne impróprio",
+"usá-lo apenas para a finalidade a que se destina e adquirir novo equipamento quando o anterior se desgastar",
+"usá-lo conforme sua conveniência e responsabilizar-se pela emissão do Certificado de Aprovação",
+"responsabilizar-se por sua guarda e conservação e definir o modelo adequado ao risco da atividade"
 ],
 "c": 0,
-"e": "A seleção técnica do EPI cabe ao empregador, com orientação do SESMT ou profissional habilitado."
+"e": "Pela NR-6, cabe ao empregado usar o EPI apenas para a finalidade a que se destina, responsabilizar-se por sua guarda e conservação e comunicar qualquer alteração que o torne impróprio para uso. A aquisição do equipamento cabe ao empregador, que o fornece gratuitamente e o substitui quando danificado ou extraviado. A emissão do CA é do órgão nacional competente. A definição do EPI adequado ao risco é do empregador, com orientação do SESMT ou de profissional habilitado."
 },
 {
 "t": "NR-7 - PCMSO",
@@ -189,12 +189,12 @@
 "q": "Segundo a NR-10, considera-se alta tensão:",
 "a": [
 "a tensão superior a 1.000 volts em corrente alternada ou 1.500 volts em corrente contínua",
-"qualquer tensão acima de 220 V",
-"a tensão superior a 50 V em corrente alternada",
-"a tensão de 380 V trifásica"
+"a tensão superior a 600 volts em corrente alternada ou 900 volts em corrente contínua",
+"a tensão superior a 50 volts em corrente alternada ou 120 volts em corrente contínua",
+"a tensão superior a 220 volts em corrente alternada ou 380 volts em corrente contínua"
 ],
 "c": 0,
-"e": "Extrabaixa tensão: até 50 V CA ou 120 V CC; baixa tensão: entre esses limites e 1.000 V CA/1.500 V CC."
+"e": "Pelo glossário da NR-10, alta tensão é a superior a 1.000 V em corrente alternada ou 1.500 V em corrente contínua, entre fases ou entre fase e terra. Extrabaixa tensão é a de até 50 V CA ou 120 V CC, e baixa tensão fica entre esses limites e 1.000 V CA/1.500 V CC. Por isso, 50/120 V é o limite da extrabaixa tensão, e os valores de 220/380 V ou 600/900 V não definem a alta tensão."
 },
 {
 "t": "NR-10",
@@ -214,13 +214,13 @@
 "d": "Difícil",
 "q": "A sequência de procedimentos para desenergização de instalações elétricas, segundo a NR-10, inclui:",
 "a": [
-"seccionamento, impedimento de reenergização, constatação da ausência de tensão, aterramento temporário, proteção dos elementos energizados e sinalização de impedimento",
-"apenas desligar o disjuntor geral",
-"aterramento antes do seccionamento",
-"sinalização e liberação imediata sem testes"
+"seccionamento, impedimento de reenergização, constatação da ausência de tensão e instalação de aterramento temporário",
+"aterramento temporário, seccionamento, constatação da ausência de tensão e impedimento de reenergização",
+"seccionamento, instalação de aterramento temporário e liberação imediata, dispensada a constatação de tensão",
+"desligamento do disjuntor geral e sinalização de impedimento, dispensados o aterramento e a constatação de tensão"
 ],
 "c": 0,
-"e": "NR-10, item 10.5.1. A reenergização segue procedimento próprio (10.5.2)."
+"e": "NR-10, item 10.5.1: a desenergização segue a sequência de seccionamento, impedimento de reenergização, constatação da ausência de tensão, instalação de aterramento temporário com equipotencialização, proteção dos elementos energizados existentes na zona controlada e instalação da sinalização de impedimento de reenergização. O aterramento não vem antes do seccionamento, a constatação da ausência de tensão não pode ser dispensada e apenas desligar o disjuntor geral não basta. A reenergização segue procedimento próprio (10.5.2)."
 },
 {
 "t": "NR-15 - insalubridade",
@@ -228,12 +228,12 @@
 "q": "O adicional de insalubridade, conforme a NR-15 e a CLT, corresponde a:",
 "a": [
 "40%, 20% ou 10%, conforme o grau máximo, médio ou mínimo",
-"30% sobre o salário-base",
-"50% sobre a remuneração",
-"valor fixo definido pelo empregador"
+"30%, 20% ou 10%, conforme o grau máximo, médio ou mínimo",
+"40%, 30% ou 20%, conforme o grau máximo, médio ou mínimo",
+"50%, 30% ou 10%, conforme o grau máximo, médio ou mínimo"
 ],
 "c": 0,
-"e": "Art. 192 da CLT. O STF (SV 4) veda o salário mínimo como indexador, mas ele segue sendo usado até edição de nova norma."
+"e": "Art. 192 da CLT: o adicional de insalubridade é de 40% (grau máximo), 20% (grau médio) ou 10% (grau mínimo). Os demais percentuais apresentados não correspondem a nenhum grau previsto em lei. O STF (SV 4) veda o salário mínimo como indexador, mas ele segue sendo usado até edição de nova norma."
 },
 {
 "t": "NR-15 - ruído",
@@ -253,26 +253,26 @@
 "d": "Médio",
 "q": "O adicional de periculosidade corresponde a:",
 "a": [
-"30% sobre o salário, sem os acréscimos resultantes de gratificações, prêmios ou participação nos lucros",
-"40% sobre o salário mínimo",
-"20% sobre a remuneração total",
-"10% sobre o salário-base"
+"30% sobre o salário, sem os acréscimos de gratificações, prêmios ou participação nos lucros",
+"40% sobre o salário, sem os acréscimos de gratificações, prêmios ou participação nos lucros",
+"30% sobre a remuneração total, incluídas gratificações, prêmios e participação nos lucros",
+"30% sobre o salário mínimo regional, independentemente do salário contratado pelo empregado"
 ],
 "c": 0,
-"e": "Art. 193, § 1º, da CLT. Atividades perigosas: inflamáveis, explosivos, energia elétrica, segurança pessoal/patrimonial, motocicleta, entre outras."
+"e": "Art. 193, § 1º, da CLT: o adicional de periculosidade é de 30% sobre o salário, sem os acréscimos resultantes de gratificações, prêmios ou participação nos lucros da empresa. O percentual de 40% é o do grau máximo de insalubridade. A base não é a remuneração total, que incluiria essas parcelas, nem o salário mínimo regional. Atividades perigosas: inflamáveis, explosivos, energia elétrica, segurança pessoal/patrimonial, motocicleta, entre outras."
 },
 {
 "t": "NR-16 - periculosidade",
 "d": "Médio",
 "q": "Segundo a CLT e a NR-16, são consideradas atividades perigosas as que impliquem risco acentuado em virtude de exposição permanente a:",
 "a": [
-"inflamáveis, explosivos ou energia elétrica, e roubos ou outras violências físicas em atividades de segurança",
-"ruído contínuo acima de 85 dB",
-"agentes biológicos em hospitais",
-"calor acima do limite de tolerância"
+"inflamáveis, explosivos ou energia elétrica, e violência física em atividades de segurança pessoal ou patrimonial",
+"ruído contínuo, calor ou umidade excessiva, em atividades industriais com exposição durante toda a jornada",
+"agentes biológicos, poeiras minerais ou agentes químicos, em atividades hospitalares e industriais permanentes",
+"trabalho noturno, em turnos ou em sobreaviso, em atividades de segurança e vigilância patrimonial"
 ],
 "c": 0,
-"e": "Ruído, calor e agentes biológicos geram insalubridade (NR-15), não periculosidade."
+"e": "Art. 193 da CLT: são perigosas as atividades com risco acentuado por exposição permanente a inflamáveis, explosivos, energia elétrica, e a roubos ou outras espécies de violência física nas atividades profissionais de segurança pessoal ou patrimonial (além do uso de motocicleta). Ruído, calor, umidade, agentes biológicos, poeiras minerais e agentes químicos geram insalubridade (NR-15), não periculosidade. Trabalho noturno, em turnos ou em sobreaviso tem tratamento próprio, não é critério de periculosidade."
 },
 {
 "t": "NR-17 - ergonomia",
@@ -292,13 +292,13 @@
 "d": "Médio",
 "q": "Em postos de trabalho com computador, a NR-17 orienta que:",
 "a": [
-"o mobiliário permita ajustes à estatura do trabalhador, a tela fique em altura e distância adequadas e haja possibilidade de pausas",
-"a cadeira seja fixa, sem regulagem",
-"o monitor fique abaixo da linha da mesa",
-"o trabalhador permaneça na mesma postura durante toda a jornada"
+"o mobiliário permita ajustes à estatura do trabalhador e a tela fique em altura e distância adequadas",
+"o mobiliário seja padronizado para todos os trabalhadores e a tela fique sempre acima da linha dos olhos",
+"a cadeira tenha altura fixa e sem encosto, e a tela seja posicionada na menor distância possível",
+"a postura seja mantida inalterada ao longo da jornada, e as pausas sejam dispensadas durante o expediente"
 ],
 "c": 0,
-"e": "A ergonomia adapta o trabalho ao ser humano, prevenindo LER/DORT."
+"e": "A NR-17 busca adaptar o trabalho ao ser humano: o mobiliário deve permitir ajustes à estatura e às características do trabalhador, a tela deve ficar em altura e distância adequadas, e a organização do trabalho deve prever pausas e alternância de postura, prevenindo LER/DORT. Mobiliário padronizado e fixo, tela sempre acima da linha dos olhos ou na menor distância possível, postura inalterada e ausência de pausas contrariam esses princípios."
 },
 {
 "t": "NR-18",
@@ -358,12 +358,12 @@
 "q": "A brigada de incêndio de uma edificação tem como atribuições principais:",
 "a": [
 "ações de prevenção, combate a princípios de incêndio, abandono de área e primeiros socorros",
-"investigação criminal dos incêndios",
-"aprovação do projeto de prevenção junto ao Corpo de Bombeiros, exclusivamente",
-"manutenção elétrica predial"
+"ações de fiscalização, vistoria técnica e aplicação de multas por descumprimento das normas de segurança",
+"ações de perícia das causas do incêndio, emissão de auto de vistoria e atendimento a ocorrências externas",
+"ações de manutenção das instalações elétricas e hidráulicas, combate a incêndios florestais e resgate em altura"
 ],
 "c": 0,
-"e": "A composição e o treinamento seguem normas técnicas (ABNT NBR 14276) e a legislação estadual do Corpo de Bombeiros."
+"e": "A brigada de incêndio atua na prevenção, no combate a princípios de incêndio, no abandono de área e nos primeiros socorros. Fiscalizar, vistoriar, multar e emitir auto de vistoria são atribuições do Corpo de Bombeiros. A perícia das causas do incêndio e o atendimento a ocorrências externas também não são da brigada, nem a manutenção predial ou o combate a incêndios florestais. A composição e o treinamento seguem normas técnicas (ABNT NBR 14276) e a legislação estadual do Corpo de Bombeiros."
 },
 {
 "t": "NR-35 - trabalho em altura",
@@ -384,12 +384,12 @@
 "q": "O treinamento inicial para trabalho em altura previsto na NR-35 deve ter carga horária mínima de:",
 "a": [
 "8 horas, com treinamento periódico bienal",
-"40 horas",
-"4 horas anuais",
-"16 horas, sem reciclagem"
+"16 horas, com treinamento periódico anual",
+"8 horas, com treinamento periódico a cada cinco anos",
+"4 horas, com treinamento periódico semestral"
 ],
 "c": 0,
-"e": "Também há treinamento eventual (mudanças de procedimento, retorno de afastamento superior a 90 dias etc.)."
+"e": "NR-35: o treinamento inicial tem carga horária mínima de 8 horas e o treinamento periódico deve ser realizado a cada dois anos (bienal). Os demais pares de carga horária e periodicidade não correspondem à norma. Também há treinamento eventual (mudanças de procedimento, retorno de afastamento superior a 90 dias etc.)."
 },
 {
 "t": "NR-35",
@@ -436,38 +436,38 @@
 "q": "As etapas clássicas da higiene ocupacional são:",
 "a": [
 "antecipação, reconhecimento, avaliação e controle dos riscos ambientais",
-"diagnóstico, tratamento e alta médica",
-"inspeção, autuação e multa",
-"eleição, posse e treinamento"
+"antecipação, notificação, tratamento e reabilitação dos trabalhadores expostos",
+"reconhecimento, perícia, autuação e interdição dos ambientes de trabalho",
+"identificação, notificação, diagnóstico clínico e readaptação funcional dos trabalhadores"
 ],
 "c": 0,
-"e": "A higiene ocupacional busca prevenir doenças ocupacionais por meio do controle das exposições."
+"e": "A higiene ocupacional previne doenças ocupacionais pelo controle das exposições, e suas etapas clássicas são antecipação, reconhecimento, avaliação e controle dos riscos ambientais. Tratamento, reabilitação, diagnóstico clínico e readaptação são ações de medicina do trabalho e de saúde, voltadas ao trabalhador. Perícia, autuação e interdição são atos de fiscalização."
 },
 {
 "t": "LTCAT",
 "d": "Médio",
 "q": "O Laudo Técnico das Condições Ambientais do Trabalho (LTCAT) tem finalidade principalmente:",
 "a": [
-"previdenciária, servindo de base para a comprovação da exposição a agentes nocivos para aposentadoria especial",
-"trabalhista, substituindo o PGR",
-"de licenciamento ambiental da empresa",
-"de avaliação de desempenho do empregado"
+"previdenciária, para comprovar a exposição a agentes nocivos e embasar a aposentadoria especial",
+"trabalhista, para substituir o PGR na identificação e no controle dos riscos ocupacionais",
+"médico-ocupacional, para definir os exames e a periodicidade do PCMSO de cada trabalhador",
+"ambiental, para licenciar a atividade da empresa perante o órgão estadual de meio ambiente"
 ],
 "c": 0,
-"e": "O LTCAT, elaborado por médico ou engenheiro de segurança do trabalho, embasa o PPP (Perfil Profissiográfico Previdenciário)."
+"e": "O LTCAT, elaborado por médico ou engenheiro de segurança do trabalho, tem finalidade principalmente previdenciária: comprova a exposição a agentes nocivos e embasa o PPP (Perfil Profissiográfico Previdenciário) e a aposentadoria especial. Ele não substitui o PGR, que é o instrumento de gerenciamento de riscos da NR-1. Os exames e a periodicidade do PCMSO decorrem da NR-7, e o licenciamento ambiental é matéria distinta, do órgão ambiental."
 },
 {
 "t": "Investigação de acidentes",
 "d": "Médio",
 "q": "Segundo a pirâmide de Heinrich, para cada acidente com lesão grave ocorrem muitos acidentes leves e incidentes sem lesão. A principal lição prática dessa teoria é:",
 "a": [
-"investigar e tratar os incidentes e quase-acidentes para prevenir os acidentes graves",
-"ignorar incidentes sem lesão",
-"focar apenas nos acidentes fatais",
-"que os acidentes graves são imprevisíveis"
+"tratar os incidentes e quase-acidentes para reduzir a ocorrência de acidentes graves",
+"investigar apenas os acidentes graves, pois os incidentes sem lesão não indicam falhas do sistema",
+"esperar a ocorrência de lesão grave para só então revisar os procedimentos de trabalho",
+"concluir que os acidentes graves são inevitáveis e imprevisíveis, independentemente da prevenção"
 ],
 "c": 0,
-"e": "Proporção clássica 1:29:300. Bird ampliou a pirâmide incluindo danos materiais."
+"e": "A pirâmide de Heinrich (proporção clássica 1:29:300) mostra que os acidentes graves são precedidos por muitos acidentes leves e incidentes sem lesão. A lição prática é investigar e tratar esses eventos e os quase-acidentes para prevenir os graves. Ignorá-los, esperar a lesão grave para agir ou tratá-la como imprevisível contraria essa lógica. Bird ampliou a pirâmide incluindo danos materiais."
 },
 {
 "t": "Investigação de acidentes",
@@ -488,25 +488,25 @@
 "q": "Pela NBR 14280, a taxa de frequência de acidentes é calculada pela fórmula:",
 "a": [
 "(número de acidentes × 1.000.000) ÷ horas-homem de exposição ao risco",
-"(dias perdidos × 1.000) ÷ número de empregados",
-"número de acidentes ÷ número de empregados",
-"(horas-homem × 100) ÷ acidentes"
+"(dias perdidos × 1.000.000) ÷ horas-homem de exposição ao risco",
+"(número de acidentes × 100.000) ÷ horas-homem de exposição ao risco",
+"(número de acidentes × 1.000.000) ÷ número médio de empregados no período"
 ],
 "c": 0,
-"e": "A taxa de gravidade usa (dias perdidos + dias debitados) × 1.000.000 ÷ horas-homem de exposição."
+"e": "NBR 14280: a taxa de frequência é o número de acidentes multiplicado por 1.000.000 e dividido pelas horas-homem de exposição ao risco. Usar dias perdidos no numerador leva à taxa de gravidade, que também considera os dias debitados: (dias perdidos + dias debitados) × 1.000.000 ÷ horas-homem. O multiplicador não é 100.000, e o divisor não é o número de empregados, e sim as horas-homem de exposição."
 },
 {
 "t": "EPC",
 "d": "Médio",
 "q": "São exemplos de Equipamentos de Proteção Coletiva (EPC):",
 "a": [
-"guarda-corpos, redes de proteção, enclausuramento de máquinas ruidosas e sistemas de exaustão",
-"capacetes, luvas e protetores auriculares",
-"óculos de segurança e botinas",
-"cintos paraquedistas e talabartes"
+"guarda-corpos, redes de proteção, enclausuramento de máquinas e exaustores",
+"capacetes, luvas de raspa, protetores auriculares e botinas com biqueira de aço",
+"cintos paraquedistas, talabartes, trava-quedas e capacetes com jugular",
+"máscaras respiratórias, óculos de proteção, aventais e protetores faciais"
 ],
 "c": 0,
-"e": "Os EPC protegem todos os expostos e têm prioridade sobre os EPI."
+"e": "EPC protegem todos os expostos e têm prioridade sobre os EPI: guarda-corpos, redes de proteção, enclausuramento de máquinas ruidosas e sistemas de exaustão são medidas coletivas. Capacetes, luvas, protetores auriculares, botinas, cintos, talabartes, trava-quedas, máscaras, óculos, aventais e protetores faciais são equipamentos de uso individual, ou seja, EPI."
 },
 {
 "t": "Segurança em máquinas",
@@ -553,25 +553,25 @@
 "q": "O fck do concreto representa:",
 "a": [
 "a resistência característica à compressão, em geral aos 28 dias",
-"a resistência à tração na flexão",
-"o fator água/cimento",
-"o módulo de elasticidade do aço"
+"a resistência média à tração direta, em geral aos 28 dias",
+"o módulo de elasticidade secante do concreto, em geral aos 28 dias",
+"a resistência característica do aço à tração, em geral aos 7 dias"
 ],
 "c": 0,
-"e": "É parâmetro de projeto especificado pelo engenheiro estrutural e verificado por ensaios de corpos de prova."
+"e": "O fck é a resistência característica do concreto à compressão, em geral aos 28 dias, parâmetro de projeto especificado pelo engenheiro estrutural e verificado por ensaios de corpos de prova. Não se refere à tração, ao módulo de elasticidade do concreto nem à resistência do aço (que é o fyk)."
 },
 {
 "t": "Engenharia civil - hidrossanitário",
 "d": "Médio",
 "q": "Em instalações prediais de esgoto, a ventilação da rede tem como função principal:",
 "a": [
-"evitar o rompimento dos fechos hídricos dos desconectores (sifões) e o retorno de gases",
-"aumentar a pressão da água fria",
-"aquecer a água",
-"substituir as caixas de inspeção"
+"proteger os fechos hídricos dos desconectores e impedir o retorno de gases ao ambiente",
+"equilibrar a pressão da rede de água fria e impedir o golpe de aríete nas tubulações",
+"acelerar o escoamento do esgoto por gravidade e dispensar o uso de desconectores",
+"impedir a infiltração de águas pluviais na rede sanitária e facilitar a limpeza dos ramais"
 ],
 "c": 0,
-"e": "A ventilação equilibra pressões no sistema, impedindo que gases de esgoto entrem nos ambientes."
+"e": "A ventilação equilibra as pressões no sistema de esgoto, evitando o rompimento dos fechos hídricos dos desconectores (sifões) e impedindo que gases de esgoto entrem nos ambientes. Ela não atua na rede de água fria nem no golpe de aríete, não dispensa os desconectores e não tem a função de barrar águas pluviais ou de limpar ramais."
 },
 {
 "t": "Lei 14.133 - obras",
@@ -591,39 +591,39 @@
 "d": "Médio",
 "q": "Segundo a Lei nº 14.133/2021, a execução do contrato deve ser acompanhada e fiscalizada por:",
 "a": [
-"um ou mais fiscais do contrato, representantes da Administração especialmente designados",
-"exclusivamente pelo Tribunal de Contas",
-"apenas pela empresa contratada",
-"pelo Ministério Público"
+"um ou mais fiscais, representantes da Administração especialmente designados",
+"comissão permanente de licitação, com auxílio do agente de contratação em todas as etapas",
+"preposto da contratada, que atesta a execução perante a Administração",
+"órgão de controle interno, de forma exclusiva e em substituição ao fiscal do contrato"
 ],
 "c": 0,
-"e": "Art. 117. O fiscal anota ocorrências e determina a regularização de falhas, podendo contar com terceiros para assisti-lo."
+"e": "Art. 117 da Lei 14.133/2021: a execução do contrato deve ser acompanhada e fiscalizada por um ou mais fiscais do contrato, representantes da Administração especialmente designados. O fiscal anota ocorrências e determina a regularização de falhas, podendo contar com terceiros para assisti-lo. O agente de contratação atua na licitação, e o preposto representa a contratada (art. 118), não a Administração. O controle interno não substitui o fiscal do contrato."
 },
 {
 "t": "Fiscalização de obras",
 "d": "Médio",
 "q": "Ao fiscalizar uma obra contratada pela Câmara, o Analista de Segurança do Trabalho verifica trabalhadores sem cinto de segurança em andaime a 6 metros de altura. A conduta adequada é:",
 "a": [
-"exigir a paralisação da atividade de risco até a adoção das medidas de proteção e registrar a ocorrência para providências contratuais",
-"aguardar o fim do dia para comunicar",
-"ignorar, pois a responsabilidade é exclusiva da contratada",
-"multar diretamente os trabalhadores"
+"exigir a paralisação da atividade até a adoção das medidas de proteção e registrar a ocorrência",
+"orientar verbalmente os trabalhadores e liberar a continuidade da atividade até o fim do turno",
+"aplicar de imediato a penalidade contratual e manter a atividade em andamento até a regularização",
+"registrar a ocorrência e aguardar o relatório da CIPA da contratada, sem interromper a atividade"
 ],
 "c": 0,
-"e": "O risco grave e iminente justifica a interrupção; o registro fundamenta eventuais sanções à contratada (Lei 14.133/2021)."
+"e": "Trabalho em altura sem proteção contra queda representa risco grave e iminente, o que justifica a interrupção da atividade até a adoção das medidas de proteção; o registro da ocorrência fundamenta eventuais sanções à contratada (Lei 14.133/2021). Orientar e liberar a atividade, ou apenas registrar e aguardar a CIPA, mantém o trabalhador exposto ao risco. A penalidade contratual segue o devido processo, não se aplica de imediato nem permite manter a atividade em risco."
 },
 {
 "t": "Laudos e pareceres",
 "d": "Médio",
 "q": "Um laudo técnico de insalubridade deve conter, entre outros elementos:",
 "a": [
-"identificação do local e das atividades, agentes avaliados, metodologia e equipamentos de medição, resultados comparados aos limites de tolerância e conclusão fundamentada",
-"apenas a opinião do avaliador, sem medições",
-"somente fotografias do ambiente",
-"a assinatura de qualquer empregado do setor"
+"agentes avaliados, metodologia e equipamentos de medição, resultados comparados aos limites de tolerância e conclusão",
+"agentes avaliados, metodologia e equipamentos de medição, resultados comparados à média do setor econômico e conclusão",
+"descrição das atividades, relatos dos empregados e fotografias do ambiente, com conclusão baseada na percepção do avaliador",
+"agentes avaliados, equipamentos de medição e resultados, com o grau do adicional definido pelo setor de pessoal da empresa"
 ],
 "c": 0,
-"e": "A caracterização de insalubridade e periculosidade é feita por médico ou engenheiro do trabalho registrado (art. 195 da CLT)."
+"e": "O laudo de insalubridade deve identificar local e atividades, os agentes avaliados, a metodologia e os equipamentos de medição, comparar os resultados aos limites de tolerância e trazer conclusão fundamentada. A caracterização é feita por médico ou engenheiro do trabalho registrado (art. 195 da CLT). A comparação não é com a média do setor, relatos e fotografias não substituem a avaliação técnica, e o enquadramento do grau cabe ao profissional habilitado, não ao setor de pessoal."
 },
 {
 "t": "Gestão ambiental",
@@ -644,12 +644,12 @@
 "q": "Na promoção de campanhas e treinamentos em segurança e saúde no trabalho, é recomendável:",
 "a": [
 "adequar a linguagem ao público, usar casos reais do ambiente de trabalho e avaliar a eficácia das ações",
-"realizar palestras genéricas sem avaliação",
-"aplicar treinamentos apenas após acidentes graves",
-"restringir os treinamentos às chefias"
+"padronizar a linguagem técnica, usar casos de outras empresas e medir apenas a frequência dos participantes",
+"concentrar as ações em datas fixas, evitar casos reais para não expor pessoas e dispensar avaliação",
+"realizar as ações apenas após acidentes, usar linguagem técnica e restringir o público às chefias"
 ],
 "c": 0,
-"e": "A SIPAT, organizada com a CIPA, é exemplo de ação educativa periódica."
+"e": "Campanhas e treinamentos em SST funcionam melhor quando a linguagem é adequada ao público, os exemplos vêm do ambiente real de trabalho e a eficácia é avaliada. Linguagem técnica padronizada, medir só a presença, dispensar avaliação, agir só após acidentes ou restringir o público às chefias reduzem o alcance e a prevenção. A SIPAT, organizada com a CIPA, é exemplo de ação educativa periódica."
 },
 {
 "t": "Ética profissional",
@@ -682,13 +682,13 @@
 "d": "Médio",
 "q": "Após a revisão das normas, a NR-9 passou a tratar da:",
 "a": [
-"avaliação e controle das exposições ocupacionais a agentes físicos, químicos e biológicos, integrada ao PGR",
-"Comissão Interna de Prevenção de Acidentes",
-"segurança em eletricidade",
-"proteção contra incêndios"
+"avaliação e controle das exposições ocupacionais a agentes físicos, químicos e biológicos",
+"elaboração e implantação do PPRA, com inventário de riscos e plano de ação anual",
+"avaliação das condições de trabalho em altura e dos riscos de queda de trabalhadores",
+"realização de exames médicos ocupacionais e controle da saúde dos trabalhadores expostos"
 ],
 "c": 0,
-"e": "O antigo PPRA foi substituído pelo GRO/PGR da NR-1, e a NR-9 passou a complementar a avaliação dos agentes ambientais."
+"e": "O antigo PPRA foi substituído pelo GRO/PGR da NR-1, e a NR-9 passou a tratar da avaliação e controle das exposições ocupacionais a agentes físicos, químicos e biológicos, complementando a avaliação dos agentes ambientais no PGR. O PPRA não está mais vigente. O trabalho em altura é tratado na NR-35, e os exames médicos e o controle da saúde, na NR-7 (PCMSO)."
 }
 ]
 }
