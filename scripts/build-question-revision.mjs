@@ -30,6 +30,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { LENGTH_CUE } from "../supabase/functions/generate-track-questions/length-cue.ts";
 import { questionFlaws } from "./audit-questions.mjs";
+import { citesOptionLetters } from "../supabase/functions/generate-track-questions/quality.ts";
 import { altsMd5, contentHash, formatContentJson, isFixed, norm, publishedOrder, sql, sqlArr } from "./lib/track-content.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -186,6 +187,34 @@ const LEGACY = [
 ];
 for (const [i, l] of LEGACY.entries()) checkItem(`banco antigo #${i + 1}`, l.enunciado, l.alternativas, l.correta, l.explicacao);
 
+// Só explicação (ia_diaria cuja explicação cita letra): revisoes/<batch>/ia_explicacoes/*.json.
+// Questão que também foi reescrita por inteiro fica só com a reescrita (que já traz explicação nova).
+const iaExp = [];
+let expSkipped = 0;
+const expDir = join(dir, "revisoes", batch, "ia_explicacoes");
+if (existsSync(expDir)) {
+  for (const file of readdirSync(expDir).filter((f) => f.endsWith(".json")).sort()) {
+    const data = JSON.parse(readFileSync(join(expDir, file), "utf8"));
+    const rows = [];
+    for (const [i, r] of (data.questions || []).entries()) {
+      const where = `revisoes/${batch}/ia_explicacoes/${file}#${i + 1}`;
+      if (!UUID.test(r.id || "") || !HASH.test(r.hash || "")) {
+        errors.push(`${where}: id ou hash inválido`);
+        continue;
+      }
+      if (typeof r.e !== "string" || r.e.trim().length < 30) errors.push(`${where}: explicação curta`);
+      if (citesOptionLetters(r.e || "")) errors.push(`${where}: a explicação ainda cita letra`);
+      if (seenIds.has(r.id)) {
+        expSkipped++;
+        continue;
+      }
+      seenIds.add(r.id);
+      rows.push({ id: r.id, oldHash: r.hash, explicacao: r.e });
+    }
+    iaExp.push({ file, rows });
+  }
+}
+
 if (errors.length) {
   console.error(`Revisão inválida (${errors.length}):\n - ${errors.slice(0, 300).join("\n - ")}`);
   process.exit(1);
@@ -268,6 +297,19 @@ SET alternativas = ${sqlArr(l.alternativas)}, explicacao = ${sql(l.explicacao)},
 WHERE enunciado = ${sql(l.enunciado)} AND alternativas = ${sqlArr(l.antes)} AND correta = ${l.correta}
   AND NOT EXISTS (SELECT 1 FROM public.questions x WHERE x.content_hash = ${sql(contentHash(l.enunciado, l.alternativas))});`).join("\n")}
 `);
+
+let nExp = 0;
+for (const { file, rows } of iaExp) {
+  if (!rows.length) continue;
+  nExp += rows.length;
+  out.push(`-- ia_diaria, só explicação (citava alternativa pela letra): ${file} (${rows.length})
+UPDATE public.questions AS q SET explicacao = r.explicacao
+FROM (VALUES
+${rows.map((r) => `  (${sql(r.id)}::uuid, ${sql(r.oldHash)}, ${sql(r.explicacao)})`).join(",\n")}
+) AS r(id, old_hash, explicacao)
+WHERE q.id = r.id AND q.content_hash = r.old_hash AND q.origem = 'ia_diaria';
+`);
+}
 
 let nIa = 0, nOff = 0;
 for (const { file, rows, off } of ia) {
@@ -360,10 +402,15 @@ BEGIN
   WHERE is_active AND public.question_length_cue(alternativas, correta);
   RAISE NOTICE 'revisao de pistas: % autorais de trilha e % ia_diaria ativas ainda com pista (esperado: 0 e 0)', v_autoral, v_ia;
   RAISE NOTICE 'revisao de pistas: % questoes do banco antigo (sem materia, fora das trilhas) ainda com pista — revisar a parte', v_antigo;
+  SELECT count(*) INTO v_antigo FROM public.questions
+  WHERE is_active AND origem = 'ia_diaria'
+    AND (explicacao ~* '(alternativas?|letras?|op[cç](ão|ões)|assertivas?)\\s*\\(?[A-D]\\)?([^[:alnum:]]|$)'
+         OR explicacao ~ '(^|[\\s(])\\(?[A-D]\\)\\s' OR explicacao ~ '\\m[A-D] e [A-D]\\M');
+  RAISE NOTICE 'revisao de pistas: % questoes da fabrica com explicacao que ainda cita letra', v_antigo;
 END $$;
 `);
 
 writeFileSync(join(root, "supabase", "migrations", outName), out.join("\n"));
 for (const { path, data, raw } of rewrittenFiles) writeFileSync(path, formatContentJson(data, raw));
-console.log(`OK: ${nAutoral} autorais, ${nIa} ia_diaria reescritas, ${nOff} ia_diaria inativadas -> supabase/migrations/${outName}`);
+console.log(`OK: ${nAutoral} autorais, ${nIa} ia_diaria reescritas, ${nExp} ia_diaria só com explicação nova (${expSkipped} já reescritas), ${nOff} ia_diaria inativadas -> supabase/migrations/${outName}`);
 console.log(`Chave de ordem gravada em ${rewrittenFiles.length} arquivo(s) de conteúdo.`);

@@ -674,7 +674,7 @@
 "Os servidores devem portanto, cumprir o horário."
 ],
 "c": 0,
-"e": "A conjunção conclusiva deslocada fica entre vírgulas. B muda o sentido (adversidade); C e D têm vírgula mal empregada."
+"e": "A conjunção conclusiva deslocada fica entre vírgulas: \"Os servidores devem, portanto, cumprir o horário\" mantém o sentido e a correção. Trocar \"portanto\" por \"porém\" muda o sentido (a conclusão vira adversidade); separar o sujeito do verbo por vírgula (\"Portanto os servidores, devem\") e deixar a conjunção sem a vírgula anterior (\"devem portanto, cumprir\") são erros de pontuação."
 },
 {
 "t": "Interpretação - inferência",

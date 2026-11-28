@@ -14,7 +14,7 @@ import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { basename, dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { bankLengthFlaws, bankLengthStats } from "../supabase/functions/generate-track-questions/length-cue.ts";
-import { itemFlaws } from "../supabase/functions/generate-track-questions/quality.ts";
+import { citesOptionLetters, itemFlaws } from "../supabase/functions/generate-track-questions/quality.ts";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 /** Nas revisões da fábrica (ia_diaria), fração máxima de reescritas com a correta como a mais longa. */
@@ -28,12 +28,18 @@ export function toItems(data) {
     enunciado: q.q,
     alternativas: q.a,
     correta: q.c,
+    explicacao: q.e,
   }));
 }
 
-/** Falhas de uma questão: tamanho + falhas clássicas de elaboração. */
+/** Falhas de uma questão: tamanho + falhas clássicas de elaboração + explicação que cita letra. */
 export function questionFlaws(item) {
-  return itemFlaws({ ...item, topico: "", dificuldade: "Médio", nivel: "ambos", explicacao: "" });
+  const flaws = itemFlaws({ ...item, topico: "", dificuldade: "Médio", nivel: "ambos", explicacao: "" });
+  // O seed embaralha as alternativas; a explicação que cita "a alternativa B" fica errada no banco.
+  if (item.explicacao && citesOptionLetters(item.explicacao)) {
+    flaws.push("A explicação cita alternativa pela letra (as alternativas são embaralhadas): cite o conteúdo.");
+  }
+  return flaws;
 }
 
 /**
@@ -63,6 +69,21 @@ export function auditTrack(slug) {
     }
   }
   const problems = [];
+  if (existsSync(revDir)) {
+    for (const batch of readdirSync(revDir).sort()) {
+      const expDir = join(revDir, batch, "ia_explicacoes");
+      if (!existsSync(expDir)) continue;
+      for (const f of readdirSync(expDir).filter((x) => x.endsWith(".json")).sort()) {
+        const data = JSON.parse(readFileSync(join(expDir, f), "utf8"));
+        (data.questions || []).forEach((r, i) => {
+          const where = `revisoes/${batch}/ia_explicacoes/${f}#${i + 1}`;
+          if (!/^[0-9a-f-]{36}$/.test(r.id || "") || !/^[0-9a-f]{64}$/.test(r.hash || "")) problems.push(`${where}: id ou hash inválido`);
+          if (typeof r.e !== "string" || r.e.trim().length < 30) problems.push(`${where}: explicação curta`);
+          else if (citesOptionLetters(r.e)) problems.push(`${where}: a explicação ainda cita letra`);
+        });
+      }
+    }
+  }
   const bySubject = new Map();
   for (const { name, data, bank } of files) {
     for (const item of toItems(data)) {
