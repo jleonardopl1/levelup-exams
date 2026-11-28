@@ -4,7 +4,6 @@
 
 - Questões da Câmara de Cuiabá sem "pista de tamanho": a alternativa correta deixou de ser, quase sempre, a mais longa e detalhada. Nas questões autorais, ela era a mais longa em 66% das vezes (o acaso seria 25%) e agora fica entre 7% e 31% por matéria (no máximo 35% nas geradas pela IA); marcar a mais longa ou descartar a maior e a menor rende o mesmo que chutar. As alternativas erradas passaram a trazer erros típicos de quem estudou pela metade, no estilo da Selecon, em vez de opções absurdas. As questões geradas pela IA foram revisadas do mesmo jeito, e explicações que citavam letras de alternativas (às vezes trocadas) passaram a explicar pelo conteúdo. O gabarito e a posição de cada alternativa não mudaram, então o histórico de respostas continua valendo. [Regras](rules/stack/content-questions.md)
 - A fábrica de questões passa a recusar questão com a correta identificável pela forma e segue o padrão da banca: alternativas paralelas que completam o enunciado, numéricas em ordem crescente e teto de "correta mais longa" por matéria.
-
 - O login avisa quando o serviço de autenticação está indisponível e oferece a opção de tentar novamente.
 - Com uma sessão válida, o aluno segue para a página de destino mesmo se a consulta do avatar falhar. O login social valida o retorno da janela do provedor antes de aceitar a sessão.
 - As dez áreas da operação e seus 69 especialistas têm descrições de cargo, supervisão, entregas e perfis utilizáveis localmente. [Organograma](docs/ORGANOGRAMA_OPERACIONAL.md)

@@ -66,12 +66,22 @@ Observado nas provas da Prefeitura de Cuiabá 2024 (mesma banca):
 - O banco guarda o **índice** marcado (`user_question_attempts.selected_index`,
   `mock_exam_items.selected_index`). Ao reescrever, **mantenha a posição**: a alternativa `k`
   nova é a reescrita da alternativa `k` antiga e o gabarito `c` não muda.
-- Autoral: edite o JSON no lugar e grave em `"k"` os 16 primeiros caracteres do `content_hash`
-  publicado (o seed passa a embaralhar por essa chave, então a ordem no banco não muda). A
-  migration de revisão sai de `node scripts/build-question-revision.mjs`.
+- Autoral: edite o JSON no lugar. A migration de revisão sai de
+  `node scripts/build-question-revision.mjs <trilha> --base <ref> --batch <data> --out <arquivo>`, que grava
+  em `"k"` os 16 primeiros caracteres do `content_hash` publicado (ou `"fixa": true`) para o seed
+  embaralhar como no banco. Não grave `k` nem `fixa` à mão.
 - `ia_diaria`: arquivo em `content/trilhas/<slug>/revisoes/<data>/ia_diaria/<materia>.json` com
   `id`, `hash` (o `content_hash` atual), texto novo na ordem do banco e `c` igual; questão
-  irrecuperável (gabarito errado, lei revogada) vai para `inativar` com motivo.
+  irrecuperável (gabarito errado, lei revogada) vai para `inativar` com motivo. Só a explicação:
+  `revisoes/<data>/ia_explicacoes/<materia>.json` (`id`, `hash`, `e`). Antes de gerar, rode
+  `node scripts/audit-questions.mjs --verify-sql <arquivo>` e o SELECT impresso em produção
+  (`encontrados` = `esperados`).
+- Explicação nunca cita letra ("a alternativa B", "A e C"): seed e fábrica embaralham, e a
+  auditoria recusa. Cite o conteúdo da alternativa.
+- Os JSON de conteúdo têm dois estilos (uma chave por linha ou uma questão por linha). Grave com
+  `formatContentJson(data, raw)` (`scripts/lib/track-content.mjs`) para não gerar diff de formato.
+- Teste antes de propor a aplicação: `node supabase/tests/question-revision.validate.mjs <base> <migration>`
+  (PGlite: posição e gabarito preservados, idempotência, banco novo, paridade JS × SQL).
 
 ## Estilo das bancas (preencha ao abrir trilha nova)
 | Banca | Formato | Observações |
