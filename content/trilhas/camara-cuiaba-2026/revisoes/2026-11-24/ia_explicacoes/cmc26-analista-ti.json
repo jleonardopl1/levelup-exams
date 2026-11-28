@@ -1,0 +1,30 @@
+{
+  "slug": "cmc26-analista-ti",
+  "questions": [
+    {
+      "id": "98f2582f-48e2-468b-836c-9573e006417e",
+      "hash": "f97dfb62b65d23a2eb29f6843c502737c99cd20f3052063fbc1cdb5b84fbb915",
+      "e": "A camada de Enlace de Dados (camada 2 do OSI) agrupa os bits em quadros (framing), trata erros de transmissão no enlace, controla o fluxo entre nós adjacentes e gerencia o acesso ao meio (endereçamento MAC). A que atribui à camada de Rede a criptografia ponta a ponta e a conversão de formatos erra, pois a conversão de formatos é da camada de Apresentação (6) e a Rede cuida do roteamento. A que diz que perda de pacotes e retransmissão são exclusivas do UDP erra, pois o UDP não retransmite pacotes. A que atribui à camada Física a comutação lógica de pacotes erra, pois ela trata só da transmissão de bits brutos no meio."
+    },
+    {
+      "id": "a75314e5-2afc-4165-8a97-f0fbf34494b8",
+      "hash": "290da6cdd2125d83fb2f13caa77060777b16b2c746c04f33ce5816d9ddd30ce4",
+      "e": "O art. 6º, XXIII, e o art. 40 da Lei 14.133/2021 fixam o conteúdo mínimo do Termo de Referência: definição do objeto, fundamentação da contratação, requisitos, modelo de execução, critérios de medição e pagamento, entre outros. A que dispensa o ETP para software de prateleira erra, pois o ETP é regra da fase preparatória (art. 18, § 1º) e as hipóteses de dispensa são taxativas e excepcionais (art. 18, § 2º). A que proíbe o pregão e impõe o diálogo competitivo erra, pois bens e serviços comuns de TI com padrões objetivamente definidos são licitados prioritariamente por pregão (art. 6º, XLI, e art. 29). A que impõe melhor técnica ou conteúdo artístico para computadores e periféricos erra, pois são bens comuns, julgados por menor preço ou maior desconto."
+    },
+    {
+      "id": "aac12701-bc59-40e3-b483-539a382c93ef",
+      "hash": "e224aa30952dc501d3689e192d3ae7cdb2aee5d9bf68a493a3c470222aaed267",
+      "e": "Na arquitetura clássica de Business Intelligence, os dados de fontes transacionais heterogêneas passam por ETL (extração, transformação e carga): são limpos, integrados, padronizados e carregados em um Data Warehouse ou Data Marts. Modelos multidimensionais (estrela ou floco de neve) viabilizam então análises OLAP, relatórios e dashboards. A que fala em OLTP direto nos bancos de produção descreve sistemas operacionais, inadequados para consultas analíticas pesadas. A que fala em grafos e elimina a limpeza erra ao dispensar o tratamento prévio dos dados. A que fala em normalização até a 5FN erra, pois no DW costuma-se desnormalizar (modelagem dimensional) para otimizar a leitura analítica."
+    },
+    {
+      "id": "b0a5927b-3d83-4695-9e3a-f233ba385256",
+      "hash": "e8566d215f8ea9e360df3b114495dbcf6606732096d87ebd5eb7518746db95db",
+      "e": "Na memória virtual por paginação, o espaço virtual do processo é dividido em páginas de tamanho fixo e a RAM em molduras de páginas (page frames). A tabela de páginas mapeia endereços virtuais em físicos; quando a página acessada não está na RAM (bit de presença desmarcado), ocorre um page fault e o sistema operacional a carrega do disco ou área de troca. A que diz que a paginação elimina o swap e exige alocação contígua erra, pois ela usa swap e não requer alocação contígua. A que diz que o TLB guarda dados de E/S do disco erra, pois ele é um cache da MMU com mapeamentos recentes de endereços virtuais para físicos. A que aponta a fragmentação externa como principal problema da paginação pura erra, pois a paginação gera fragmentação interna, na última página."
+    },
+    {
+      "id": "c1781fd3-8646-45e6-aae3-68b97d7efedc",
+      "hash": "c7c477922d6320696c76853c080f41c944e014280efdd1956e002c99f8862e05",
+      "e": "Uma ICP se baseia em hierarquia de confiança: a AC Raiz tem certificado autoassinado e certifica as ACs intermediárias, que emitem os certificados dos usuários finais; validar um certificado exige verificar a cadeia até uma raiz confiável. A que diz que a ICP-Brasil dispensa chaves privadas erra, pois a ICP usa criptografia assimétrica e a chave privada, confidencial, é indispensável ao titular para assinar ou decifrar. A que a descreve como criptografia simétrica, com uma única chave secreta compartilhada, erra pelo mesmo motivo. A que fala em validade perpétua erra, pois certificados têm prazo determinado e podem ser revogados antes do vencimento, consultando-se a LCR (CRL) ou o OCSP."
+    }
+  ]
+}

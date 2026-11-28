@@ -1,0 +1,40 @@
+{
+  "slug": "cmc26-lingua-portuguesa",
+  "questions": [
+    {
+      "id": "2937df03-da6d-463b-99ef-f79509496f37",
+      "hash": "cd1f0f605a45e54bdcda156d65d07c5aef4ff50fe228280470f901da34a2169b",
+      "e": "Na passagem do discurso direto para o indireto, o futuro do presente ('concluirei') vira futuro do pretérito ('concluiria'), a expressão 'ainda hoje' vira 'ainda naquele dia', e a oração subordinada substantiva funciona como objeto direto de 'comunicar', sem preposição antes da conjunção integrante: 'comunicou a todos os presentes que...'. A frase que traz aspas e 'Concluirei' continua em discurso direto. A que usa 'de que concluirá ... hoje' insere preposição indevida e mantém o futuro do presente e o dêitico 'hoje'. A que diz 'haver concluído ... neste mesmo dia' sugere ação já finalizada, altera o sentido original e mantém o demonstrativo 'neste'."
+    },
+    {
+      "id": "2d8f8b82-1950-4c7b-bd3b-d5615a3f70a9",
+      "hash": "bb1f988fbded8ae060d7bf212ce24ae372cfd5d5ebfb460b85705544419a5995",
+      "e": "O verbo 'fazer menção' rege a preposição 'a' (fazer menção a algo), que deve anteceder o relativo 'cujas' ('a cujas diretrizes'), o qual concorda em gênero e número com o substantivo seguinte, 'diretrizes'. Em 'cujo o teor' há erro, pois não se usa artigo definido logo após 'cujo' e suas flexões; o correto é 'cujo teor'. Em 'audiência pública onde', 'onde' só se emprega para lugar físico; para evento abstrato usa-se 'em que' ou 'na qual'. Em 'sob as quais os fiscais haviam alertado', 'sob' significa 'debaixo de'; o verbo 'alertar' pede 'sobre' ou 'de' ('sobre as quais')."
+    },
+    {
+      "id": "4fed92e3-3a35-463a-a089-146a876c52b4",
+      "hash": "f46f189f91cb955f5ac29b0a12206d68e6db6ceeb34b7ace7ab5803c82e324f6",
+      "e": "O verbo 'manter' deriva de 'ter' e se conjuga no futuro do subjuntivo como ele: 'quando eu tiver, quando a diretoria mantiver'; a correlação com o futuro do presente ('serão protocoladas') está correta. Em 'quando o presidente propor', o verbo 'propor' deriva de 'pôr' e exige 'propuser' (quando ele puser, quando ele propuser). Em 'requisessem', a forma certa é 'requeressem', pois 'requerer' é regular no pretérito imperfeito do subjuntivo (eu requeresse, eles requeressem) e não segue 'querer'. Em 'interviu', o verbo 'intervir' deriva de 'vir' e faz 'interveio' (ele veio, ele interveio)."
+    },
+    {
+      "id": "6153c7f8-c22b-4483-9ac0-fae931bccf39",
+      "hash": "c41db58db03c784e0052fb7776bc95e02d8f0e900ad8dabf77867dd16dc90117",
+      "e": "'Ratificar' significa confirmar, validar, homologar. Não há coerência em dizer que os edis ratificaram a proposta orçamentária 'porquanto' (porque) identificaram inconsistências graves no texto, pois o esperado seria rejeitar, retificar ou vetar; por isso é a frase que apresenta a incoerência semântica. As demais mantêm relações lógicas coerentes: 'haja vista' introduz a razão do deferimento, 'contudo' marca corretamente a oposição entre deliberar e discordar, e 'asseverando' (afirmando) combina com o compromisso declarado."
+    },
+    {
+      "id": "9d2d800c-4697-44e3-8ff2-cb7f50469ff7",
+      "hash": "d496c30f7f1d81233a918c7465042bd1435441aa2d2f2db13d9ed8d2e4f16c04",
+      "e": "A frase parafraseia e ressignifica a célebre passagem do parágrafo único do art. 1º da Constituição de 1988 ('Todo o poder emana do povo, que o exerce por meio de representantes eleitos ou diretamente...'). Como a retomada ocorre sem citar a fonte nem reproduzir o trecho literalmente entre aspas, trata-se de intertextualidade implícita (alusão ou paráfrase), que exige repertório prévio do leitor. A que fala em citação direta com aspas e fonte expressa erra, pois não há menção direta à Lei Maior. A que fala em intertextualidade explícita com trechos literais erra pelo mesmo motivo. A que fala em discurso indireto livre erra, pois esse recurso é próprio de texto narrativo ficcional, que não é o caso."
+    },
+    {
+      "id": "b51efd73-4436-4907-a9b1-4461d5d9c03a",
+      "hash": "cf27b6ae2f13cf216d555bee05ab4c90dc1ee0fce47228319afebccd197df584",
+      "e": "'Premência' significa urgência, necessidade premente, e está bem empregada em 'a premência de votarem a matéria ainda naquele dia'. Em 'extrema descrição', a palavra adequada para reserva e prudência é 'discrição'; 'descrição' é o ato de descrever. Em 'relatório inócuo, pois produziu efeitos', há contradição, já que 'inócuo' significa que não produz efeito ou dano. Em 'espiar suas culpas', 'espiar' é observar secretamente; pagar pena ou culpa se escreve 'expiar'."
+    },
+    {
+      "id": "e8286c13-5a2d-47b0-990a-a4f6cb31a997",
+      "hash": "2d8ca7534919caf5f70c3e6824baad99c281b934f92cf2edcae15151cb705d52",
+      "e": "O vocábulo 'inócuo' significa o que não surte efeito, inofensivo, ineficaz. Dizer que o parecer foi 'totalmente inócuo, porquanto produziu profundas e imediatas alterações na ordem jurídica' cria contradição semântica, pois a justificativa nega a qualificação. As demais frases não apresentam contradição interna: 'prolixo e evasivo' combina com 'abster-se de aprofundar o cerne da controvérsia'; 'infensa' (avessa, contrária) é empregada com coerência em 'infensa a quaisquer críticas'; e 'prescindem' (dispensam) forma uma construção semanticamente inteligível."
+    }
+  ]
+}
