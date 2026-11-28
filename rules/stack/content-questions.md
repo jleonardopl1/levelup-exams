@@ -75,7 +75,8 @@ Observado nas provas da Prefeitura de Cuiabá 2024 (mesma banca):
   irrecuperável (gabarito errado, lei revogada) vai para `inativar` com motivo. Só a explicação:
   `revisoes/<data>/ia_explicacoes/<materia>.json` (`id`, `hash`, `e`). Antes de gerar, rode
   `node scripts/audit-questions.mjs --verify-sql <arquivo>` e o SELECT impresso em produção
-  (`encontrados` = `esperados`).
+  (`encontrados` = `esperados`). Ele confere `id`, `hash` e o gabarito `c`: reescrita que muda a
+  correta de posição é pulada pela migration sem erro (3 casos em 2026-11-28).
 - Explicação nunca cita letra ("a alternativa B", "A e C"): seed e fábrica embaralham, e a
   auditoria recusa. Cite o conteúdo da alternativa.
 - Os JSON de conteúdo têm dois estilos (uma chave por linha ou uma questão por linha). Grave com

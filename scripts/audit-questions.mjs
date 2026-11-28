@@ -130,13 +130,26 @@ function auditFile(path, verbose) {
   return problems.length;
 }
 
-function verifySql(path) {
-  const data = JSON.parse(readFileSync(path, "utf8"));
-  const rows = [...(data.questions || []), ...(data.inativar || [])].map((q) => `('${q.id}','${q.hash}')`);
-  console.log(
+/**
+ * SQL que confere uma revisão da fábrica em produção: `id` + `content_hash` e, quando a linha traz
+ * `c`, também o gabarito. A migration só reescreve na mesma posição (WHERE `correta` = `c`), então
+ * uma reescrita com outro `c` seria pulada em silêncio; aqui ela aparece como "não encontrada".
+ */
+export function buildVerifySql(data) {
+  const rows = [...(data.questions || []), ...(data.inativar || [])];
+  const withKey = rows.filter((q) => Number.isInteger(q.c)).map((q) => `('${q.id}','${q.hash}',${q.c})`);
+  const withoutKey = rows.filter((q) => !Number.isInteger(q.c)).map((q) => `('${q.id}','${q.hash}')`);
+  const conds = [];
+  if (withKey.length) conds.push(`(id::text, content_hash, correta) IN (${withKey.join(",")})`);
+  if (withoutKey.length) conds.push(`(id::text, content_hash) IN (${withoutKey.join(",")})`);
+  return (
     `SELECT count(*) AS encontrados, ${rows.length} AS esperados FROM public.questions\n` +
-      `WHERE origem = 'ia_diaria' AND (id::text, content_hash) IN (${rows.join(",")});`,
+    `WHERE origem = 'ia_diaria' AND (${conds.join(" OR ") || "false"});`
   );
+}
+
+function verifySql(path) {
+  console.log(buildVerifySql(JSON.parse(readFileSync(path, "utf8"))));
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {

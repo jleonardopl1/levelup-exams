@@ -12,6 +12,11 @@
 - A ferramenta de migration do Lovable grava cópia em `drizzle/`, cria `drizzle.config.ts`, adiciona
   `drizzle-kit`/`drizzle-orm`/`postgres` e regenera `types.ts`: é da plataforma, não apague; depois rode
   `npm install --package-lock-only`. O lockfile oficial é `bun.lockb` (a CI usa `--frozen-lockfile`).
+- Migration grande demais para a ferramenta do Lovable (ex.: `20261128120000`, 1,26 MB), só com o dono:
+  backup em schema `backup` sem grants para `anon`/`authenticated`; o banco baixa o arquivo com
+  `net.http_get` do `raw.githubusercontent.com` fixado no SHA do merge; confira `sha256` contra o arquivo
+  local; rode `EXECUTE` dentro de um `DO` (uma transação, conferindo o hash de novo) e registre em
+  `supabase_migrations.schema_migrations`. As `NOTICE` não voltam pelo MCP: confira por SELECT contra o backup.
 - Essa ferramenta recusa SQL que lê o Vault ("Agent access to secrets is not allowed"), como o agendamento
   do pg_cron: deixe o agendamento num arquivo de migration separado.
 - Migration que troca assinatura de função (ex.: `20261120130000`, `create_payment_order`/`apply_mp_payment`):

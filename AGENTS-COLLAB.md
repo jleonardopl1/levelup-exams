@@ -65,17 +65,30 @@ na mesma posição) estão em `rules/stack/`.
   4. Conferir `20261117120000_radar_concursos.sql` e a publicação de `radar-concursos` (D4); depois, Admin → Radar → Verificar agora e ampliar fontes com o `curador-conteudo`.
   5. `pagamentos` e Financeiro acompanham em homologação uma compra de Plus e uma de Passe (checkout → acesso → comissão) e registram divergências (D11).
   6. **Login em produção** (handoff de 2026-11-19): o DNS de `rxsovhyimflzvxggppal.supabase.co` dava `NXDOMAIN` e o Lovable Cloud acusava `database is possibly not accessible`. O responsável do projeto original no Lovable Cloud restaura o acesso (sem trocar para o homônimo do Supabase pessoal); depois o `tester` confirma DNS e login até a página protegida.
-  7. **Questões sem pista (Câmara de Cuiabá, prova em 20/12):** o dono aplica `20261128120000_revisao_pistas_cmc26.sql`
-     e publica `generate-track-questions`, em qualquer ordem. Até lá a fábrica antiga publica ~90/dia com a correta
-     mais longa em ~50%, e o teto de 35% tira mais de circulação a cada dia. NOTICE esperadas (projeção de 28/11):
-     0 autorais e 0 da fábrica com pista; ~8 inativadas por pista; ~12 pelo teto (Sonorização); banco antigo ~22 (P1.8r).
-- **P1** (detalhe em [docs/colaboracao/backlog.md](docs/colaboracao/backlog.md)): 4 auditar `ia_diaria` (pista e explicação com letra: feito, PR #37; gabarito em lote: falta) · 5 harness Vitest do front · 6 painel de custo/lições de IA · 7 reportes viram lições · 8 Sentry e alerta de 402/falhas · 8a `plus_internal_grants` vs produção · 8b Mercado Pago pronto e desligado · 8c PGlite na CI · 8d Mercado Pago fase 4 · 8e exclusão de conta no app · 8f movimento reduzido · 8g consentimento antes do modelo · 8h Radar publica fatos sem revisão · 8i Radar `nome`/`esfera` sem portão · 8j Mercado Pago prévia/lembretes · 8k docs defasados e `radarDb` · 8l campanha do simulado · 8m testar skills dos cargos · 8n licença ORA 2.3 · 8o Firecrawl `proxy: basic` · 8p Stripe/PRs de implantação · 8q hook hawkscan · 8r banco antigo (sem matéria) com pista · 8s erradas caricatas e métrica de chute.
+  7. **Fábrica nova, 1ª rodada (29/11, cron 05:00–08:59 UTC):** conferir em `ai_runs` as versões
+     `elaborador`/`revisor@2026-11-24` e, nas `ia_diaria` do dia, 0 com pista e correta mais longa ≤ 35% por matéria
+     (SELECT do PR #37; P1.4). Sem reporte em 7 dias, apagar `backup.questions_pre_revisao_20261128` (só com o dono).
+  8. **Banco antigo com pista (P1.8r, decidir com o dono):** 1.055 questões ativas fora das trilhas (49 matérias sem
+     `slug` + 40 sem matéria), 423 com a correta muito mais longa e 57–63% com a correta como a mais longa.
+- **P1** (detalhe em [docs/colaboracao/backlog.md](docs/colaboracao/backlog.md)): 4 auditar `ia_diaria` (pista e explicação com letra: feito, PR #37; gabarito em lote: falta) · 5 harness Vitest do front · 6 painel de custo/lições de IA · 7 reportes viram lições · 8 Sentry e alerta de 402/falhas · 8a `plus_internal_grants` vs produção · 8b Mercado Pago pronto e desligado · 8c PGlite na CI · 8d Mercado Pago fase 4 · 8e exclusão de conta no app · 8f movimento reduzido · 8g consentimento antes do modelo · 8h Radar publica fatos sem revisão · 8i Radar `nome`/`esfera` sem portão · 8j Mercado Pago prévia/lembretes · 8k docs defasados e `radarDb` · 8l campanha do simulado · 8m testar skills dos cargos · 8n licença ORA 2.3 · 8o Firecrawl `proxy: basic` · 8p Stripe/PRs de implantação · 8q hook hawkscan · 8r banco antigo com pista (P0.8) · 8s erradas caricatas e métrica de chute.
 - **P2** (mesmo arquivo): 9 FSRS · 10 TRI · 11 Mentor com ferramentas · 12 app nas lojas (D5). **Referências:** 13–20 (17a: coletor JSON/RSS do Radar). **Pilotos do radar:** 21 Firecrawl (sem fonte-alvo; dono aplica `20261123120000` e `20261124120000`) · 22 elephant-goldfish · 23 unslop no Quiz · 24 ts-reset (`quizSession.ts:48`). **P3:** B2B, CAT, MCP de conteúdo.
 
 ---
 
 ## Handoff mais recente
 <!-- Sempre o topo = o mais recente. Template: docs/colaboracao/handoff-template.md -->
+
+### 2026-11-28 · Revisão das pistas aplicada em produção e fábrica nova publicada (`supabase-db` + `edge-functions`)
+
+- **Objetivo da sessão:** o dono pediu para aplicar `20261128120000_revisao_pistas_cmc26.sql` e publicar `generate-track-questions` (D4).
+- **O que mudou em produção:** backup `backup.questions_pre_revisao_20261128` (3.271 linhas, sem grants para `anon`/`authenticated`); migration de 1,26 MB baixada pelo `pg_net` do commit `5e7592f`, sha256 conferido (`5fcbf0d4…59482`), aplicada numa transação e registrada em `schema_migrations` (procedimento em `rules/stack/sql-rls.md`). Função publicada pelo agente do Lovable às 18:48 UTC (código igual ao do merge; o Lovable só regenerou `types.ts`, commit `f80bd96`).
+- **Resultado (SELECT contra o backup):** 0 gabaritos mudados e 0 linhas novas; 626 autorais, 230 da fábrica e 1 do banco antigo reescritas; 80 explicações trocadas; 21 inativadas (o Venn, 8 com pista e 12 pelo teto em Sonorização). Câmara de Cuiabá: 0 ativas com pista; correta mais longa em 6–31% das autorais e 14–35% das da fábrica por matéria.
+- **Achados:** 3 reescritas da fábrica mudaram a correta de posição e a guarda da migration as pulou (`aba57f3c` inativada por pista, `d649ef9e` ainda com explicação que cita letra, `bfc0884d`). O `--verify-sql` passou a conferir o gabarito (teste novo; contra o backup acusa 17/18 em Controlador Interno). Banco antigo fora das trilhas: 1.055 ativas, 423 com pista (P0.8).
+- **Testado:** forma de aplicar (`EXECUTE` com hash) no PGlite com o teste de revisão completo; `test:unit` e o teste do `--verify-sql`.
+- **Não testado:** a fábrica nova com modelo de verdade (1ª rodada em 29/11, 05:00 UTC).
+- **Decisões tomadas:** nenhuma D nova. **Armadilhas novas:** guarda por gabarito pula reescrita em silêncio (virou regra em `rules/stack/content-questions.md`).
+- **Bloqueios / pendências:** P0.7 (conferir a 1ª rodada; apagar o backup depois) e P0.8 (banco antigo).
+- **Próximo passo sugerido:** `curador-conteudo` refaz as 3 reescritas na mesma posição e propõe o plano do banco antigo ao dono.
 
 ### 2026-11-28 · Fim da pista de tamanho nas questões da Câmara de Cuiabá (`curador-conteudo` + `engenheiro-ia` + `supabase-db`)
 
