@@ -2689,6 +2689,10 @@ export type Database = {
       level_for_points: { Args: { p_points: number }; Returns: number }
       master_admin_email: { Args: never; Returns: string }
       purge_old_ai_runs: { Args: never; Returns: number }
+      question_length_cue: {
+        Args: { p_alternativas: string[]; p_correta: number }
+        Returns: boolean
+      }
       radar_apply_patch: {
         Args: { p: Json; p_concurso_id: string }
         Returns: undefined
