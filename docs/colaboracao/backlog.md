@@ -110,8 +110,8 @@ O P0 e os títulos do P1 ficam em `AGENTS-COLLAB.md`; o detalhe mora aqui. **Os 
 - 21. ✅ aprovado (2026-11-23) · Firecrawl para as fontes do Radar montadas por JavaScript: código pronto e
   desligado. **Sem fonte-alvo desde 2026-11-24:** Cebraspe e Selecon resolvidas sem renderização (item 17);
   a Selecon nem é JS (raiz vazia, concursos com anti-robô). O dono **não** precisa criar conta nem secret.
-  Falta: dono aplicar `20261123120000` e `20261124120000` e decidir ligar a fonte
-  `cebraspe.org.br/noticias/` (D4, guia do dono §5).
+  Migrations `20261123120000` e `20261124120000` aplicadas (coluna `render_mode` em produção em 2026-11-28).
+  Falta: o dono decidir ligar a fonte `cebraspe.org.br/noticias/` (D4, guia do dono §5).
 - 22. ✅ aprovado (2026-11-23) · elephant-goldfish: piloto rodado com `ops/radar-repositorios/egm-drift.sh`
   (plugin fixado, só na execução); passou no critério e gerou os itens 8h–8k. Uso sob demanda.
 - 23. ✅ aprovado (2026-11-23) · unslop instalado (`/unslop`, só auditoria). Falta: `designer` rodar no
