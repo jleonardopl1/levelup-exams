@@ -1,0 +1,150 @@
+{
+ "slug": "cmc26-historia-geografia-mt",
+ "revisadas": 11,
+ "questions": [
+  {
+   "id": "143ba21d-0c5a-4f57-a4f8-680e4ebb59ef",
+   "hash": "cf8b6fb675d2f84b6164e82d1c68f5f0419ee9dd585bccb71ee467e30afc579d",
+   "q": "O processo de urbanização em Mato Grosso intensificou-se nas últimas décadas do século XX e início do século XXI, refletindo a dinâmica de modernização do território. Sobre as características da rede urbana e da distribuição populacional mato-grossense na atualidade, é correto afirmar que:",
+   "a": [
+    "cidades médias como Rondonópolis e Sinop já superaram a capital em população e em oferta de serviços de alta complexidade",
+    "a rede urbana combina o peso da Região Metropolitana do Vale do Rio Cuiabá com cidades médias ligadas ao agronegócio",
+    "o estado tem uma das maiores taxas de população rural do país, com mais de 60% dos habitantes fora das áreas urbanas",
+    "a rede de cidades é equilibrada e policêntrica, com densa conurbação industrial no vale do Araguaia e no noroeste do estado"
+   ],
+   "c": 1,
+   "e": "A rede urbana de Mato Grosso é marcada pelo peso da capital e de sua conurbação (Região Metropolitana do Vale do Rio Cuiabá, especialmente Cuiabá e Várzea Grande, que concentram serviços político-administrativos, de saúde e educacionais superiores), associado à ascensão de cidades médias ao longo dos eixos de escoamento e produção do agronegócio, como a BR-163 (Rondonópolis, Sinop, Sorriso, Lucas do Rio Verde e Tangará da Serra). Está errado dizer que cidades médias já superaram a capital em população e em serviços de alta complexidade: Cuiabá segue como principal centro. Também está errado afirmar que a população é majoritariamente rural: o estado é predominantemente urbano, com mais de 80% dos habitantes em cidades. Por fim, a rede urbana não é equilibrada nem policêntrica, e não há densa conurbação industrial no vale do Araguaia e no noroeste."
+  },
+  {
+   "id": "c4a5bb6e-3389-4f32-b1a3-6b84dac4d2f4",
+   "hash": "38ae4364c21fa01b6fa9797a64b25d776dc7c2df994c00b5ce5a8072d5437f0d",
+   "q": "No contexto da crise política do Período Regencial, eclodiu em Cuiabá, na noite de 30 de maio de 1834, o movimento armado conhecido como a Rusga. Sobre as características políticas e ideológicas desse episódio marcante da história mato-grossense, é correto afirmar que:",
+   "a": [
+    "foi um levante liderado pela Guarda Nacional para proclamar uma república independente, federada ao Paraguai e à Argentina",
+    "foi uma rebelião chefiada pela elite latifundiária de Vila Bela, contrária ao retorno da sede provincial para o Rio de Janeiro",
+    "constituiu uma insurreição militar abolicionista, deflagrada por tropas negras e quilombolas contra a administração imperial",
+    "refletiu a disputa entre liberais exaltados (rusguentos) e moderados ligados à Sociedade dos Zelosos da Independência"
+   ],
+   "c": 3,
+   "e": "A Rusga (1834) foi fruto das tensões entre a facção liberal exaltada e nativista (os rusguentos) e os moderados/restauradores, entre eles comerciantes e funcionários de origem portuguesa ligados à Sociedade dos Zelosos da Independência. A eclosão violenta resultou em perseguição e assassinato de portugueses adotivos em Cuiabá. Não foi um levante da Guarda Nacional por república federada ao Paraguai e à Argentina: o movimento era nativista e não separatista. Não foi rebelião da elite de Vila Bela contra o retorno da sede ao Rio de Janeiro: ocorreu em Cuiabá e girou em torno da disputa entre facções locais. E não foi insurreição militar abolicionista de tropas negras e quilombolas contra a administração imperial."
+  },
+  {
+   "id": "e4cf4b32-7902-4d3a-9241-4bbb8ce8d5fd",
+   "hash": "53cc73adcd793f11cf74841c5118b2aba936a8c128ffb6edb790772823beae5c",
+   "q": "Do ponto de vista hidrográfico, o estado de Mato Grosso desempenha papel de verdadeiro centro dispersor de águas na América do Sul, abrigando nascentes que alimentam três grandes bacias hidrográficas nacionais: a Bacia Platina (Paraguai), a Bacia Amazônica e a Bacia do Tocantins-Araguaia. Entre os cursos d’água mato-grossenses, integra legitimamente a Bacia:",
+   "a": [
+    "São Francisco, alimentada por nascentes situadas nas escarpas meridionais da Serra das Araras e drenando para o litoral nordestino.",
+    "Araguaia-Tocantins, caracterizada pela drenagem que segue para o sul e se integra à navegação da bacia Platina.",
+    "Paranaíba, cuja drenagem corre predominantemente para o oeste até desaguar no rio Guaporé, afluente do Madeira.",
+    "Amazônica, que drena expressiva porção do centro-norte do estado por rios como o Teles Pires, o Juruena e o Xingu."
+   ],
+   "c": 3,
+   "e": "A Bacia Amazônica drena a porção setentrional de Mato Grosso por grandes coletores como o Teles Pires e o Juruena (formadores do Tapajós) e o Xingu. A Bacia do São Francisco não abrange nenhuma parte de Mato Grosso, e suas águas vão ao litoral nordestino. A bacia Araguaia-Tocantins drena em direção ao norte, não ao sul, e não se integra à bacia Platina. O Paranaíba compõe a bacia do Paraná e não nasce em Mato Grosso; já o Guaporé pertence à bacia Amazônica, de modo que a descrição dessa alternativa é geograficamente errada."
+  },
+  {
+   "id": "1b6660ad-2674-43b1-ad1e-1b70de29225c",
+   "hash": "599c048647695a08f6aad7a8eee1d2dfb949b96a1df2b1500abc131bcb1dc85e",
+   "q": "O processo de Independência do Brasil (1822) reverberou de forma peculiar e complexa na Capitania/Província de Mato Grosso, situada a milhares de quilômetros do centro decisório no Rio de Janeiro. Sobre os desdobramentos políticos desse contexto em território mato-grossense, é correto afirmar:",
+   "a": [
+    "a notícia da Independência demorou a chegar a Mato Grosso e gerou disputa local entre defensores do Império e partidários das Cortes de Lisboa",
+    "o processo de emancipação em Cuiabá foi pacífico, pois a elite colonial aderiu de pronto e de forma unânime às diretrizes da Corte de Lisboa",
+    "a declaração de fidelidade à Coroa portuguesa pela Junta Governativa de Cuiabá levou à separação imediata da comarca em relação ao Rio de Janeiro",
+    "a adesão da Província ao Império decorreu de intervenção armada de tropas imperiais enviadas da Bahia para debelar o governo pró-lusitano local"
+   ],
+   "c": 0,
+   "e": "Pelas distâncias continentais e pela precariedade das comunicações, as notícias do 7 de setembro de 1822 chegaram a Cuiabá somente em janeiro de 1823. Esse atraso, somado à instabilidade anterior da Revolução Constitucionalista do Porto de 1820, intensificou as disputas entre legalistas pró-Cortes portuguesas e autonomistas adeptos do projeto imperial de D. Pedro I. Não foi um processo pacífico com adesão unânime à Corte de Lisboa: houve intensos conflitos entre facções locais até a vitória dos partidários de D. Pedro I. Também não houve separação imediata por fidelidade à Coroa portuguesa, pois a Província acabou reconhecendo a Independência e integrando o Império. E a intervenção armada vinda da Bahia é inverídica, já que a Bahia vivia sua própria guerra de independência contra Madeira de Melo."
+  },
+  {
+   "id": "2705d209-abcb-4b46-8842-aab247f98e53",
+   "hash": "3aa4d77168e1fbd21885b8f42276928e5b323a4a12663522470e442f7a5f8280",
+   "q": "Durante a segunda metade do século XIX, sobretudo no período pós-Guerra da Tríplice Aliança (1864-1870), a economia da Província de Mato Grosso buscou alternativas produtivas além da erva-mate e do extrativismo da borracha. Entre essas atividades primário-exportadoras de grande relevância no período, destacou-se:",
+   "a": [
+    "a criação de gado leiteiro em regime intensivo para suprir a nascente indústria de laticínios do Centro-Sul brasileiro",
+    "a mineração mecanizada e profunda de ouro com capital de empresas britânicas na região do Alto Araguaia",
+    "a extração da poaia (ipecacuanha), raiz medicinal colhida nas matas do vale do Paraguai e vendida à Europa",
+    "o cultivo sistemático do café em latifúndios no Planalto dos Guimarães, voltado ao mercado consumidor paulista"
+   ],
+   "c": 2,
+   "e": "A poaia (ipecacuanha), planta nativa de propriedades eméticas e medicinais muito consumida na Europa, tornou-se uma das principais atividades e pautas de exportação da Província na segunda metade do século XIX, atraindo os poaieiros para as matas do vale do Paraguai (como na região de Cáceres). O café não se desenvolveu em escala de exportação em Mato Grosso nesse período. A pecuária mato-grossense era extensiva, de corte, ligada à subsistência e ao charque, sem indústria de laticínios intensiva. A mineração mecanizada e profunda com capital britânico concentrou-se em Minas Gerais (como em Morro Velho), não no Alto Araguaia mato-grossense."
+  },
+  {
+   "id": "436bdaf4-6bf2-4fe1-9404-03960147df79",
+   "hash": "4cfcb002667bbcf5e3ad41c7652af2896015eca731fa686f7b496ef7a829aca0",
+   "q": "O estado de Mato Grosso caracteriza-se por apresentar expressiva diversidade biogeográfica em virtude de sua extensa área e de sua posição geográfica central no território brasileiro. No tocante aos biomas que compõem o quadro natural mato-grossense, constata-se que:",
+   "a": [
+    "o Pantanal situa-se exclusivamente em Mato Grosso e forma uma bacia endorreica isolada da rede fluvial platina",
+    "o Cerrado mato-grossense restringe-se às margens das chapadas residuais e não apresenta sazonalidade climática definida",
+    "o território abrange três biomas: Amazônia ao norte e noroeste, Cerrado no centro e leste e Pantanal a sudoeste",
+    "a floresta Amazônica ocupa apenas uma estreita faixa no extremo sul do estado e faz transição direta com a Mata Atlântica"
+   ],
+   "c": 2,
+   "e": "Mato Grosso reúne três biomas: a Amazônia (norte e noroeste, mais da metade do território estadual), o Cerrado (porção central, planaltos e leste) e o Pantanal (sudoeste, na depressão pantaneira). O Pantanal não é exclusivo do estado, pois se estende também por Mato Grosso do Sul e por Bolívia e Paraguai, e é drenado pela bacia do rio Paraguai (exorreica, não endorreica). O Cerrado ocupa vasta extensão e tem marcante sazonalidade (inverno seco e verão chuvoso). A Amazônia está ao norte, não no extremo sul, e não faz transição direta com a Mata Atlântica."
+  },
+  {
+   "id": "59627c15-b856-4f33-98db-bff9a8d9cb12",
+   "hash": "d62eebc686e365cd47402369e235fe0602ccd5fe3741f897818423b3d2dbebfb",
+   "q": "Mato Grosso possui uma hidrografia de grande importância para o território brasileiro e continental, atuando como um expressivo dispersor de águas. Sobre as características da rede hidrográfica mato-grossense, assinale a afirmativa INCORRETA:",
+   "a": [
+    "O rio Paraguai nasce na região do planalto dos Parecis e corre no sentido sul em direção ao estuário do Prata.",
+    "A drenagem para a bacia Amazônica é feita por rios de planície, como o Cuiabá e o São Lourenço.",
+    "Os divisores de águas das principais bacias do estado situam-se nos planaltos e chapadões centrais mato-grossenses.",
+    "Mato Grosso abriga parcelas das bacias Amazônica, do Paraguai e do Tocantins-Araguaia, sendo um dispersor de águas."
+   ],
+   "c": 1,
+   "e": "A afirmativa incorreta (gabarito) é a que coloca os rios Cuiabá e São Lourenço na bacia Amazônica: eles pertencem à bacia do rio Paraguai (Platina). Os principais rios mato-grossenses que vertem para a bacia Amazônica são o Teles Pires, o Juruena, o Arinos e o Xingu. As demais afirmativas estão corretas: o rio Paraguai nasce no planalto/serra dos Parecis e corre para o sul; os planaltos e chapadas centrais (como a Chapada dos Parecis e a Chapada dos Guimarães) funcionam como divisores das vertentes; e o estado abriga as três grandes bacias (Amazônica, Paraguai e Tocantins-Araguaia)."
+  },
+  {
+   "id": "6f5eb6ce-db8c-4169-914b-dc7e28ca8d79",
+   "hash": "f27d1fdceac4751c09f9057e03bc0156665ca0568cccb1fcc340ccb2ca22751e",
+   "q": "A partir da década de 1970, durante o regime militar, o território de Mato Grosso vivenciou intensas transformações socioeconômicas e demográficas associadas à expansão da fronteira agrícola. Esse processo de integração do estado à economia nacional foi dinamizado principalmente pela:",
+   "a": [
+    "Criação do Território Federal de Ponta Porã e fundação de cooperativas agroindustriais financiadas pela SUDENE.",
+    "Estatização das terras indígenas e transferência compulsória das populações tradicionais para o Pantanal, por ordem federal.",
+    "Distribuição massiva de pequenas propriedades por ampla reforma agrária conduzida pelo INCRA e por cooperativas de pequenos produtores.",
+    "Atuação de empresas privadas de colonização, incentivos fiscais da SUDAM e abertura de rodovias como a BR-163 e a BR-364."
+   ],
+   "c": 3,
+   "e": "A ocupação do norte e médio-norte de Mato Grosso nas décadas de 1970 e 1980 foi viabilizada por eixos rodoviários estratégicos (BR-163, Cuiabá-Santarém, e BR-364, Cuiabá-Porto Velho), pelos incentivos fiscais geridos pela SUDAM e pela atuação de empresas colonizadoras particulares (como a Sinop e a Indeco), que atraíram migrantes sobretudo do Sul e do Sudeste. A SUDENE atua no Nordeste, não na Amazônia Legal mato-grossense. Não houve ampla reforma agrária baseada em minifúndios: predominaram a grande propriedade e a colonização dirigida/privada. E não ocorreu estatização de terras indígenas com transferência compulsória de povos para o Pantanal."
+  },
+  {
+   "id": "9cb710a3-c921-47b7-9885-81897a3cf258",
+   "hash": "aa55a3a8242f05ecac6573b22fc9fae4821735a4efa7c9d338aadeb45b09a1d2",
+   "q": "A partir da década de 1970, durante o regime militar, o norte de Mato Grosso vivenciou uma profunda reconfiguração territorial e demográfica vinculada à expansão da fronteira agrícola e à política de ocupação amazônica. Esse processo foi marcado prioritariamente por:",
+   "a": [
+    "a atração de migrantes nordestinos pelo projeto da Transamazônica, que cruzou a bacia do rio Paraguai",
+    "a execução de projetos de colonização particular ao longo de rodovias federais como a BR-163",
+    "a criação de reservas extrativistas de seringa ao longo do vale do rio Guaporé, voltadas à borracha",
+    "a expansão cafeeira promovida por imigrantes europeus na Baixada Cuiabana, voltada ao mercado paulista"
+   ],
+   "c": 1,
+   "e": "A ocupação do norte mato-grossense a partir dos anos 1970 foi moldada pela abertura de grandes rodovias de integração (especialmente a BR-163, Cuiabá-Santarém) articulada à atuação de empresas privadas e cooperativas de colonização (colonização dirigida/particular), que planejaram e comercializaram glebas e fundaram núcleos urbanos (como Sinop, Sorriso, Lucas do Rio Verde e Alta Floresta), atraindo migrantes da Região Sul. A Transamazônica (BR-230) não passa por Mato Grosso nem cruza a bacia do rio Paraguai. As reservas de seringa no vale do Guaporé não foram o vetor central da fronteira agrícola moderna do norte, cuja ênfase estava na agropecuária e na colonização. E o motor socioeconômico da época foi a soja e a pecuária com colonos sulistas no médio-norte e norte, não o café de imigrantes europeus na Baixada Cuiabana."
+  },
+  {
+   "id": "c424651b-0980-44fe-a636-5f972a7c80b6",
+   "hash": "a45e96afacd696a14037aa23907b3de0bd0f7ee9a5430792bb8032eb3ca9258a",
+   "q": "Embora Vila Bela da Santíssima Trindade tenha sido fundada em 1752 para ser a sede político-administrativa da Capitania de Mato Grosso, ao longo dos séculos XVIII e XIX Cuiabá manteve-se como o polo mais dinâmico da região, culminando na transferência oficial da capital em 1835. Esse deslocamento do centro do poder para Cuiabá foi impulsionado pelo seguinte fator:",
+   "a": [
+    "A Coroa Portuguesa publicou decreto real determinando a mudança imediata para Cuiabá logo após a assinatura do Tratado de Santo Ildefonso.",
+    "A descoberta de diamantes no médio rio Paraguai deslocou o eixo da Capitania para o extremo norte, forçando o abandono da fronteira oeste.",
+    "Vila Bela foi totalmente destruída por ataques armados de forças espanholas durante os conflitos de demarcação de limites de 1777.",
+    "A decadência da mineração e da navegação mercantil em Vila Bela contrastava com o vigor econômico e demográfico de Cuiabá."
+   ],
+   "c": 3,
+   "e": "Vila Bela, apesar da posição estratégica junto à fronteira boliviana no rio Guaporé, enfrentava clima insalubre, febres endêmicas, isolamento e rápido esgotamento das lavras. Cuiabá permaneceu como centro comercial, populacional e de convergência de rotas fluviais e terrestres, o que levou à transferência definitiva da capital para Cuiabá em 1835. Não houve decreto real da Coroa Portuguesa após o Tratado de Santo Ildefonso: a mudança oficial ocorreu no Brasil Império, por lei provincial. A destruição total de Vila Bela por forças espanholas em 1777 é falsa, pois a vila continuou habitada e sediando órgãos da província. E a descoberta de diamantes que deslocaria o eixo para o extremo norte é descabida, já que a transferência foi para Cuiabá."
+  },
+  {
+   "id": "e1d77ae4-b9b9-4bdb-882c-921a4b198357",
+   "hash": "6a288ffed579960318f2e46077dfcf0becc5dc620a50894c5c7130ec59f1a729",
+   "q": "No Período Regencial brasileiro, eclodiu em Cuiabá, na noite de 30 de maio de 1834, o movimento violento conhecido como Rusga. No contexto político e social da Província de Mato Grosso na época, esse episódio teve como principal motivação:",
+   "a": [
+    "a expulsão em massa dos comerciantes ingleses e franceses estabelecidos às margens do rio Cuiabá, acusados de contrabando de diamantes",
+    "o sentimento antilusitano e a violência de facções liberais locais contra portugueses, a quem se atribuía influência excessiva",
+    "a submissão imediata de Cuiabá à capitania de Goiás, com a extinção provisória de seu parlamento e perda de representação política",
+    "a introdução de tropas confederadas norte-americanas para atuar como força de segurança pública nas áreas de mineração remanescentes"
+   ],
+   "c": 1,
+   "e": "A Rusga (1834) foi motivada pela exacerbação dos ânimos nacionalistas e antilusitanos durante a Regência: facções liberais exaltadas insuflaram a população e a tropa contra comerciantes e potentados de origem portuguesa radicados em Cuiabá, o que resultou em assassinatos e saques. Não houve expulsão de comerciantes ingleses e franceses por contrabando de diamantes. Não houve submissão de Cuiabá a Goiás nem extinção de parlamento. E não houve introdução de tropas confederadas norte-americanas, que só surgiriam com a Guerra de Secessão dos EUA, décadas depois."
+  }
+ ],
+ "inativar": []
+}

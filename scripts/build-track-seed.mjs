@@ -31,7 +31,7 @@ import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { auditTrack } from "./audit-questions.mjs";
-import { contentHash, isFixed, norm, seededShuffle, sql, sqlArr } from "./lib/track-content.mjs";
+import { contentHash, isFixed, norm, publishedOrder, sql, sqlArr } from "./lib/track-content.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const slug = process.argv[2] || "camara-cuiaba-2026";
@@ -59,9 +59,9 @@ function prepareQuestion(q, where) {
   seenHashes.set(hash, where);
   let alternativas = q.a;
   let correta = q.c;
-  const fixed = isFixed(q);
+  const fixed = !q.k && isFixed(q);
   if (!fixed) {
-    const order = seededShuffle(4, q.k || hash);
+    const order = publishedOrder(q, hash);
     alternativas = order.map((k) => q.a[k]);
     correta = order.indexOf(q.c);
   }

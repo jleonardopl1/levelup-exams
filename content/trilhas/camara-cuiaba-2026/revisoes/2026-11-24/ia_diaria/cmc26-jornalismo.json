@@ -1,0 +1,150 @@
+{
+  "slug": "cmc26-jornalismo",
+  "revisadas": 11,
+  "questions": [
+    {
+      "id": "e8d28e76-6c2d-4e04-9b97-bf9a6f211ced",
+      "hash": "932ea0ac72c75b801cf2c9f878bb9a62cd5254ed4b5831041ab1eeae3510accb",
+      "q": "A equipe de jornalismo da assessoria de comunicação de uma Câmara de Vereadores identificou uma postagem viral em redes sociais que exibia uma foto supostamente mostrando o plenário da Casa tomado por manifestantes durante a madrugada, com alegações de depredação do patrimônio público. Antes de emitir qualquer nota oficial ou esclarecimento à imprensa, a assessoria utilizou ferramentas de checagem e combate à desinformação (fact-checking). Assinale a técnica de verificação digital adequada para rastrear a origem da imagem e checar se ela foi publicada anteriormente na internet:",
+      "a": [
+        "A análise do número de compartilhamentos e curtidas, pois o grande alcance de uma imagem indica que ela é autêntica.",
+        "A verificação reversa de imagens, que mostra se a foto original é antiga, está fora de contexto ou foi manipulada.",
+        "A consulta ao perfil que fez a postagem viral, pois a identificação do autor confirma que a foto é mesmo do plenário.",
+        "A ampliação da resolução da foto em software de edição, para identificar o local e a data em que foi feita."
+      ],
+      "c": 1,
+      "e": "A busca reversa de imagens (reverse image search) é a ferramenta padrão de checagem de fatos para verificar a procedência de uma imagem, identificando sua primeira aparição na web, o contexto original e eventuais reutilizações enganosas. Engajamento (curtidas e compartilhamentos) não atesta veracidade: conteúdo falso também viraliza. Identificar quem postou não prova que a foto é do plenário nem mostra se ela já circulou antes. Ampliar a resolução em software de edição não revela local, data nem fonte original da imagem. Publicar material duvidoso, por sua vez, desrespeita os princípios básicos da apuração jornalística e da comunicação pública."
+    },
+    {
+      "id": "022ab099-ad00-4d6d-909f-7efa20c27c7d",
+      "hash": "de4097366ece5b3b75f77fbfaae18e6897ecc9e58e71948b243e12829e330823",
+      "q": "No âmbito da comunicação institucional de um Poder Legislativo Municipal, a cobertura jornalística dos debates e votações em plenário exige diretrizes bem definidas de conduta profissional. De acordo com os princípios da comunicação pública e o preceito constitucional da impessoalidade (art. 37, § 1º, da Constituição Federal), a atuação da equipe de comunicação da Câmara Municipal deve:",
+      "a": [
+        "A transmissão das sessões plenárias pelas plataformas oficiais é ato facultativo da presidência, podendo ser suspensa sem justificativa formal.",
+        "A cobertura dos trabalhos deve seguir a impessoalidade e o pluralismo, com visibilidade equilibrada às diferentes forças políticas.",
+        "A cobertura institucional deve se concentrar nos pronunciamentos da Mesa Diretora e das lideranças da base do governo municipal.",
+        "Os canais institucionais podem promover a imagem pessoal de vereadores específicos, desde que sejam autores de projetos sancionados."
+      ],
+      "c": 1,
+      "e": "A comunicação pública institucional do Poder Legislativo deve prestar contas à sociedade de forma impessoal, educativa, informativa e plural, garantindo que os debates entre maioria e minoria, bem como a diversidade partidária e de opiniões representadas no parlamento, sejam retratados com equilíbrio e sem viés de autopromoção pessoal ou governamental. A transmissão das sessões não é ato discricionário: decorre da publicidade dos atos legislativos. Restringir a cobertura à Mesa e à base do governo exclui a oposição e fere o pluralismo. Promover a imagem de vereadores específicos, ainda que autores de leis sancionadas, contraria a impessoalidade do art. 37, § 1º, da CF/88."
+    },
+    {
+      "id": "100d0348-b7e6-42e8-9215-eae08c053f43",
+      "hash": "a92018eaf211df6763c1bb357dece8bb37abf98665a4acd2084a1be165332048",
+      "q": "A respeito da Lei Federal nº 12.527/2011 (Lei de Acesso à Informação – LAI) e do princípio da transparência na administração pública municipal, assinale a afirmativa correta:",
+      "a": [
+        "O sigilo de documentos legislativos pode ser decretado de forma permanente pela Mesa Diretora quando tratarem de decisões administrativas internas.",
+        "A transparência ativa obriga o órgão a divulgar informações de interesse coletivo sem requerimento, como em seu sítio oficial.",
+        "A Lei Geral de Proteção de Dados proíbe a divulgação nominal dos vencimentos de agentes públicos em portais oficiais e em matérias jornalísticas.",
+        "O pedido feito ao Serviço de Informações ao Cidadão (SIC) exige que o requerente comprove interesse jurídico direto na informação."
+      ],
+      "c": 1,
+      "e": "A LAI consagra a transparência como regra e o sigilo como exceção, estabelecendo a distinção entre transparência ativa (dever de divulgar dados de interesse geral de ofício, sem necessidade de pedido, especialmente na internet - art. 8º) e transparência passiva (atendimento aos requerimentos formulados). Não se exige justificativa nem interesse jurídico direto para pedidos de informação (art. 10, § 3º). Não há sigilo perpétuo: a Mesa Diretora não pode decretar sigilo permanente de documentos por tratarem de decisões internas. A divulgação nominal de vencimentos de servidores públicos é legítima e obrigatória conforme jurisprudência do STF, de modo que a LGPD não a impede."
+    },
+    {
+      "id": "197fffc4-40a2-4e89-ad74-e6e7dc1f476f",
+      "hash": "1f0be4e448002b8203294a0d39313ea2832759341b5ad4c95573e68bf0a90860",
+      "q": "Nas teorias do jornalismo, os estudos que investigam as rotinas produtivas da redação, as restrições de tempo, a divisão do trabalho, a cultura profissional e os critérios operacionais de noticiabilidade (valores-notícia) inserem-se precipuamente na abordagem teórica do:",
+      "a": [
+        "O espiral do silêncio, que examina por que indivíduos deixam de expressar opiniões que percebem como minoritárias.",
+        "O gatekeeping, que analisa a seleção das notícias feita pelo editor individual, que decide o que passa e o que é barrado.",
+        "O newsmaking, que investiga a produção da notícia como construção social condicionada por rotinas e valores-notícia.",
+        "A teoria hipodérmica, que supõe que a mensagem atinge o público de modo direto, sem mediações cognitivas."
+      ],
+      "c": 2,
+      "e": "O newsmaking (estudos sobre a fabricação/construção da notícia), vertente sociológica consolidada a partir de autores como Gaye Tuchman, Mark Fishman e Mauro Wolf, analisa o jornalismo como uma atividade de produção e organização da realidade pautada por rotinas produtivas, restrições industriais, divisão burocrática de trabalho e aplicação sistemática de valores-notícia. O gatekeeping, embora pioneiro no estudo de seleção, focava originariamente a figura individual do editor/selecionador ('porteiro') e suas decisões de corte, e não o conjunto das rotinas da redação. A espiral do silêncio (Elisabeth Noelle-Neumann) pertence à teoria da comunicação e da opinião pública, tratando da conformidade social e do isolamento percebido. A teoria hipodérmica (ou da agulha hipodérmica) remonta aos primórdios das teorias dos efeitos diretos da comunicação de massa, não investigando as rotinas operacionais dos jornalistas."
+    },
+    {
+      "id": "2e1bbe66-ac74-46f8-8612-576a3fe7a0ad",
+      "hash": "c55e8cb192d507b2313c4aae51ce5cff8165d38c39ccc70245eb98503f7dc6e2",
+      "q": "A assessoria de comunicação de um Poder Legislativo Municipal desempenha papel estratégico na interlocução entre o parlamento, a sociedade e a imprensa. No relacionamento cotidiano com repórteres de veículos locais e nacionais, a conduta técnica e profissional da assessoria deve pautar-se por:",
+      "a": [
+        "Exigir dos repórteres externos a assinatura de termo de fidelidade editorial como condição para o credenciamento no plenário.",
+        "Priorizar a divulgação das emendas de vereadores da base do Executivo, deixando as da oposição para depois da sanção da lei.",
+        "Substituir o envio de notas e releases factuais pelo agendamento exclusivo de coletivas semanais de caráter sigiloso.",
+        "Tratar os veículos com equidade, informando com precisão a tramitação dos projetos e o acesso às fontes públicas."
+      ],
+      "c": 3,
+      "e": "O relacionamento da assessoria de imprensa de órgão público com a imprensa deve pautar-se pela impessoalidade, transparência, equidade no atendimento aos veículos (sem privilégios indevidos) e facilitação do acesso à informação sobre a tramitação de matérias e documentos oficiais. As demais violam esses princípios: favorecer apenas a base governista na divulgação das emendas fere a impessoalidade e a pluralidade; restringir a comunicação a coletivas sigilosas contraria a publicidade dos atos legislativos; e exigir fidelidade editorial atenta contra a liberdade de imprensa e o livre exercício profissional do jornalismo."
+    },
+    {
+      "id": "46743590-6017-46c7-94b5-692ad3325913",
+      "hash": "290812a97c9b34b44733de25342bed027588c3b2449e10f27bb65aefb5808682",
+      "q": "Na rotina de uma assessoria de comunicação pública, a elaboração e a distribuição de materiais informativos para os órgãos de imprensa constituem práticas diárias para divulgar atos, sessões e projetos do Poder Legislativo. O texto informativo de caráter jornalístico produzido pela assessoria de imprensa e encaminhado a jornalistas e redações para sugerir pautas ou fornecer dados sobre determinada ocorrência é denominado:",
+      "a": [
+        "Relatório de clipping",
+        "Briefing de comunicação",
+        "Press trip com jornalistas",
+        "Release de imprensa"
+      ],
+      "c": 3,
+      "e": "O press release (ou simplesmente release) é o texto redigido em estilo jornalístico enviado pelas assessorias de imprensa aos veículos de comunicação para sugerir pautas, divulgar eventos e prestar esclarecimentos institucionais. O clipping consiste na compilação, seleção e arquivamento das notícias publicadas na mídia sobre a instituição ou temas de seu interesse, e o relatório de clipping apenas reúne esse material. O briefing é um conjunto de instruções, dados e orientações preliminares repassado à equipe de comunicação ou a terceiros para a execução de um trabalho. A press trip corresponde a uma viagem organizada e custeada para levar repórteres a cobrir determinado evento ou localidade."
+    },
+    {
+      "id": "868ed902-3027-4f37-b1f5-2ff5e15f3d57",
+      "hash": "39d9fe0008f0c743042107d2357915d71c837258964423f74a7626c7f23daa1a",
+      "q": "Na produção jornalística, a correta classificação e aplicação dos gêneros textuais resguarda a transparência entre informação factual e manifestação de pontos de vista. No âmbito dos gêneros opinativos da imprensa, assinala-se como exemplo representativo:",
+      "a": [
+        "O editorial, texto assinado em primeira pessoa pelo repórter setorista, que expressa a opinião pessoal de quem o escreve.",
+        "A nota oficial, cujo propósito principal é defender com argumentos apaixonados as teses de um partido político.",
+        "O artigo de opinião, assinado por autor identificado, que expressa ponto de vista sem vincular o veículo.",
+        "A notícia, que registra o fato com neutralidade, limitada ao lide e sem qualquer contextualização posterior."
+      ],
+      "c": 2,
+      "e": "O artigo de opinião é um gênero marcadamente opinativo, subscrito por autor determinado (colunista, especialista ou convidado), que desenvolve argumentação sobre determinado tema sem que suas opiniões correspondam necessariamente à linha editorial oficial do veículo. O editorial, embora seja opinativo, representa a posição institucional do veículo e não é assinado por um repórter individual nem escrito em primeira pessoa do singular. A notícia é o gênero informativo por excelência, fundamentado na narrativa de fatos e acontecimentos de interesse público, não pertencendo aos gêneros opinativos (e não tem vedação à contextualização posterior). A nota oficial informativa é um gênero eminentemente de comunicação institucional e informativo/declaratório, e não deve, pela sua natureza impessoal e técnica, servir para proselitismo apaixonado partidário."
+    },
+    {
+      "id": "91217bcb-61be-4ce7-9c4b-c8793e79b734",
+      "hash": "370d802aa37b5063fab26d3f27145c2100a56d857587609e93b59ee4bc57b3a9",
+      "q": "No campo das teorias do jornalismo, diversos modelos explicativos investigam como os acontecimentos do mundo social são selecionados, filtrados e transformados em notícia pelas rotinas profissionais. O modelo teórico originado nos estudos pioneiros de David Manning White (1950), que investiga os critérios e as decisões de filtragem adotados pelos editores para barrar ou permitir o fluxo de informações que chegam à redação, corresponde à:",
+      "a": [
+        "Teoria da Espiral do Silêncio (opinião pública)",
+        "Teoria Crítica (Escola de Frankfurt, indústria cultural)",
+        "Teoria do Gatekeeping (seleção feita pelo editor)",
+        "Teoria do Espelho (notícia como reflexo da realidade)"
+      ],
+      "c": 2,
+      "e": "A Teoria do Gatekeeping (ou porteiro da redação), introduzida na sociologia por Kurt Lewin e aplicada ao jornalismo por David Manning White em 1950, investiga a ação dos editores e jornalistas como filtros ou cancelas que decidem quais mensagens passam e quais são barradas no fluxo informativo. A Teoria do Espelho afirma ingenuamente que as notícias refletem a realidade tal qual ela é, sem distorções nem mediações. A Teoria da Espiral do Silêncio, proposta por Elisabeth Noelle-Neumann, aborda a conformidade social e a tendência de indivíduos se calarem perante opiniões dominantes. A Teoria Crítica da Escola de Frankfurt examina a indústria cultural e a mercantilização da cultura e da comunicação."
+    },
+    {
+      "id": "9f781754-bc65-4ad1-ae1c-45cd0f59a860",
+      "hash": "c0b4a0660f3c05c11527e1d55f260823d130342e8a15b412d92c77d39c932daf",
+      "q": "Na cobertura jornalística do Poder Legislativo Municipal, o profissional de comunicação precisa compreender a distinção entre as diferentes espécies normativas e os trâmites do processo legislativo. Assinale a afirmativa correta sobre a tramitação dessas proposições:",
+      "a": [
+        "O projeto de lei ordinária que altera o Código de Posturas segue, após aprovado, para sanção ou veto do Prefeito.",
+        "A resolução que modifica o Regimento Interno da Câmara Municipal depende de sanção do Prefeito para entrar em vigor.",
+        "O decreto legislativo que concede título de cidadão benemérito deve ser promulgado pelo Prefeito Municipal.",
+        "A emenda à Lei Orgânica Municipal deve ser enviada ao Prefeito para sanção, tácita ou expressa, no prazo de quinze dias."
+      ],
+      "c": 0,
+      "e": "Os projetos de lei ordinária e complementar, após aprovação em plenário pela Câmara, são encaminhados ao Chefe do Poder Executivo (Prefeito) para sanção ou veto. Já as resoluções (atos de competência privativa de efeitos internos, como o Regimento Interno), os decretos legislativos (competência privativa de efeitos externos, como honrarias e julgamento de contas) e as emendas à Lei Orgânica são promulgados pela própria Mesa da Câmara Municipal, não passando por sanção ou veto do Executivo."
+    },
+    {
+      "id": "9fbda3bd-31c9-4eab-ab39-d0c8d867e685",
+      "hash": "1a76fa0b1b41fec62c0656b8920194d4fcd70bc59b502a7c2244d2b3b9405fb2",
+      "q": "A assessoria de imprensa no âmbito de uma Câmara Municipal constitui elo estratégico entre a instituição legislativa, os profissionais de imprensa e a sociedade. Dentre as funções regulares e legítimas desse setor no relacionamento com os órgãos de comunicação social, destaca-se:",
+      "a": [
+        "vetar a cobertura de veículos locais que mantenham linha editorial de oposição sistemática à Mesa Diretora.",
+        "submeter previamente os rascunhos das reportagens à chefia de gabinete dos vereadores citados para aprovação.",
+        "limitar a cobertura das sessões públicas das comissões aos veículos que mantenham contrato publicitário com a Casa.",
+        "atuar na interlocução com a imprensa, fornecendo informações apuradas, notas e subsídios com impessoalidade."
+      ],
+      "c": 3,
+      "e": "A função primordial da assessoria de imprensa institucional de um parlamento é facilitar a cobertura jornalística, atuando com impessoalidade, presteza e precisão técnica para fornecer pautas, releases, notas, estatísticas e subsídios fidedignos aos profissionais da imprensa. A prática de submeter previamente textos jornalísticos à censura ou aprovação de gabinetes viola os princípios do jornalismo público. Limitar o acesso às sessões públicas com base em vínculo contratual e vetar veículos pela linha editorial violam as garantias constitucionais de publicidade (art. 37 da CF/88) e de liberdade de informação jornalística (art. 220 da CF/88), configurando abuso e desvio de finalidade."
+    },
+    {
+      "id": "e9cea373-2b58-42e3-a0c3-9c6ceaca4d29",
+      "hash": "dbd8aef6d76fa1b8498e9a0c377dc2eeec09f2b07e38e83b5fc8713896000955",
+      "q": "O conceito de convergência midiática, amplamente debatido nos estudos contemporâneos de comunicação (notadamente a partir das contribuições de Henry Jenkins), transformou as práticas de comunicação institucional e jornalística no setor público. No contexto de uma Câmara Municipal moderna, a aplicação do modelo de convergência caracteriza-se:",
+      "a": [
+        "pela substituição das emissoras tradicionais de rádio e TV por redes sociais, dispensando a gestão pública de manter arquivos históricos.",
+        "pela centralização dos fluxos de comunicação em uma única diretoria partidária, para padronizar o posicionamento político da Casa.",
+        "pela integração entre TV legislativa, rádio web, portal e redes sociais, com conteúdos complementares e engajamento do cidadão.",
+        "pela cooperação exclusiva entre os poderes Executivo e Judiciário, sem participação popular direta na produção de conteúdo."
+      ],
+      "c": 2,
+      "e": "A convergência midiática, segundo Henry Jenkins, envolve o fluxo de conteúdos através de múltiplos suportes midiáticos, a cooperação entre múltiplos mercados e o comportamento migratório dos públicos. Na comunicação pública de uma Câmara, traduz-se na integração e complementariedade entre portal, rádio, TV legislativa e redes sociais, fomentando o engajamento cívico. A centralização partidária viola a impessoalidade e a natureza pública; a substituição de mídias e a eliminação de registros fere a memória e o acesso; e a comunicação pública é aberta à participação cidadã, não restrita à cooperação entre Executivo e Judiciário."
+    }
+  ],
+  "inativar": []
+}

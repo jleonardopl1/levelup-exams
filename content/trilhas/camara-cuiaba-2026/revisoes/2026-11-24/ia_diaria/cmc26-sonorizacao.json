@@ -1,0 +1,202 @@
+{
+  "slug": "cmc26-sonorizacao",
+  "revisadas": 14,
+  "questions": [
+    {
+      "id": "44d0cb0c-0efa-4a31-b822-f475be5acf07",
+      "hash": "4f2d70233adb47ec24ac31007537590f4ddd70d3d8d986995bd8c7d5d66fe5c7",
+      "q": "Na rotina de captação e arquivamento digital dos discursos parlamentares e votações na Câmara Municipal, a preservação documental e pericial exige a utilização de arquivos com máxima fidelidade e ausência de perdas por compressão psicoacústica. Para a gravação master de arquivo de longo prazo, o formato de áudio padrão do tipo linear e não comprimido (lossless / uncompressed) é:",
+      "a": [
+        "WAV em PCM linear, sem compressão.",
+        "AAC com codificação perceptual.",
+        "MP3 com taxa de bits constante.",
+        "WMA padrão com compressão de dados."
+      ],
+      "c": 0,
+      "e": "O formato WAV (Waveform Audio File Format), quando codificado em PCM (Pulse Code Modulation) linear, armazena as amostras de áudio na íntegra, sem compressão, garantindo a máxima fidelidade do sinal gravado; por isso é o padrão para preservação da memória documental, transcrições oficiais e restauração pericial. AAC, MP3 e WMA padrão utilizam compressão destrutiva (lossy), que elimina informações consideradas inaudíveis para reduzir o tamanho do arquivo, qualquer que seja a taxa de bits, o que inviabiliza seu uso como master documental."
+    },
+    {
+      "id": "50adf72c-4e07-47d9-8384-dbeab0be515d",
+      "hash": "f96a8d412359c7767f25a9973d9c7bea0a9fe20cffa52145a6677b14d4351302",
+      "q": "Para interligar diretamente um gravador digital estéreo a uma interface de áudio na cabine de controle da Câmara Municipal, garantindo transferência digital de dois canais sem perdas e sem conversões analógicas intermediárias, são interfaces e conectores padronizados para áudio digital de consumo/semiprofissional:",
+      "a": [
+        "RCA analógico e MIDI de 5 pinos.",
+        "BNC de vídeo e RJ-11 telefônico.",
+        "Toslink óptico e S/PDIF coaxial.",
+        "DMX-512 de luz e Speakon de potência."
+      ],
+      "c": 2,
+      "e": "O protocolo S/PDIF (Sony/Philips Digital Interface) transmite áudio digital estéreo em PCM sem compressão por conexão coaxial (conector RCA de 75 ohms) ou óptica (conector Toslink / EIAJ Optical). RCA usado em sinal analógico não é interface digital, e o MIDI transporta mensagens de controle e notas musicais, não fluxos de áudio. BNC de vídeo e RJ-11 telefônico servem a vídeo/sincronismo e telefonia. DMX-512 é para controle de iluminação cênica e Speakon liga amplificadores de potência às caixas."
+    },
+    {
+      "id": "57c73387-c703-41cb-8a7c-6fbb4f55182b",
+      "hash": "9cf1eeda1ce290ae02b0ee3670ae4e89c64371f81b707ad3a97b15cce12531e5",
+      "q": "Para a tribuna de discursos da Câmara Municipal, foi especificado um microfone condensador de padrão polar unidirecional (cardioide). Em relação à acústica e ao uso prático desse equipamento, o operador de sonorização deve estar ciente do efeito de proximidade, que se caracteriza por:",
+      "a": [
+        "A formação de laço de terra, com zumbido de 60 Hz, quando o orador se afasta da cápsula.",
+        "A inversão de polaridade do sinal, com cancelamento de fase quando é somado em mono.",
+        "O reforço das frequências graves à medida que o orador se aproxima da cápsula.",
+        "A atenuação brusca acima de 15 kHz, deixando a voz abafada quando o orador se aproxima."
+      ],
+      "c": 2,
+      "e": "O efeito de proximidade é inerente aos microfones direcionais (cardioides, supercardioides e bidirecionais, de gradiente de pressão): a resposta de baixas frequências (graves) se eleva à medida que a fonte sonora se aproxima da cápsula. Com a boca colada no microfone, a voz pode soar encorpada e pastosa, o que se corrige com filtro passa-altas (low-cut) na mesa. As demais estão erradas: laços de terra são falhas elétricas por diferença de potencial de aterramento entre equipamentos, sem relação com a distância do orador; a inversão de polaridade decorre de erro de fiação ou de microfones múltiplos em fase oposta; e o corte acima de 15 kHz não é o efeito de proximidade, que atua nos graves."
+    },
+    {
+      "id": "72eb9f7e-d092-41b7-9006-8e0080b35e0f",
+      "hash": "fc3b8a128d5920bb6e376b50dae09a6afa1ea6365962443d4f84110f87f93777",
+      "q": "Durante os testes de instalação e passagem de som em um plenário, o técnico de sonorização identifica uma frequência de realimentação acústica persistente em 2,5 kHz gerada pela reflexão no vidro da galeria sobre os microfones da Mesa Diretora. Para eliminar esse problema pontual com o menor impacto possível no timbre natural da voz dos parlamentares, o processador ou equalizador deve ser configurado com um filtro rejeitor de banda muito estreito (notch filter), cuja função técnica primordial é:",
+      "a": [
+        "Atenuar uma faixa muito estreita ao redor da frequência que realimenta.",
+        "Cortar todo o espectro abaixo de 500 Hz para evitar ressonância no gabinete da caixa.",
+        "Limitar o nível da saída master por compressão com razão de 1:1, sem mudar o timbre.",
+        "Elevar a faixa de 2,5 kHz com Q baixo para realçar a inteligibilidade da voz."
+      ],
+      "c": 0,
+      "e": "O filtro notch (rejeitor de faixa estreitíssima, com fator Q alto) atenua de forma cirúrgica uma frequência crítica pontual, a de realimentação (feedback), sem alterar de modo significativo as vizinhas e preservando a naturalidade e a inteligibilidade da voz. Cortar tudo abaixo de 500 Hz removeria fundamentais da voz e não trata a realimentação em 2,5 kHz; compressão com razão 1:1 não comprime nada; e elevar a faixa de 2,5 kHz com Q baixo realçaria justamente a frequência que realimenta, agravando a microfonia."
+    },
+    {
+      "id": "9d72e50a-d20d-4c0c-88f1-768a36f0a5f4",
+      "hash": "200c633812f306d4a052dba5ca45c967c0eeb5045841e214770b8d276cdb0e51",
+      "q": "Em uma audiência pública externa organizada pelo Poder Legislativo, a equipe técnica é encarregada de realizar a montagem da infraestrutura elétrica e de áudio sobre o palco e a área técnica. Considerando as normas de segurança em instalações elétricas (NR-10 e ABNT NBR 5410) e as boas práticas de imunidade eletromagnética no áudio profissional, a conduta técnica correta durante a montagem do cabeamento é:",
+      "a": [
+        "Seccionar o condutor de aterramento de proteção (PE) das tomadas dos amplificadores para extinguir zumbidos de 60 Hz.",
+        "Usar cabos de microfone com o mesmo diâmetro dos cabos de força trifásicos para equalizar a resistência de passagem.",
+        "Acondicionar cabos de sinal de áudio e de força no mesmo eletroduto fechado para otimizar a blindagem magnética mútua.",
+        "Separar os cabos de sinal de áudio dos cabos de força e, se o cruzamento for inevitável, fazê-lo em ângulo reto (90 graus)."
+      ],
+      "c": 3,
+      "e": "Cabos de sinal de áudio (sobretudo os de nível de microfone, de sinal muito baixo) devem seguir canaletas, eletrodutos ou rotas separadas dos condutores de energia de potência, para evitar indução eletromagnética e ruídos (hum de 60 Hz e harmônicos). Quando o cruzamento com cabos de força for inevitável, deve ocorrer em ângulo reto (90°), o que minimiza o acoplamento indutivo. Seccionar ou isolar o pino de terra (PE) é prática proibida e perigosa, pois elimina a proteção contra choque elétrico. Áudio e força no mesmo eletroduto causam severa interferência indutiva e violam as normas. Igualar o diâmetro de cabos de sinal e de alimentação trifásica não tem fundamento técnico."
+    },
+    {
+      "id": "000bc623-515d-4264-ad77-d7f89934f57c",
+      "hash": "d26bdc0d5668b881ce5bfaa0e1622e983c3061b47b1362b48bd08995421ef2e6",
+      "q": "No processamento dinâmico de sinais de áudio para plenários, transmissões e gravações legislativas, dois processadores essenciais são o compressor e o limiter. A respeito da distinção técnica fundamental entre a atuação do compressor e do limiter, assinale a afirmativa correta.",
+      "a": [
+        "O limiter atua exclusivamente nas frequências graves para conter ressonâncias, enquanto o compressor processa somente as médias e agudas.",
+        "O limiter usa razão moderada (ex.: 2:1) para atenuar gradualmente sinais fracos, enquanto o compressor impede que o sinal passe de um teto absoluto.",
+        "O compressor aumenta o ganho dos sinais acima do limiar, enquanto o limiter reduz o ganho apenas dos sinais abaixo do limiar de ruído.",
+        "O compressor reduz a faixa dinâmica acima de um limiar, e o limiter usa razão muito alta para impedir que picos passem de um teto."
+      ],
+      "c": 3,
+      "e": "O compressor reduz o ganho dos sinais que ultrapassam o limiar (threshold), aplicando uma razão (ratio) pré-configurada, geralmente entre 2:1 e 8:1, o que estreita a faixa dinâmica. O limiter é essencialmente um compressor extremo, com razão muito alta (normalmente de 10:1 ao infinito, brickwall) e ataque muito rápido, para impedir que qualquer pico ultrapasse um nível máximo (ceiling), prevenindo clipagem digital, distorção e sobrecarga de amplificadores e transmissores. As demais trocam os papéis: o limiter não se restringe aos graves nem o compressor às médias e agudas; razão moderada e atenuação de sinais fracos descrevem outro comportamento, e o teto absoluto é função do limiter; e aumentar o ganho acima do limiar ou reduzir apenas o que está abaixo do ruído descreve expansor/gate, não compressor e limiter."
+    },
+    {
+      "id": "0093f18c-8c46-4d80-b228-9c7c23e1009c",
+      "hash": "75115c853b35209772debae90fc656337a7897e8c540fbd9bdeb3f4d2512212a",
+      "q": "Durante o alinhamento do sistema de sonorização de um auditório legislativo, o técnico de som utiliza a seção de equalização paramétrica nos canais dos oradores para corrigir frequências ressonantes provocadas pela resposta de sala. Diferente de um equalizador gráfico tradicional com bandas fixas, o equalizador totalmente paramétrico disponibiliza o ajuste independente de três parâmetros fundamentais por banda, que são:",
+      "a": [
+        "tempo de ataque, tempo de liberação e limiar de chaveamento",
+        "impedância de saída, taxa de compressão e headroom de entrada",
+        "frequência central, ganho em dB e fator de qualidade (Q)",
+        "tempo de reverberação, coeficiente de absorção e clareza"
+      ],
+      "c": 2,
+      "e": "O equalizador totalmente paramétrico permite o controle contínuo e independente de três parâmetros em cada banda: frequência central (a frequência exata, em Hz, a ser trabalhada); ganho (boost/cut, a intensidade da amplificação ou atenuação, em dB); e fator de qualidade Q, ou largura de banda (a seletividade da curva). Tempo de ataque, liberação e limiar são parâmetros de processadores dinâmicos (compressores e gates). Impedância de saída, taxa de compressão e headroom misturam grandezas elétricas e dinâmicas alheias à equalização. Tempo de reverberação, coeficiente de absorção e clareza são grandezas da acústica de salas."
+    },
+    {
+      "id": "03d35049-19a0-432c-8bf5-97e66ba5ff0a",
+      "hash": "f014bd735460b990eff1e36f2483ffaa0ecf95d30029f3a718b9418e93f50c18",
+      "q": "Na modernização do plenário da Câmara Municipal, foi implantado um sistema de som com mesa de mixagem digital na cabine técnica e uma caixa de palco digital (digital stage box) próxima aos microfones dos vereadores. Para interligar esses dois equipamentos de forma bidirecional, transportando dezenas de canais de áudio com baixa latência e alta imunidade a interferências eletromagnéticas, o tipo de conector e meio físico padrão empregado é o:",
+      "a": [
+        "Cabo coaxial RG59 com conectores RCA, em nível de microfone não balanceado.",
+        "Cabo coaxial de 75 ohms com conectores BNC, em áudio digital AES3id.",
+        "Conector DIN de 5 pinos, com mensagens MIDI de controle de instrumentos.",
+        "Conector RJ45 em cabo de rede, com áudio sobre IP (como Dante ou AVB)."
+      ],
+      "c": 3,
+      "e": "Os sistemas modernos de áudio digital em plenários ligam a stage box digital à mesa por redes de áudio sobre IP (como Dante, AES50 ou AVB), em cabos de par trançado blindado Cat5e/Cat6 com conectores RJ45 (muitas vezes o robusto etherCON). O cabo coaxial RG59 com RCA, em nível de microfone não balanceado, não suporta dezenas de canais bidirecionais. O coaxial de 75 ohms com BNC em AES3id leva apenas um par estéreo por cabo, em um só sentido. O conector DIN de 5 pinos serve às mensagens de controle MIDI, não transporta múltiplos fluxos de áudio."
+    },
+    {
+      "id": "179c086b-d6b5-408e-a684-6743834edc55",
+      "hash": "edcb11025827a8a6d1bb8e7975dd1161e1c4c1a3fe0bf3b5a12f54a8577bf167",
+      "q": "Na bancada dos vereadores de uma Câmara Municipal, foram instalados microfones do tipo gooseneck (pescoço de ganso) com padrão polar cardioide. A principal característica funcional desse padrão de captação, que justifica sua ampla utilização em recintos legislativos, é:",
+      "a": [
+        "captar com sensibilidade idêntica os sons vindos de todas as direções",
+        "isolar a cápsula contra a radiofrequência emitida por telefones celulares",
+        "reduzir o nível de pressão sonora e atenuar os transientes de alta frequência",
+        "rejeitar sons que chegam pela parte traseira, como os da plateia"
+      ],
+      "c": 3,
+      "e": "O padrão polar cardioide é unidirecional: tem sensibilidade máxima no eixo frontal (0 grau) e máxima rejeição na parte traseira (180 graus). Em recintos legislativos, essa rejeição atenua ruídos da plateia, papéis na mesa e das caixas de sonorização, aumentando o ganho antes da microfonia. Captar com sensibilidade idêntica em todas as direções é o padrão omnidirecional. Isolar a cápsula contra radiofrequência confunde blindagem do transdutor com diretividade acústica. Reduzir o nível de pressão sonora e atenuar transientes descreve resposta dinâmica, e o padrão polar descreve a resposta direcional."
+    },
+    {
+      "id": "19eaffb0-a3cf-454d-8475-6c44bed98e97",
+      "hash": "f224f33f1050eb4534dba15d829764da68bd2af5284ce5d59cb129ae7cc81b49",
+      "q": "Na implantação de um sistema de sonorização integrado em rede para o plenário da Câmara Municipal, adotou-se o protocolo Dante (Audio over IP). Para garantir a integridade da transmissão dos pacotes de áudio digital entre a mesa e a caixa de palco (stage box), prevenindo latência irregular (jitter) e perdas de pacotes durante audiências públicas, a equipe de infraestrutura deve:",
+      "a": [
+        "ligar os equipamentos por cabos coaxiais de 50 ohms às entradas analógicas de pré-amplificador",
+        "empregar switches convencionais não gerenciáveis e desabilitar o QoS para evitar gargalos",
+        "utilizar cabos de par trançado Cat6 com etherCON e switches gerenciáveis compatíveis com QoS",
+        "alimentar a mesa e os switches em fases elétricas desvinculadas e sem condutor de proteção (terra)"
+      ],
+      "c": 2,
+      "e": "Redes de áudio profissional sobre IP, como o Dante, pedem cabos de par trançado de bom desempenho (Cat5e/Cat6, de preferência blindados, com conectores robustos como etherCON) e switches gerenciáveis compatíveis com Qualidade de Serviço (QoS) e IGMP Snooping, de preferência em arquitetura redundante (portas Primary e Secondary do Dante). As demais estão erradas: cabos coaxiais de 50 ohms ligados a pré-amplificadores analógicos não transportam rede Ethernet; desabilitar o QoS degrada a priorização dos pacotes PTP e de áudio do Dante; e operar sem condutor de proteção (terra) viola a NBR 5410 e põe em risco equipamentos e pessoas."
+    },
+    {
+      "id": "2132c0fd-0a11-40d0-bf76-65eb8f490210",
+      "hash": "2254e21bb4bdcb17ec91f49bc727a3d581a320b72796b5bb6c30a5db0b6d88b3",
+      "q": "Em projetos de sonorização de grandes plenários e auditórios de câmaras legislativas, a inteligibilidade da fala é o critério técnico prioritário. Para garantir que os ouvintes no fundo do recinto compreendam a fala sem perda de clareza e sem o efeito de eco causado pela diferença de tempo de chegada do som emitido pelas caixas frontais e pelas caixas de reforço intermediárias, o técnico deve:",
+      "a": [
+        "Aplicar equalização em V nos canais de fala, elevando graves e agudos para compensar a distância.",
+        "Elevar o ganho de entrada de cada canal aberto até que o fader principal chegue ao máximo.",
+        "Usar microfones omnidirecionais nas tribunas e bancadas para captar uniformemente o som da galeria.",
+        "Aplicar atraso (delay) às caixas de reforço para alinhá-las no tempo à caixa principal."
+      ],
+      "c": 3,
+      "e": "Em recintos compridos, o som das caixas frontais chega com atraso às fileiras traseiras. Se as caixas de reforço (delay towers) emitirem o som instantaneamente, o ouvinte recebe dois sinais defasados no tempo, o que destrói a inteligibilidade e gera eco ou borramento. O procedimento correto é aplicar atraso eletrônico (delay) às caixas de reforço, sincronizando a chegada do seu som com a frente de onda vinda do palco/mesa diretora. A equalização em V não corrige a diferença de tempo; elevar o ganho de entrada até levar o fader ao máximo tira a margem de ganho e favorece a microfonia; e microfones omnidirecionais captam também o som ambiente e das caixas, aumentando o risco de microfonia, sem resolver o eco."
+    },
+    {
+      "id": "2952c363-7643-4d31-b45c-f830df496be7",
+      "hash": "5239528eb42aaef07feef2076ed3d8c53f26fb7ed622103f8b60b3feee92a75d",
+      "q": "Na interligação digital de múltiplos equipamentos na cabine de transmissão da Câmara Municipal (mesa de som digital, processadores de efeitos em rack e interfaces de áudio gravadoras multipista), é necessário sincronizar as taxas de amostragem por meio de sinal Word Clock distribuído via cabos coaxiais de 75 ohms com conectores BNC. Para evitar reflexões de sinal digital na linha de clock que causem erros de jitter e estalos (clicks), a terminação resistiva de 75 ohms deve estar presente:",
+      "a": [
+        "Apenas no primeiro equipamento da cadeia, que gera o sinal de clock.",
+        "Em todos os equipamentos intermediários que possuam portas de word clock.",
+        "Exclusivamente nas interfaces analógico-digitais de entrada da mesa de som.",
+        "Apenas na extremidade final da linha, no último equipamento receptor."
+      ],
+      "c": 3,
+      "e": "Em linhas de distribuição de Word Clock (75 ohms, BNC), o resistor casador de 75 ohms deve ficar na extremidade final da linha, no último equipamento receptor (por exemplo, com conector T), para impedir o retorno de ondas refletidas que desestabilizam o clock. As conexões intermediárias devem ser de alta impedância (hi-Z, loop-through). Terminar todos os nós intermediários sobrecarrega o sinal e derruba sua amplitude; terminar apenas na fonte (o gerador de clock) não suprime a reflexão na extremidade receptora aberta; e terminar apenas as interfaces analógico-digitais da mesa ignora que a terminação depende da posição na linha, não do tipo de equipamento."
+    },
+    {
+      "id": "2962a5a9-1c36-4612-a3ae-cd041f1e09d0",
+      "hash": "ea719f6eab284c50bee854374a6ca27f10f982a576aa22d12ca63ff2ae2c1ae9",
+      "q": "Na modernização da infraestrutura do plenário da Câmara Municipal, os antigos multicabos analógicos pesados que ligavam o plenário à cabine de controle foram substituídos por um sistema de Áudio sobre IP (AoIP) operando sob o protocolo Dante. A principal vantagem operacional dessa tecnologia para instalações legislativas é a:",
+      "a": [
+        "capacidade de transportar dezenas de canais de áudio digital por um único cabo de rede",
+        "dispensa de conversores analógico-digitais, pois os microfones dinâmicos já emitem sinal digital",
+        "dispensa de sincronismo entre os equipamentos, pois cada nó opera com o seu próprio relógio",
+        "latência de transporte nula e imunidade total a falhas de switch ou de cabo de rede"
+      ],
+      "c": 0,
+      "e": "O Áudio sobre IP, como o Dante, usa infraestrutura Ethernet padrão (cabos Cat5e/Cat6) para transportar dezenas ou centenas de canais de áudio digital de alta resolução, sem compressão e com latência determinística muito baixa, por um único cabo, no lugar de calhas de cobre pesadas e caras, e ainda permite roteamento flexível por software. Microfones dinâmicos emitem sinal analógico, que precisa ser convertido (na stage box ou no microfone digital). Os sistemas AoIP dependem de sincronismo mestre de rede (protocolo PTP - Precision Time Protocol), logo cada nó não opera com relógio próprio. E nenhum sistema digital tem latência nula, e as redes exigem redundância para tolerar falhas."
+    },
+    {
+      "id": "49b4d505-644d-4aea-a6e7-02f63ee41568",
+      "hash": "6695c937191895500d40131729baede7a4f7fbbd127c42ff1413b00cf54c5463",
+      "q": "Durante a transmissão ao vivo de uma audiência pública da Câmara Municipal pelo canal oficial da instituição na internet, a equipe técnica de sonorização é responsável por entregar um sinal claro e inteligível aos espectadores remotos. Para garantir a conformidade técnica do áudio transmitido e evitar que os ouvintes tenham que alterar constantemente o volume de seus aparelhos, o operador deve:",
+      "a": [
+        "Monitorar a sonoridade integrada (LUFS) do programa e manter o nível dentro da norma de transmissão.",
+        "Desativar o controle automático de ganho e toda compressão na saída master para que a dinâmica chegue a 0 dBFS.",
+        "Aplicar equalização com realce superior a +12 dB acima de 10 kHz para compensar a perda do codec de vídeo.",
+        "Ajustar os faders principais no limite do clipping digital para forçar o trabalho dos limiters nos receptores."
+      ],
+      "c": 0,
+      "e": "Em transmissões ao vivo (broadcast e streaming), a medição e a normalização da sonoridade (loudness) na escala LUFS / LKFS, segundo ITU-R BS.1770, EBU R128 e ABNT NBR 15604, são o padrão técnico. Monitorar o Integrated Loudness (LUFS integrado do programa) mantém o nível médio percebido numa faixa confortável e padronizada (tipicamente em torno de -24 LUFS para TV ou entre -14 e -16 LUFS para plataformas de streaming web), evitando picos que provoquem clipping digital e quedas que tornem a fala inaudível. As demais estão erradas: desativar o AGC e toda compressão para atingir 0 dBFS causa distorção por sobrecarga digital; realce acima de +12 dB nos agudos provoca sibilância estridente e fadiga auditiva; e levar os faders ao limite do clipping gera distorção severa, em vez de contar com limiters nos receptores."
+    },
+    {
+      "id": "80b1f9c1-b51b-4673-b331-f03e07d89151",
+      "hash": "b9e3ae716be5704197d92fd1b7ffed51b0d953f92ac4d6964505fb4c209c6f6d",
+      "q": "Em uma sessão solene realizada no auditório da Câmara Municipal, foi necessário suspender temporariamente duas caixas acústicas nas estruturas metálicas (box truss) do palco. De acordo com as boas práticas de segurança na montagem de eventos e prevenção de acidentes, além do grampo (clamp) principal de fixação, é obrigatório utilizar como elemento secundário de segurança:",
+      "a": [
+        "Abraçadeiras de nylon (enforca-gato) ligando a alça plástica da caixa à canaleta elétrica.",
+        "Fios flexíveis de cobre com termorretrátil para absorver o impacto por deformação elástica.",
+        "Cabo de segurança de aço (safety wire) dimensionado para a carga, preso entre o olhal da caixa e a barra.",
+        "Fita isolante enrolada no ponto de ancoragem para atuar como fusível mecânico em caso de queda."
+      ],
+      "c": 2,
+      "e": "Todo equipamento suspenso em estruturas metálicas (truss / grid) deve ter amarração secundária redundante: cabo de aço de segurança (safety wire / safety cable) certificado e dimensionado para a carga estática e dinâmica da peça, com manilhas ou mosquetões de trava com rosca. Se o clamp principal falhar, o cabo retém o equipamento e impede a queda livre sobre operadores, oradores ou público. Abraçadeiras de nylon, fios de cobre e fita isolante não têm capacidade estrutural, certificação mecânica nem resistência dinâmica a impacto de queda, e constituem graves infrações de segurança, com risco de acidentes fatais."
+    }
+  ],
+  "inativar": []
+}

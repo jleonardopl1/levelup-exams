@@ -38,7 +38,8 @@
 "indireta do Município, como fundação pública municipal"
 ],
 "c": 0,
-"e": "A Câmara é órgão (sem personalidade jurídica própria) do Município, integrante do Poder Legislativo municipal e, portanto, da Administração direta. Não é autarquia nem fundação pública, entidades da Administração indireta dotadas de personalidade jurídica própria, e não integra o Poder Executivo, chefiado pelo Prefeito."
+"e": "A Câmara é órgão (sem personalidade jurídica própria) do Município, integrante do Poder Legislativo municipal e, portanto, da Administração direta. Não é autarquia nem fundação pública, entidades da Administração indireta dotadas de personalidade jurídica própria, e não integra o Poder Executivo, chefiado pelo Prefeito.",
+"k": "09a4dde2dd9d3460"
 },
 {
 "t": "Administração indireta",
@@ -90,7 +91,8 @@
 "só podem ser anulados por decisão do Poder Judiciário"
 ],
 "c": 0,
-"e": "A presunção é relativa (juris tantum): admite prova em contrário pelo interessado, a quem cabe o ônus de demonstrar o vício. Por isso não é absoluta, não transfere à Administração o ônus de provar a validade do ato e não impede que a própria Administração anule seus atos ilegais (autotutela, Súmula 473 do STF)."
+"e": "A presunção é relativa (juris tantum): admite prova em contrário pelo interessado, a quem cabe o ônus de demonstrar o vício. Por isso não é absoluta, não transfere à Administração o ônus de provar a validade do ato e não impede que a própria Administração anule seus atos ilegais (autotutela, Súmula 473 do STF).",
+"k": "f3df97dbb09ece89"
 },
 {
 "t": "Atos administrativos",
@@ -155,7 +157,8 @@
 "objetiva, vedado o regresso contra o servidor, ainda que haja dolo"
 ],
 "c": 0,
-"e": "Art. 37, § 6º, da CF: teoria do risco administrativo. A pessoa jurídica responde objetivamente pelos danos que seus agentes, nessa qualidade, causarem a terceiros, sem que a vítima precise provar culpa, e fica assegurado o direito de regresso contra o servidor nos casos de dolo ou culpa. A ação é proposta contra a pessoa jurídica, e não contra o servidor, que responde apenas regressivamente (STF, Tema 940)."
+"e": "Art. 37, § 6º, da CF: teoria do risco administrativo. A pessoa jurídica responde objetivamente pelos danos que seus agentes, nessa qualidade, causarem a terceiros, sem que a vítima precise provar culpa, e fica assegurado o direito de regresso contra o servidor nos casos de dolo ou culpa. A ação é proposta contra a pessoa jurídica, e não contra o servidor, que responde apenas regressivamente (STF, Tema 940).",
+"k": "72045847d64eba57"
 },
 {
 "t": "Direitos fundamentais",
@@ -168,7 +171,8 @@
 "em caso de flagrante delito ou desastre, para prestar socorro ou, durante o dia, por ordem de CPI"
 ],
 "c": 0,
-"e": "Art. 5º, XI, da CF. A ordem judicial só pode ser cumprida durante o dia, e não a qualquer hora. A entrada por ordem de autoridade policial, sem determinação judicial, não é admitida (reserva de jurisdição); pelo mesmo motivo, a CPI, apesar de seus poderes de investigação, não pode determinar a entrada em domicílio sem consentimento (STF)."
+"e": "Art. 5º, XI, da CF. A ordem judicial só pode ser cumprida durante o dia, e não a qualquer hora. A entrada por ordem de autoridade policial, sem determinação judicial, não é admitida (reserva de jurisdição); pelo mesmo motivo, a CPI, apesar de seus poderes de investigação, não pode determinar a entrada em domicílio sem consentimento (STF).",
+"k": "656edc4dc5912f6c"
 },
 {
 "t": "Direitos fundamentais",
@@ -194,7 +198,8 @@
 "aquelas que tratem da remuneração individualizada de cada servidor público"
 ],
 "c": 0,
-"e": "Art. 5º, XXXIII, da CF, regulamentado pela Lei de Acesso à Informação (Lei 12.527/2011). A única ressalva constitucional é o sigilo imprescindível à segurança da sociedade e do Estado; o mero interesse da Administração não justifica negar a informação. Contratos, licitações e despesas são informações de interesse coletivo, e o STF considera legítima a divulgação dos nomes dos servidores e de suas remunerações (Tema 483)."
+"e": "Art. 5º, XXXIII, da CF, regulamentado pela Lei de Acesso à Informação (Lei 12.527/2011). A única ressalva constitucional é o sigilo imprescindível à segurança da sociedade e do Estado; o mero interesse da Administração não justifica negar a informação. Contratos, licitações e despesas são informações de interesse coletivo, e o STF considera legítima a divulgação dos nomes dos servidores e de suas remunerações (Tema 483).",
+"k": "d2bae10776a81311"
 },
 {
 "t": "Direitos sociais",
@@ -207,7 +212,8 @@
 "educação, lazer, previdência social, moradia e herança"
 ],
 "c": 0,
-"e": "O art. 6º lista educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência social, proteção à maternidade e à infância e assistência aos desamparados. Propriedade, herança e liberdade de reunião são direitos individuais do art. 5º, e não direitos sociais do art. 6º."
+"e": "O art. 6º lista educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência social, proteção à maternidade e à infância e assistência aos desamparados. Propriedade, herança e liberdade de reunião são direitos individuais do art. 5º, e não direitos sociais do art. 6º.",
+"k": "6e2d25b94727f655"
 },
 {
 "t": "Cidadania - direitos políticos",
@@ -220,7 +226,8 @@
 "os conscritos em serviço, os maiores de 70 anos e os maiores de 16 e menores de 18 anos"
 ],
 "c": 0,
-"e": "Art. 14, § 1º, II, da CF: facultativos para os analfabetos, os maiores de 70 anos (e não de 60) e os maiores de 16 e menores de 18 anos. São obrigatórios para os maiores de 18 anos. Menores de 16 anos não podem se alistar, e os conscritos, durante o serviço militar obrigatório, são inalistáveis (art. 14, § 2º)."
+"e": "Art. 14, § 1º, II, da CF: facultativos para os analfabetos, os maiores de 70 anos (e não de 60) e os maiores de 16 e menores de 18 anos. São obrigatórios para os maiores de 18 anos. Menores de 16 anos não podem se alistar, e os conscritos, durante o serviço militar obrigatório, são inalistáveis (art. 14, § 2º).",
+"k": "79d91f5b47fc8242"
 },
 {
 "t": "CF - art. 37",
@@ -233,7 +240,8 @@
 "até 2 anos, vedada qualquer prorrogação do prazo"
 ],
 "c": 0,
-"e": "Art. 37, III, da CF: o prazo de validade do concurso é de até 2 anos, prorrogável uma única vez, por igual período. Não há prazo de 4 anos, a prorrogação não é vedada e não pode ser repetida."
+"e": "Art. 37, III, da CF: o prazo de validade do concurso é de até 2 anos, prorrogável uma única vez, por igual período. Não há prazo de 4 anos, a prorrogação não é vedada e não pode ser repetida.",
+"k": "c73a34899bb5a13e"
 },
 {
 "t": "CF - art. 37",
@@ -246,7 +254,8 @@
 "cargo efetivo de nível médio, mediante simples indicação da Mesa Diretora"
 ],
 "c": 0,
-"e": "Art. 37, II, da CF: a exceção ao concurso é o cargo em comissão declarado em lei de livre nomeação e exoneração. Cargos efetivos, de qualquer nível, exigem concurso e não podem ser providos por indicação. Estatais também precisam de concurso para empregos públicos."
+"e": "Art. 37, II, da CF: a exceção ao concurso é o cargo em comissão declarado em lei de livre nomeação e exoneração. Cargos efetivos, de qualquer nível, exigem concurso e não podem ser providos por indicação. Estatais também precisam de concurso para empregos públicos.",
+"k": "73cc100bd0dea0f2"
 },
 {
 "t": "CF - art. 37",
@@ -259,7 +268,8 @@
 "será exercido sem limites até a edição da lei regulamentadora"
 ],
 "c": 0,
-"e": "Art. 37, VII, da CF (redação da EC 19/1998): o direito de greve será exercido nos termos e nos limites definidos em lei específica, e não em lei complementar. O direito é assegurado ao servidor civil (a proibição de greve atinge os militares, art. 142, § 3º, IV). Na ausência de lei, o STF determinou a aplicação da Lei 7.783/1989, no que couber (MI 670, 708 e 712), de modo que a greve não é exercida sem limites."
+"e": "Art. 37, VII, da CF (redação da EC 19/1998): o direito de greve será exercido nos termos e nos limites definidos em lei específica, e não em lei complementar. O direito é assegurado ao servidor civil (a proibição de greve atinge os militares, art. 142, § 3º, IV). Na ausência de lei, o STF determinou a aplicação da Lei 7.783/1989, no que couber (MI 670, 708 e 712), de modo que a greve não é exercida sem limites.",
+"k": "b133c7700973adc3"
 },
 {
 "t": "CF - art. 37",
@@ -272,7 +282,8 @@
 "suspensão dos direitos políticos, aposentadoria compulsória, indisponibilidade dos bens e ressarcimento ao erário, sem prejuízo da ação penal"
 ],
 "c": 0,
-"e": "Art. 37, § 4º, da CF: suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e ressarcimento ao erário, na forma e gradação previstas em lei, sem prejuízo da ação penal cabível. A CF veda a cassação de direitos políticos (art. 15); as sanções não dependem de condenação penal; e a aposentadoria compulsória não está entre as consequências do § 4º. A Lei 8.429/1992 (alterada pela Lei 14.230/2021) regulamenta o dispositivo."
+"e": "Art. 37, § 4º, da CF: suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e ressarcimento ao erário, na forma e gradação previstas em lei, sem prejuízo da ação penal cabível. A CF veda a cassação de direitos políticos (art. 15); as sanções não dependem de condenação penal; e a aposentadoria compulsória não está entre as consequências do § 4º. A Lei 8.429/1992 (alterada pela Lei 14.230/2021) regulamenta o dispositivo.",
+"k": "0bd77e3adaf19833"
 },
 {
 "t": "CF - art. 39 a 41",
@@ -285,7 +296,8 @@
 "a aprovação em nova prova de conhecimentos ao fim do estágio probatório"
 ],
 "c": 0,
-"e": "Art. 41, § 4º, da CF: como condição para a aquisição da estabilidade, é obrigatória a avaliação especial de desempenho por comissão instituída para essa finalidade, e não por avaliação feita só pela chefia imediata. A CF não exige curso de formação nem nova prova de conhecimentos para a estabilidade."
+"e": "Art. 41, § 4º, da CF: como condição para a aquisição da estabilidade, é obrigatória a avaliação especial de desempenho por comissão instituída para essa finalidade, e não por avaliação feita só pela chefia imediata. A CF não exige curso de formação nem nova prova de conhecimentos para a estabilidade.",
+"k": "c4d8c38e715f7694"
 },
 {
 "t": "CF - art. 41",
@@ -298,7 +310,8 @@
 "com remuneração proporcional ao tempo de serviço, pelo prazo máximo de dois anos"
 ],
 "c": 0,
-"e": "Art. 41, § 3º, da CF: extinto o cargo ou declarada sua desnecessidade, o servidor estável ficará em disponibilidade, com remuneração proporcional ao tempo de serviço, até seu adequado aproveitamento em outro cargo. A remuneração não é integral nem suprimida, e a CF não fixa prazo máximo para a disponibilidade."
+"e": "Art. 41, § 3º, da CF: extinto o cargo ou declarada sua desnecessidade, o servidor estável ficará em disponibilidade, com remuneração proporcional ao tempo de serviço, até seu adequado aproveitamento em outro cargo. A remuneração não é integral nem suprimida, e a CF não fixa prazo máximo para a disponibilidade.",
+"k": "2e886c9b204680cb"
 },
 {
 "t": "Poder Legislativo Municipal",
@@ -311,7 +324,8 @@
 "responsável por julgar os vereadores nas infrações penais comuns"
 ],
 "c": 0,
-"e": "Art. 15 da LOM de Cuiabá: a Mesa dirige os trabalhos legislativos e administrativos da Câmara. Votar as proposições cabe ao Plenário, órgão deliberativo. A sanção cabe ao Prefeito. O julgamento de vereadores por infrações penais comuns cabe ao Poder Judiciário."
+"e": "Art. 15 da LOM de Cuiabá: a Mesa dirige os trabalhos legislativos e administrativos da Câmara. Votar as proposições cabe ao Plenário, órgão deliberativo. A sanção cabe ao Prefeito. O julgamento de vereadores por infrações penais comuns cabe ao Poder Judiciário.",
+"k": "6770d532c52654da"
 },
 {
 "t": "Poder Legislativo Municipal",
@@ -324,7 +338,8 @@
 "o espaço físico reservado ao público que acompanha as sessões da Câmara"
 ],
 "c": 0,
-"e": "O Plenário é o órgão máximo de deliberação, que vota as proposições, constituído pela reunião dos vereadores em exercício. A condução dos trabalhos cabe à Mesa Diretora; o parecer técnico sobre as proposições cabe às comissões; e o espaço reservado ao público não se confunde com o Plenário como órgão."
+"e": "O Plenário é o órgão máximo de deliberação, que vota as proposições, constituído pela reunião dos vereadores em exercício. A condução dos trabalhos cabe à Mesa Diretora; o parecer técnico sobre as proposições cabe às comissões; e o espaço reservado ao público não se confunde com o Plenário como órgão.",
+"k": "b05f1a86287b83bd"
 },
 {
 "t": "Comissões",
@@ -350,7 +365,8 @@
 "são compostas por todos os vereadores e presididas pelo Presidente da Câmara"
 ],
 "c": 0,
-"e": "Comissões temporárias são criadas para fins específicos e se extinguem quando cumprida sua finalidade ou esgotado seu prazo, sem subsistir obrigatoriamente até o fim da legislatura. Integrar a estrutura permanente e opinar sobre matérias de sua área é próprio das comissões permanentes. Nenhuma comissão é composta por todos os vereadores. Exemplos: CPI, comissão especial, processante e de representação."
+"e": "Comissões temporárias são criadas para fins específicos e se extinguem quando cumprida sua finalidade ou esgotado seu prazo, sem subsistir obrigatoriamente até o fim da legislatura. Integrar a estrutura permanente e opinar sobre matérias de sua área é próprio das comissões permanentes. Nenhuma comissão é composta por todos os vereadores. Exemplos: CPI, comissão especial, processante e de representação.",
+"k": "2726a4afd6191297"
 },
 {
 "t": "Processo legislativo",
@@ -363,7 +379,8 @@
 "o Chefe do Executivo discorda do projeto de lei e o devolve ao Legislativo"
 ],
 "c": 0,
-"e": "A sanção é a concordância do Chefe do Executivo com o projeto aprovado pelo Legislativo. A aprovação pelo Legislativo é a fase de discussão e votação, anterior à sanção; a discordância do Executivo é o veto; dar conhecimento da lei pelo órgão oficial é a publicação. Após a sanção (expressa ou tácita) vêm a promulgação e a publicação."
+"e": "A sanção é a concordância do Chefe do Executivo com o projeto aprovado pelo Legislativo. A aprovação pelo Legislativo é a fase de discussão e votação, anterior à sanção; a discordância do Executivo é o veto; dar conhecimento da lei pelo órgão oficial é a publicação. Após a sanção (expressa ou tácita) vêm a promulgação e a publicação.",
+"k": "33876ef2862d7ca8"
 },
 {
 "t": "Processo legislativo",
@@ -376,7 +393,8 @@
 "recusar o projeto aprovado, no todo ou em parte, com motivação"
 ],
 "c": 0,
-"e": "Promulgação atesta que a ordem jurídica foi inovada, declarando a existência da lei e determinando seu cumprimento. Concordar com o projeto aprovado é a sanção; recusá-lo, no todo ou em parte, é o veto; a publicação dá conhecimento e marca o início da vigência (salvo vacatio legis)."
+"e": "Promulgação atesta que a ordem jurídica foi inovada, declarando a existência da lei e determinando seu cumprimento. Concordar com o projeto aprovado é a sanção; recusá-lo, no todo ou em parte, é o veto; a publicação dá conhecimento e marca o início da vigência (salvo vacatio legis).",
+"k": "3cc353c39c780b45"
 },
 {
 "t": "Processo legislativo",
@@ -441,7 +459,8 @@
 "constar da parte preliminar da lei, junto à ementa e ao preâmbulo"
 ],
 "c": 0,
-"e": "Art. 9º da LC 95/1998 (redação da LC 107/2001): a cláusula de revogação deverá enumerar, expressamente, as leis ou disposições legais revogadas. A fórmula genérica 'revogam-se as disposições em contrário' não atende à exigência, e a cláusula não é substituída pela revogação tácita. Ela integra a parte final da lei (art. 3º, III), e não a parte preliminar."
+"e": "Art. 9º da LC 95/1998 (redação da LC 107/2001): a cláusula de revogação deverá enumerar, expressamente, as leis ou disposições legais revogadas. A fórmula genérica 'revogam-se as disposições em contrário' não atende à exigência, e a cláusula não é substituída pela revogação tácita. Ela integra a parte final da lei (art. 3º, III), e não a parte preliminar.",
+"k": "75044c99d3fa177b"
 },
 {
 "t": "Técnica legislativa - LC 95/1998",
@@ -467,7 +486,8 @@
 "clareza, precisão, objetividade, concisão, impessoalidade e coloquialidade"
 ],
 "c": 0,
-"e": "O Manual (3ª ed.) lista como atributos: clareza e precisão, objetividade, concisão, coesão e coerência, impessoalidade, formalidade e padronização, e uso da norma-padrão. Esses atributos garantem a compreensão uniforme e a impessoalidade das comunicações oficiais. Pessoalidade, subjetividade e coloquialidade contrariam a impessoalidade, a objetividade e a formalidade exigidas."
+"e": "O Manual (3ª ed.) lista como atributos: clareza e precisão, objetividade, concisão, coesão e coerência, impessoalidade, formalidade e padronização, e uso da norma-padrão. Esses atributos garantem a compreensão uniforme e a impessoalidade das comunicações oficiais. Pessoalidade, subjetividade e coloquialidade contrariam a impessoalidade, a objetividade e a formalidade exigidas.",
+"k": "eef74093e8ff1ed9"
 },
 {
 "t": "Redação oficial",
@@ -493,7 +513,8 @@
 "autoridades de mesma hierarquia, sendo dispensado o fecho para as inferiores"
 ],
 "c": 0,
-"e": "Pelo Manual (3ª ed.), 'Atenciosamente' serve às autoridades de mesma hierarquia, de hierarquia inferior e aos demais casos. Apenas dois fechos são usados nas comunicações oficiais: 'Respeitosamente' e 'Atenciosamente'. As comunicações a autoridades estrangeiras ficam fora dessa fórmula, pois seguem rito e tradição próprios, e não há dispensa de fecho para autoridades de hierarquia inferior."
+"e": "Pelo Manual (3ª ed.), 'Atenciosamente' serve às autoridades de mesma hierarquia, de hierarquia inferior e aos demais casos. Apenas dois fechos são usados nas comunicações oficiais: 'Respeitosamente' e 'Atenciosamente'. As comunicações a autoridades estrangeiras ficam fora dessa fórmula, pois seguem rito e tradição próprios, e não há dispensa de fecho para autoridades de hierarquia inferior.",
+"k": "07bda2d1b71f6fb1"
 },
 {
 "t": "Redação oficial",
@@ -532,7 +553,8 @@
 "usar o fecho 'Atenciosamente' para autoridade de mesma hierarquia"
 ],
 "c": 0,
-"e": "Pronomes de tratamento exigem concordância na 3ª pessoa ('Vossa Excelência sabe'); concordar na 2ª pessoa do plural ('Vossa Excelência sabeis') é inadequado. São adequados: usar a 3ª pessoa com pronomes de tratamento, identificar o signatário com nome e cargo e usar 'Atenciosamente' para autoridade de mesma hierarquia."
+"e": "Pronomes de tratamento exigem concordância na 3ª pessoa ('Vossa Excelência sabe'); concordar na 2ª pessoa do plural ('Vossa Excelência sabeis') é inadequado. São adequados: usar a 3ª pessoa com pronomes de tratamento, identificar o signatário com nome e cargo e usar 'Atenciosamente' para autoridade de mesma hierarquia.",
+"k": "7f90c0895ddef144"
 },
 {
 "t": "Redação oficial - ata",
@@ -545,7 +567,8 @@
 "registrar os fatos com as opiniões do redator sobre a atuação dos oradores"
 ],
 "c": 0,
-"e": "A ata é documento de valor jurídico: registra os fatos de forma sucinta e fiel, sem rasuras e sem espaços em branco, com números preferencialmente por extenso. Corrige-se erro com 'digo' ou 'em tempo', sem rasuras, ainda que rubricadas. Linhas em branco permitiriam acréscimos posteriores, e o redator não emite opiniões pessoais sobre os oradores."
+"e": "A ata é documento de valor jurídico: registra os fatos de forma sucinta e fiel, sem rasuras e sem espaços em branco, com números preferencialmente por extenso. Corrige-se erro com 'digo' ou 'em tempo', sem rasuras, ainda que rubricadas. Linhas em branco permitiriam acréscimos posteriores, e o redator não emite opiniões pessoais sobre os oradores.",
+"k": "89c4c4d79bfc1c25"
 },
 {
 "t": "Redação oficial - requerimento",
@@ -571,7 +594,8 @@
 "convocar os interessados para reunião, indicando data, horário e pauta"
 ],
 "c": 0,
-"e": "O relatório expõe, de forma organizada, fatos, atividades ou resultados apurados, podendo conter conclusões e recomendações (ex.: relatório de comissão ou de gestão). Certificar fato constante de assentamentos é próprio da certidão; transmitir ordens a subordinados, da ordem de serviço; convocar para reunião, da convocação."
+"e": "O relatório expõe, de forma organizada, fatos, atividades ou resultados apurados, podendo conter conclusões e recomendações (ex.: relatório de comissão ou de gestão). Certificar fato constante de assentamentos é próprio da certidão; transmitir ordens a subordinados, da ordem de serviço; convocar para reunião, da convocação.",
+"k": "47edde4c134df01e"
 },
 {
 "t": "Arquivologia",
@@ -623,7 +647,8 @@
 "recebimento, registro, distribuição, expedição e arquivamento permanente de documentos"
 ],
 "c": 0,
-"e": "O protocolo controla a entrada, a movimentação e a saída de documentos: recebimento, classificação, registro, distribuição, controle da tramitação e expedição. Restauração é atividade de conservação; a eliminação decorre da avaliação documental (tabela de temporalidade); e a guarda permanente cabe ao arquivo permanente, não ao protocolo."
+"e": "O protocolo controla a entrada, a movimentação e a saída de documentos: recebimento, classificação, registro, distribuição, controle da tramitação e expedição. Restauração é atividade de conservação; a eliminação decorre da avaliação documental (tabela de temporalidade); e a guarda permanente cabe ao arquivo permanente, não ao protocolo.",
+"k": "4c6feea5a50d7091"
 },
 {
 "t": "Arquivologia - métodos",
@@ -649,7 +674,8 @@
 "manter as folhas unidas com clipes metálicos para evitar extravios"
 ],
 "c": 0,
-"e": "A conservação preventiva atua sobre o ambiente e o acondicionamento: controlar temperatura e umidade, evitar luz solar direta e usar materiais adequados de acondicionamento. Clipes enferrujam, fitas adesivas mancham e a plastificação é irreversível e prejudicial."
+"e": "A conservação preventiva atua sobre o ambiente e o acondicionamento: controlar temperatura e umidade, evitar luz solar direta e usar materiais adequados de acondicionamento. Clipes enferrujam, fitas adesivas mancham e a plastificação é irreversível e prejudicial.",
+"k": "a181aba54dfe01f9"
 },
 {
 "t": "Contabilidade pública - orçamento",
@@ -662,7 +688,8 @@
 "Plano Plurianual, Lei de Diretrizes Orçamentárias e Relatório de Gestão Fiscal"
 ],
 "c": 0,
-"e": "PPA (médio prazo, 4 anos), LDO (metas e prioridades, orienta a LOA) e LOA (orçamento anual) são as leis do art. 165 da CF. O Plano Diretor é instrumento da política urbana (art. 182); a Lei de Responsabilidade Fiscal (LC 101/2000) é norma geral de finanças públicas, e o Relatório de Gestão Fiscal é instrumento de transparência previsto nela."
+"e": "PPA (médio prazo, 4 anos), LDO (metas e prioridades, orienta a LOA) e LOA (orçamento anual) são as leis do art. 165 da CF. O Plano Diretor é instrumento da política urbana (art. 182); a Lei de Responsabilidade Fiscal (LC 101/2000) é norma geral de finanças públicas, e o Relatório de Gestão Fiscal é instrumento de transparência previsto nela.",
+"k": "a3ddc2ae300d923b"
 },
 {
 "t": "Contabilidade pública - receita",
@@ -727,7 +754,8 @@
 "mobiliário ajustável, pausas regulares e horas extras habituais"
 ],
 "c": 0,
-"e": "Mobiliário ajustável, pausas regulares e postura adequada seguem a NR-17 (Ergonomia), que trata da adaptação das condições de trabalho às características psicofisiológicas dos trabalhadores. Jornada contínua sem pausas, cadeira sem regulagem e horas extras habituais aumentam a sobrecarga e o risco de LER/DORT."
+"e": "Mobiliário ajustável, pausas regulares e postura adequada seguem a NR-17 (Ergonomia), que trata da adaptação das condições de trabalho às características psicofisiológicas dos trabalhadores. Jornada contínua sem pausas, cadeira sem regulagem e horas extras habituais aumentam a sobrecarga e o risco de LER/DORT.",
+"k": "805c64dd72e7ac45"
 },
 {
 "t": "Higiene e segurança do trabalho",
@@ -753,7 +781,8 @@
 "encaminhá-lo ao gabinete do Presidente da Câmara, único autorizado a informar"
 ],
 "c": 0,
-"e": "A tramitação de proposições é informação pública (transparência ativa, Lei 12.527/2011): cabe consultar o sistema, informar com clareza a situação e orientar o cidadão sobre como acompanhar a tramitação. Não há sigilo da tramitação até a votação; são vedadas exigências relativas aos motivos do pedido de informação de interesse público (art. 10, § 3º, da Lei 12.527/2011); e não há razão para remeter ao Presidente da Câmara um atendimento que o próprio setor pode prestar."
+"e": "A tramitação de proposições é informação pública (transparência ativa, Lei 12.527/2011): cabe consultar o sistema, informar com clareza a situação e orientar o cidadão sobre como acompanhar a tramitação. Não há sigilo da tramitação até a votação; são vedadas exigências relativas aos motivos do pedido de informação de interesse público (art. 10, § 3º, da Lei 12.527/2011); e não há razão para remeter ao Presidente da Câmara um atendimento que o próprio setor pode prestar.",
+"k": "a6bb079f9447eddf"
 }
 ]
 }

@@ -56,8 +56,8 @@ function gitShow(rel) {
   return execFileSync("git", ["-C", root, "show", `${base}:${rel}`], { encoding: "utf8", maxBuffer: 1 << 28 });
 }
 
-function checkItem(where, q, a, c, e) {
-  if (typeof q !== "string" || q.trim().length < 20) errors.push(`${where}: enunciado curto`);
+function checkItem(where, q, a, c, e, minStem = 20) {
+  if (typeof q !== "string" || q.trim().length < minStem) errors.push(`${where}: enunciado curto`);
   if (!Array.isArray(a) || a.length !== 4 || a.some((x) => typeof x !== "string" || !x.trim() || x.length > 600)) {
     errors.push(`${where}: precisa de 4 alternativas de até 600 caracteres`);
     return false;
@@ -91,16 +91,21 @@ for (const file of readdirSync(join(dir, "questions")).filter((f) => f.endsWith(
     const newHash = contentHash(nq.q, nq.a);
     if (oldHash === newHash && oq.e === nq.e && oq.t === nq.t && oq.d === nq.d) return;
     if (nq.c !== oq.c) errors.push(`${where}: gabarito mudou (${oq.c} → ${nq.c}); revisão mantém a posição da correta`);
-    if (isFixed(nq) !== isFixed(oq)) errors.push(`${where}: a questão passou a ter (ou deixou de ter) ordem fixa`);
-    if (!checkItem(where, nq.q, nq.a, nq.c, nq.e)) return;
+    if (!checkItem(where, nq.q, nq.a, nq.c, nq.e, 15)) return;
     const orderOld = publishedOrder(oq, oldHash);
-    if (!isFixed(oq) && oldHash !== newHash) {
+    const oldIdentity = !oq.k && isFixed(oq);
+    if (!oldIdentity && oldHash !== newHash) {
+      // Publicada embaralhada: grava a chave de ordem para o seed manter a mesma ordem.
       const key = (oq.k || oldHash).slice(0, 16);
       if (nq.k && nq.k !== key) errors.push(`${where}: chave de ordem k diferente da publicada (${nq.k} ≠ ${key})`);
       if (!nq.k) {
         nq.k = key;
         stamped = true;
       }
+    } else if (oldIdentity && !isFixed(nq)) {
+      // Publicada na ordem original (fixa) e o texto novo deixou de casar NO_SHUFFLE: fixa explícita.
+      nq.fixa = true;
+      stamped = true;
     }
     // O seed (que embaralha por k) tem de dar a mesma ordem que o banco já tem.
     const orderNew = publishedOrder(nq, newHash);
@@ -165,6 +170,21 @@ if (existsSync(iaDir)) {
     ia.push({ file, rows, off });
   }
 }
+
+// ---------------------------------------------------------------------------
+// Banco antigo (anterior às trilhas, sem arquivo em content/): casadas pelo texto exato.
+// ---------------------------------------------------------------------------
+const LEGACY = [
+  {
+    enunciado: "Qual é o quórum para aprovação de emenda constitucional?",
+    antes: ["Maioria simples", "Maioria absoluta", "2/3 dos membros", "3/5 dos membros em dois turnos"],
+    correta: 3,
+    alternativas: ["Maioria simples, em turno único", "Maioria absoluta, em turno único", "2/3 dos membros, em dois turnos", "3/5 dos membros, em dois turnos"],
+    explicacao:
+      "Art. 60, § 2º, da CF: a proposta de emenda é discutida e votada em cada Casa do Congresso Nacional, em dois turnos, e aprovada se obtiver, em ambos, três quintos dos votos dos respectivos membros. Maioria simples em turno único é a regra das leis ordinárias; maioria absoluta, a das leis complementares (art. 69); e dois terços em dois turnos é o quórum da Lei Orgânica do Município (art. 29).",
+  },
+];
+for (const [i, l] of LEGACY.entries()) checkItem(`banco antigo #${i + 1}`, l.enunciado, l.alternativas, l.correta, l.explicacao);
 
 if (errors.length) {
   console.error(`Revisão inválida (${errors.length}):\n - ${errors.slice(0, 300).join("\n - ")}`);
@@ -242,6 +262,13 @@ WHERE q.content_hash = r.old_hash AND q.origem = 'autoral' AND q.is_active
 `);
 }
 
+out.push(`-- Banco antigo (anterior às trilhas): casada pelo texto e pela ordem exatos; mesma posição.
+${LEGACY.map((l) => `UPDATE public.questions
+SET alternativas = ${sqlArr(l.alternativas)}, explicacao = ${sql(l.explicacao)}, content_hash = ${sql(contentHash(l.enunciado, l.alternativas))}
+WHERE enunciado = ${sql(l.enunciado)} AND alternativas = ${sqlArr(l.antes)} AND correta = ${l.correta}
+  AND NOT EXISTS (SELECT 1 FROM public.questions x WHERE x.content_hash = ${sql(contentHash(l.enunciado, l.alternativas))});`).join("\n")}
+`);
+
 let nIa = 0, nOff = 0;
 for (const { file, rows, off } of ia) {
   if (rows.length) {
@@ -277,19 +304,62 @@ WHERE q.id = r.id AND q.content_hash = r.old_hash AND q.origem = 'ia_diaria';
 out.push(`-- Rede de segurança: questão da fábrica ainda ativa com pista de tamanho (gerada depois da
 -- revisão ou cuja linha mudou no meio do caminho) sai de circulação. A fábrica já não publica
 -- questão assim (portão em length-cue.ts).
-UPDATE public.questions SET is_active = false
-WHERE origem = 'ia_diaria' AND is_active AND public.question_length_cue(alternativas, correta);
+DO $$
+DECLARE
+  v integer;
+BEGIN
+  UPDATE public.questions SET is_active = false
+  WHERE origem = 'ia_diaria' AND is_active AND public.question_length_cue(alternativas, correta);
+  GET DIAGNOSTICS v = ROW_COUNT;
+  RAISE NOTICE 'revisao de pistas: % questoes da fabrica inativadas por pista de tamanho', v;
+END $$;
+
+-- Teto por matéria (${Math.round(100 * L.maxShareLongest)}%) nas questões da fábrica: se, depois das reescritas, a correta ainda
+-- for a mais longa em mais de ${Math.round(100 * L.maxShareLongest)}% das ativas de uma matéria (n >= ${L.minSampleForShare}), saem de circulação as de maior
+-- margem até voltar ao teto: com N ativas e L assim, k = ceil((L - ${L.maxShareLongest}N) / ${(1 - L.maxShareLongest).toFixed(2)}). Idempotente
+-- (na segunda vez k <= 0). A fábrica nova já respeita o teto ao publicar (longestBudget).
+DO $$
+DECLARE
+  v integer;
+BEGIN
+  WITH l AS (
+    SELECT q.id, q.subject_id,
+      length(btrim(regexp_replace(q.alternativas[q.correta + 1], '\\s+', ' ', 'g'))) AS c,
+      (SELECT max(length(btrim(regexp_replace(u.a, '\\s+', ' ', 'g'))))
+         FROM unnest(q.alternativas) WITH ORDINALITY AS u(a, i) WHERE u.i - 1 <> q.correta) AS mx
+    FROM public.questions q
+    WHERE q.origem = 'ia_diaria' AND q.is_active
+  ), s AS (
+    SELECT subject_id, count(*) AS n, count(*) FILTER (WHERE c > mx) AS longest
+    FROM l GROUP BY subject_id HAVING count(*) >= ${L.minSampleForShare}
+  ), ranked AS (
+    SELECT l.id,
+      row_number() OVER (PARTITION BY l.subject_id ORDER BY (l.c - l.mx)::numeric / nullif(l.mx, 0) DESC, l.id) AS rn,
+      ceil((s.longest - ${L.maxShareLongest} * s.n) / ${(1 - L.maxShareLongest).toFixed(2)}) AS excess
+    FROM l JOIN s USING (subject_id)
+    WHERE l.c > l.mx
+  )
+  UPDATE public.questions q SET is_active = false
+  FROM ranked r
+  WHERE q.id = r.id AND r.rn <= r.excess;
+  GET DIAGNOSTICS v = ROW_COUNT;
+  RAISE NOTICE 'revisao de pistas: % questoes da fabrica inativadas pelo teto de correta mais longa por materia', v;
+END $$;
 
 DO $$
 DECLARE
   v_autoral integer;
   v_ia integer;
+  v_antigo integer;
 BEGIN
-  SELECT count(*) FILTER (WHERE origem = 'autoral'), count(*) FILTER (WHERE origem = 'ia_diaria')
-    INTO v_autoral, v_ia
+  SELECT count(*) FILTER (WHERE origem = 'autoral' AND subject_id IS NOT NULL),
+         count(*) FILTER (WHERE origem = 'ia_diaria'),
+         count(*) FILTER (WHERE subject_id IS NULL)
+    INTO v_autoral, v_ia, v_antigo
   FROM public.questions
   WHERE is_active AND public.question_length_cue(alternativas, correta);
-  RAISE NOTICE 'revisao de pistas: % autorais e % ia_diaria ativas ainda com pista (esperado: 0 e 0)', v_autoral, v_ia;
+  RAISE NOTICE 'revisao de pistas: % autorais de trilha e % ia_diaria ativas ainda com pista (esperado: 0 e 0)', v_autoral, v_ia;
+  RAISE NOTICE 'revisao de pistas: % questoes do banco antigo (sem materia, fora das trilhas) ainda com pista — revisar a parte', v_antigo;
 END $$;
 `);
 

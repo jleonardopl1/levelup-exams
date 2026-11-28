@@ -32,10 +32,12 @@ export function seededShuffle(n, seedHex) {
 }
 
 /**
- * Ordem em que a questão vai para o banco: identidade se fixa; senão embaralhada pela chave
- * de ordem `k` (hash da primeira publicação) ou, sem ela, pelo content_hash atual.
+ * Ordem em que a questão vai para o banco. Com chave de ordem `k` (questão revisada depois de
+ * publicada), sempre a ordem publicada — mesmo que o texto novo passe a casar NO_SHUFFLE (ex.:
+ * "exercícios anteriores"). Sem `k`: identidade se fixa; senão embaralhada pelo content_hash.
  */
-export const publishedOrder = (q, hash = contentHash(q.q, q.a)) => (isFixed(q) ? [0, 1, 2, 3] : seededShuffle(4, q.k || hash));
+export const publishedOrder = (q, hash = contentHash(q.q, q.a)) =>
+  q.k ? seededShuffle(4, q.k) : isFixed(q) ? [0, 1, 2, 3] : seededShuffle(4, hash);
 
 /**
  * Formato dos arquivos content/trilhas/<slug>/questions/*.json. Há dois estilos no repositório

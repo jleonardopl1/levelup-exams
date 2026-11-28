@@ -17,6 +17,8 @@ import { bankLengthFlaws, bankLengthStats } from "../supabase/functions/generate
 import { itemFlaws } from "../supabase/functions/generate-track-questions/quality.ts";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+/** Nas revisões da fábrica (ia_diaria), fração máxima de reescritas com a correta como a mais longa. */
+export const IA_REWRITE_MAX_LONGEST = 0.2;
 
 /** Normaliza os três formatos (autoral compacto, lote diário, revisão ia_diaria) para {alternativas, correta, enunciado}. */
 export function toItems(data) {
@@ -70,6 +72,14 @@ export function auditTrack(slug) {
         bySubject.get(item.slug).push(item);
       }
     }
+    if (!bank) {
+      // Reescrita da fábrica que termina com a correta como a mais longa (mesmo por pouco) não ajuda
+      // a matéria a sair do teto: no máximo 20% das reescritas de um arquivo podem ficar assim.
+      const st = bankLengthStats(toItems(data));
+      if (st.n >= 5 && st.shareLongest > IA_REWRITE_MAX_LONGEST) {
+        problems.push(`${name}: a correta ficou como a mais longa em ${st.longest} de ${st.n} reescritas (${Math.round(100 * st.shareLongest)}%; meta ≤ ${Math.round(100 * IA_REWRITE_MAX_LONGEST)}%)`);
+      }
+    }
     for (const r of data.inativar || []) {
       if (!r.id || !/^[0-9a-f]{64}$/.test(r.hash || "") || !r.motivo) problems.push(`${name}: inativação sem id, hash ou motivo`);
     }
@@ -90,6 +100,9 @@ function auditFile(path, verbose) {
   const stats = bankLengthStats(items);
   const isRevision = /ia_diaria/.test(path);
   if (!isRevision) for (const f of bankLengthFlaws(stats)) problems.push(`arquivo: ${f}`);
+  else if (stats.n >= 5 && stats.shareLongest > IA_REWRITE_MAX_LONGEST) {
+    problems.push(`arquivo: a correta ficou como a mais longa em ${stats.longest} de ${stats.n} reescritas (meta ≤ ${Math.round(100 * IA_REWRITE_MAX_LONGEST)}%)`);
+  }
   console.log(`${basename(path)}: ${stats.n} questões · correta mais longa ${stats.longest} (${Math.round(100 * stats.shareLongest)}%) · ` +
     `mais curta ${stats.shortest} (${Math.round(100 * stats.shareShortest)}%) · com pista ${problems.length}`);
   if (verbose || problems.length) for (const p of problems) console.log("  - " + p);

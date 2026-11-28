@@ -90,6 +90,21 @@ await db.query(
   [subj.id],
 );
 
+// Teto por matéria: 30 ia_diaria numa matéria, 20 com a correta mais longa "por pouco" (sem pista
+// individual). Com N = 30 e L = 20, saem k = ceil((20 - 0,35·30) / 0,65) = 15 (as de maior margem).
+const { rows: [rl] } = await db.query(`SELECT id FROM public.subjects WHERE slug = 'cmc26-raciocinio-logico'`);
+for (let i = 0; i < 30; i++) {
+  const longest = i < 20;
+  const alts = longest
+    ? [`${'c'.repeat(48 + (i % 5))} ${i}`, 'b'.repeat(48), 'd'.repeat(45), 'e'.repeat(44)]
+    : [`${'c'.repeat(44)} ${i}`, 'b'.repeat(52), 'd'.repeat(45), 'e'.repeat(44)];
+  await db.query(
+    `INSERT INTO public.questions (enunciado, alternativas, correta, categoria, dificuldade, explicacao, subject_id, origem, content_hash, is_active)
+     VALUES ($1, $2::text[], 0, 'x', 'Médio', 'e', $3, 'ia_diaria', $4, true)`,
+    [`questao teto ${i}`, alts, rl.id, `h-teto-${i}`],
+  );
+}
+
 const before = await snapshot(db);
 const revisionSql = cleanMigration(fs.readFileSync(path.join(migDir, revisionFile), 'utf8'));
 try { await db.exec(revisionSql); check(true, 'produção: revisão aplicada'); }
@@ -115,6 +130,10 @@ const { rows: [cues] } = await db.query(`SELECT
   FROM public.questions`);
 check(Number(cues.autoral) === 0, `produção: autorais ativas com pista = ${cues.autoral}`);
 check(Number(cues.ia) === 0, `produção: ia_diaria ativas com pista = ${cues.ia}`);
+const { rows: [teto] } = await db.query(`SELECT count(*) FILTER (WHERE is_active) AS ativas,
+  count(*) FILTER (WHERE is_active AND length(alternativas[1]) > length(alternativas[2])) AS longa
+  FROM public.questions WHERE content_hash LIKE 'h-teto-%'`);
+check(Number(teto.ativas) === 15 && Number(teto.longa) === 5, `produção: teto por matéria deixou ${teto.longa}/${teto.ativas} com a correta mais longa (esperado 5/15)`);
 const { rows: [nova] } = await db.query(`SELECT is_active FROM public.questions WHERE content_hash = 'h-nova'`);
 check(nova.is_active === false, 'produção: rede de segurança inativou a ia_diaria nova com pista');
 if (iaCount) {
@@ -155,7 +174,7 @@ check(grant.anon === false, 'question_length_cue sem EXECUTE para anon');
 const fresh = await bootSupabaseDb();
 check(fresh.failures.length === 0, `banco novo: todas as migrations aplicadas (${fresh.failures.join(' | ') || 'sem erro'})`);
 const { rows: [freshCues] } = await fresh.db.query(`SELECT count(*) AS n FROM public.questions WHERE is_active AND public.question_length_cue(alternativas, correta)`);
-check(Number(freshCues.n) === 0, `banco novo: questões ativas com pista = ${freshCues.n}`);
+check(Number(freshCues.n) === 0, `banco novo: questões ativas com pista = ${freshCues.n} (trilhas e banco antigo das migrations)`);
 
 console.log(failures ? `\n${failures} falha(s).` : '\nTodos os testes passaram.');
 process.exit(failures ? 1 : 0);

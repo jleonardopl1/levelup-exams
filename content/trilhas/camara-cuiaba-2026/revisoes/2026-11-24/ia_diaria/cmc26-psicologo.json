@@ -1,0 +1,176 @@
+{
+  "slug": "cmc26-psicologo",
+  "revisadas": 13,
+  "questions": [
+    {
+      "id": "11df996d-072c-42d2-9d95-02a6855c4966",
+      "hash": "ea8bd4b60305662d0e9e17d5b602f8b233f01e138cd71031dd2d33b9596205fa",
+      "q": "Considere que um psicólogo aprovado em concurso público para atuar em órgão legislativo municipal se depara com a imposição de atender usuários em salas sem isolamento acústico adequado, além da exigência de repassar relatórios circunstanciados com descrições íntimas dos servidores atendidos para a chefia imediata. De acordo com o Código de Ética Profissional do Psicólogo (Resolução CFP nº 010/2005), diante de condições institucionais que violem princípios éticos da profissão, o psicólogo:",
+      "a": [
+        "fica dispensado de guardar sigilo perante a chefia imediata, que responde pelas informações produzidas no órgão empregador",
+        "deve priorizar as diretrizes institucionais e registrar sua discordância apenas em relatório interno do órgão empregador",
+        "deve requerer autorização judicial prévia antes de recusar qualquer intervenção determinada pela instituição empregadora",
+        "deve apontar à instituição a inadequação das condições de trabalho e recusar serviços que prejudiquem os usuários"
+      ],
+      "c": 3,
+      "e": "Nos termos do Art. 3º do Código de Ética Profissional do Psicólogo (Resolução CFP nº 010/2005), o psicólogo, para ingressar ou permanecer em uma organização, considerará se a filosofia e os padrões de trabalho dela estão em consonância com os princípios e normas do Código. Existindo incompatibilidade, cabe a ele recusar-se a prestar serviços e, se pertinente, apresentar denúncia ao órgão competente. Também é dever do psicólogo informar a quem de direito sobre as condições inadequadas de trabalho e os prejuízos delas decorrentes, sem ser conivente com práticas que degradem a profissão ou a dignidade da pessoa. Portanto, está correta a conduta de apontar à instituição a inadequação das condições e recusar serviços que prejudiquem os usuários. Dispensar o sigilo perante a chefia está errado, pois o sigilo profissional é mantido perante o empregador. Priorizar as diretrizes institucionais e apenas registrar discordância internamente está errado, pois as diretrizes da instituição não se sobrepõem aos preceitos éticos da profissão. Exigir autorização judicial prévia está errado, pois não cabe alvará judicial para enfrentar condições inadequadas de trabalho."
+    },
+    {
+      "id": "377313e9-a419-4040-b08c-53970fcd5620",
+      "hash": "7de3650cc9d2991ccbd5199670eabffef5309860ec567a2bd54ffbfc65432516",
+      "q": "A Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência – Lei nº 13.146/2015) superou o modelo estritamente biomédico da deficiência, adotando a concepção introduzida pela Convenção Internacional sobre os Direitos das Pessoas com Deficiência. Nos termos do art. 2º, § 1º, da Lei nº 13.146/2015, a avaliação da deficiência, quando necessária, será biopsicossocial, realizada por equipe multiprofissional e interdisciplinar e considerará:",
+      "a": [
+        "a perda funcional orgânica, os exames laboratoriais subsidiários, o laudo do médico perito e o grau de dependência para cuidados",
+        "o coeficiente de inteligência, o diagnóstico nosográfico, a idade de início do quadro e o grau de interdição civil necessário",
+        "o diagnóstico definitivo, o modelo terapêutico ambulatorial prescrito, a adesão ao tratamento e a capacidade laboral residual",
+        "os impedimentos corporais, os fatores socioambientais e pessoais, a limitação de atividades e a restrição de participação"
+      ],
+      "c": 3,
+      "e": "De acordo com o art. 2º, § 1º, da Lei nº 13.146/2015 (LBI), a avaliação da deficiência, quando necessária, será biopsicossocial, realizada por equipe multiprofissional e interdisciplinar e considerará: I - os impedimentos nas funções e nas estruturas do corpo; II - os fatores socioambientais, psicológicos e pessoais; III - a limitação no desempenho de atividades; e IV - a restrição de participação. A alternativa que lista perda funcional orgânica, exames laboratoriais e laudo do médico perito reduz a avaliação ao âmbito biomédico e uniprofissional, o que o modelo biopsicossocial supera. A que lista coeficiente de inteligência, diagnóstico nosográfico e grau de interdição contraria a LBI, que reconhece a plena capacidade civil da pessoa com deficiência (art. 6º) e substituiu a lógica da interdição pela curatela restrita a atos patrimoniais e negociais, com preferência pela tomada de decisão apoiada. A que lista diagnóstico definitivo, modelo terapêutico prescrito e adesão ao tratamento reflete uma visão médica tradicional e paternalista, que não corresponde aos quatro elementos previstos em lei."
+    },
+    {
+      "id": "5533c3f2-cc6d-4aea-9630-93192c0747ce",
+      "hash": "5ec6e39039b75d2426e255ad8fcaaad716758d7f588e251002bda559bf82b8d4",
+      "q": "No planejamento e na gestão socioassistencial no âmbito do SUAS, a avaliação de planos, programas e projetos é fundamental para assegurar a qualidade e a efetividade das intervenções psicossociais. Sobre as tipologias de avaliação de políticas e programas sociais, assinale a afirmativa correta:",
+      "a": [
+        "A avaliação de processo ocorre só após o encerramento das ações, para certificar o alcance das metas, e a de impacto acompanha o uso dos recursos durante a execução.",
+        "A avaliação de processo acompanha a execução das ações e dos recursos para corrigir rumos, e a de impacto verifica as mudanças duradouras no público-alvo atendido.",
+        "A avaliação de impacto mede o custo-benefício financeiro do projeto, e a de processo mede apenas a satisfação subjetiva dos usuários com o atendimento recebido.",
+        "A avaliação de eficiência mede os efeitos de longo prazo sobre a comunidade, enquanto a de impacto verifica o cumprimento do cronograma das atividades previstas."
+      ],
+      "c": 1,
+      "e": "A avaliação de processo (ou formativa) acompanha a implementação, a operacionalização, a alocação de recursos e as atividades cotidianas, com o objetivo de identificar desvios e introduzir ajustes tempestivos durante a execução. Já a avaliação de impacto (ou somativa/ex-post) afere os efeitos de médio e longo prazo produzidos pela intervenção nas condições de vida da população-alvo, isolando fatores externos. A alternativa que situa a avaliação de processo apenas após o encerramento das ações inverte o conceito, pois ela ocorre durante a execução. A que reduz o impacto a custo-benefício e o processo à satisfação dos usuários restringe indevidamente ambos os conceitos. A que atribui à eficiência os efeitos de longo prazo e ao impacto o cumprimento do cronograma troca os objetos de cada avaliação: a verificação do cronograma pertence ao acompanhamento do processo."
+    },
+    {
+      "id": "6ce61c4c-0e2d-4ed2-8c35-e7ae667c72bc",
+      "hash": "6739713b1d07ee86ff4b75ba216dc4945a65a6f754622ef5eb2c324b78184bdf",
+      "q": "Na organização dos serviços do Sistema Único de Assistência Social (SUAS), a convivência familiar e comunitária é estimulada de forma continuada e preventiva. O Serviço de Convivência e Fortalecimento de Vínculos (SCFV), regulamentado pela Tipificação Nacional de Serviços Socioassistenciais (Resolução CNAS nº 109/2009), caracteriza-se por:",
+      "a": [
+        "O SCFV integra a Proteção Social Básica, organiza-se por ciclos de vida e fortalece os vínculos familiares e comunitários de forma preventiva.",
+        "O SCFV integra a Proteção Social Especial de Média Complexidade, é ofertado no CREAS e destina-se a famílias com direitos já violados.",
+        "O SCFV integra a Proteção Social Básica, mas substitui a frequência escolar e consiste em benefício de transferência direta de renda às famílias.",
+        "O SCFV é serviço de Proteção Social Especial de Alta Complexidade, ofertado em regime de acolhimento para romper vínculos familiares fragilizados."
+      ],
+      "c": 0,
+      "e": "O Serviço de Convivência e Fortalecimento de Vínculos (SCFV) integra os serviços de Proteção Social Básica do SUAS, sendo articulado ao Serviço de Proteção e Atendimento Integral à Família (PAIF). É ofertado complementarmente ao trabalho social com famílias, organizando-se em grupos por ciclo de vida (crianças, adolescentes, jovens e pessoas idosas), com o objetivo de prevenir vulnerabilidades, riscos sociais e violações de direitos e de potencializar a convivência e a participação cidadã. A alternativa que o situa na Proteção Social Especial de Média Complexidade, no CREAS, erra o nível de proteção e o público: o SCFV é preventivo, não atende famílias com direitos já violados. A que o apresenta como substituto da frequência escolar e como transferência de renda confunde o serviço com benefício assistencial e com programas de transferência de renda. A que o coloca na Alta Complexidade, em regime de acolhimento, confunde-o com os serviços de acolhimento, que visam à proteção e, sempre que possível, à preservação ou reconstrução de vínculos, não ao seu rompimento."
+    },
+    {
+      "id": "914fe78b-58b8-4055-92ad-67c316028315",
+      "hash": "23d9a52add087f277855d42ac7901a60bc0610be3d071af5d9709f38c73b1725",
+      "q": "A Lei Brasileira de Inclusão da Pessoa com Deficiência (Estatuto da Pessoa com Deficiência – Lei nº 13.146/2015) representou um marco paradigmático ao consagrar a capacidade civil da pessoa com deficiência. Acerca da curatela disciplinada pelo referido diploma legal, é correto afirmar que ela:",
+      "a": [
+        "impede a pessoa curatelada de prestar depoimento em juízo e de participar de atos públicos e políticos, por presunção de incapacidade",
+        "constitui medida extraordinária, proporcional às necessidades do caso, e restringe-se aos atos patrimoniais e negociais da pessoa",
+        "dispensa a avaliação por equipe multiprofissional, bastando atestado médico pericial para definir sua extensão em cada caso concreto",
+        "afeta de modo irrevogável a capacidade civil para atos existenciais, como casar-se, exercer direitos sexuais e reprodutivos e votar"
+      ],
+      "c": 1,
+      "e": "Nos termos dos arts. 6º e 84 a 87 da Lei nº 13.146/2015 (LBI), a deficiência não afeta a plena capacidade civil da pessoa. A curatela é admitida como medida extraordinária, devendo constar expressamente as razões e limites, ser proporcional às necessidades e às circunstâncias de cada caso e restringir-se aos atos relacionados aos direitos de natureza patrimonial e negocial (art. 85), não alcançando direitos existenciais como casar-se, exercer direitos sexuais e reprodutivos, votar ou trabalhar. A alternativa que impede o curatelado de depor em juízo e de participar de atos públicos e políticos está errada, pois a curatela não presume incapacidade para esses atos. A que dispensa a equipe multiprofissional está errada, pois a avaliação da deficiência, quando necessária, é biopsicossocial, feita por equipe multiprofissional e interdisciplinar (art. 2º). A que afirma efeito irrevogável sobre casar-se, direitos sexuais e reprodutivos e voto está errada, pois a curatela não alcança os atos existenciais."
+    },
+    {
+      "id": "94c1340e-033b-4d59-b109-8b40cc8f7cab",
+      "hash": "8a64293b56e51b2e97f7d2e7c8de8daea54dc048e333ae3784f8475f4e74d497",
+      "q": "O Código de Ética Profissional do Psicólogo (Resolução CFP nº 010/2005) orienta a prática técnica pautando-a no respeito à dignidade humana e na liberdade de consciência. Em relação às vedações expressas ao profissional, segundo o art. 2º, alínea 'a', do Código de Ética, assinale a afirmativa correta.",
+      "a": [
+        "É facultado à(ao) psicóloga(o) induzir a convicções religiosas ou filosóficas quando atua em instituições mantidas por ordens confessionais.",
+        "É vedado à(ao) psicóloga(o) induzir a convicções políticas, filosóficas, morais, religiosas ou de orientação sexual no exercício profissional.",
+        "É lícito à(ao) psicóloga(o) orientar o usuário a adotar ideologia partidária quando isso favorecer sua reinserção comunitária.",
+        "É permitido à(ao) psicóloga(o) emitir juízos morais quando o usuário declara valores incompatíveis com os costumes da comunidade."
+      ],
+      "c": 1,
+      "e": "O gabarito corresponde ao art. 2º do Código de Ética Profissional do Psicólogo (Resolução CFP nº 010/2005), que veda ao psicólogo induzir a convicções políticas, filosóficas, morais, ideológicas, religiosas, de orientação sexual ou a qualquer tipo de preconceito, quando do exercício de suas funções profissionais. A alternativa que faculta a indução religiosa em instituições confessionais está errada, pois a vedação tem caráter universal no exercício profissional, qualquer que seja a instituição. A que considera lícita a orientação a determinada ideologia partidária para fins de reinserção está errada, pois contraria a vedação de induzir a convicções políticas e ideológicas. A que permite juízos morais diante de valores divergentes da comunidade está errada, pois viola a neutralidade técnica e o respeito à dignidade e à integridade do sujeito."
+    },
+    {
+      "id": "c6e7d1a7-e126-4114-87f5-443ef1f7711a",
+      "hash": "714d4c1ff30b0a77dc546ec68eda2ef68890d86af17df06dda43bf678e5bd74e",
+      "q": "Durante o atendimento psicossocial a um usuário idoso, o psicólogo identifica sinais consistentes de negligência e violência financeira reiterada praticada por familiares cuidadores. Ao orientar sua conduta técnica e institucional em consonância com as prescrições expressas no Estatuto da Pessoa Idosa (Lei nº 10.741/2003 e suas alterações), o profissional observa que as determinações legais quanto à notificação de violência:",
+      "a": [
+        "excluem a notificação quando a violência ocorre em ambiente doméstico e conta com o consentimento da vítima ou de seus familiares",
+        "restringem a notificação às agressões físicas que causem lesão corporal grave, não alcançando negligência nem violência financeira",
+        "tornam compulsória a notificação de suspeita ou confirmação de violência contra idosos pelos serviços de saúde públicos e privados",
+        "tornam facultativa a notificação aos psicólogos da assistência social, desde que a família consinta com a comunicação às autoridades"
+      ],
+      "c": 2,
+      "e": "O art. 19 do Estatuto da Pessoa Idosa (Lei nº 10.741/2003) estabelece que os casos de suspeita ou confirmação de violência praticada contra a pessoa idosa serão objeto de notificação compulsória pelos serviços de saúde públicos e privados à autoridade sanitária, e serão obrigatoriamente comunicados a órgãos como o Conselho Municipal da Pessoa Idosa, o Ministério Público e a autoridade policial. A alternativa que exclui a notificação em ambiente doméstico com consentimento da vítima está errada, pois a obrigação independe do local e do consentimento. A que a restringe a agressões físicas graves está errada, pois alcança qualquer tipo de violência, inclusive negligência e violência financeira ou patrimonial. A que a torna facultativa aos psicólogos da assistência social, condicionada ao consentimento da família, está errada, pois a notificação e a comunicação são obrigatórias e não dependem da concordância dos familiares."
+    },
+    {
+      "id": "d7da201d-c4dc-4080-bea4-7fd1643df466",
+      "hash": "682fa2421736320826d1cc4c4ed56daecbc49ee243fc28d2469cd79d6a114374",
+      "q": "No contexto das intervenções psicossociais realizadas por equipes técnicas no âmbito das políticas públicas e de defesa de direitos, a visita domiciliar é uma estratégia metodológica amplamente utilizada. Sobre a visita domiciliar e seus parâmetros técnico-éticos, é correto afirmar que essa prática:",
+      "a": [
+        "é instrumento de aproximação da dinâmica sociofamiliar no contexto real de vida, que exige respeito à privacidade da família",
+        "é instrumento privativo do psicólogo, sendo vedada sua realização em conjunto com assistentes sociais ou outros profissionais da equipe",
+        "tem caráter inquisitório, voltado a reunir indícios materiais que instruam ações penais contra os membros da família visitada",
+        "pressupõe regras de conduta domiciliares definidas unilateralmente pela equipe técnica para fazer cessar as vulnerabilidades da família"
+      ],
+      "c": 0,
+      "e": "A visita domiciliar é um instrumento metodológico de intervenção e acompanhamento psicossocial que possibilita à equipe compreender a dinâmica cotidiana, as relações familiares e comunitárias e as condições materiais de vida no ambiente do próprio sujeito. Exige planejamento prévio, clareza dos objetivos, consentimento do usuário (salvo determinações judiciais expressas) e respeito ético à intimidade e à privacidade da família. Não é instrumento privativo do psicólogo, sendo frequente e recomendável a realização interdisciplinar, especialmente entre psicologia e serviço social. Seu caráter não é inquisitório nem policialesco: a finalidade é protetiva e de compreensão da dinâmica familiar, não a produção de provas contra a família. Também não impõe unilateralmente regras de conduta, pois as intervenções socioassistenciais prezam pela pactuação e pela autonomia da família."
+    },
+    {
+      "id": "e1ff250c-91a8-4cae-a8e5-4c64b3ae45cf",
+      "hash": "22420bd9fe508e5f27f2f4807179bbcba64e0131f0544f597dcab45c91b45580",
+      "q": "O Estatuto da Criança e do Adolescente (ECA – Lei nº 8.069/1990) estabelece que toda criança ou adolescente tem direito de ser criado e educado no seio de sua família e, excepcionalmente, em família substituta. Sobre a garantia da convivência familiar e comunitária no ECA, assinale a afirmativa correta:",
+      "a": [
+        "A reintegração à família de origem compete privativamente à autoridade judiciária, sendo vedado à equipe psicossocial atuar no fortalecimento dos vínculos parentais.",
+        "A condenação criminal dos pais não implica destituição do poder familiar, salvo crime doloso com reclusão contra o filho ou o outro titular do poder familiar",
+        "O acolhimento familiar é modalidade excepcional em relação ao acolhimento institucional, que tem preferência por facilitar a fiscalização das famílias cadastradas.",
+        "A carência de recursos materiais dos genitores é motivo suficiente para a suspensão do poder familiar e para o abrigamento institucional preventivo da criança."
+      ],
+      "c": 1,
+      "e": "O art. 23, § 2º, do ECA dispõe que a condenação criminal do pai ou da mãe não implicará a destituição do poder familiar, exceto na hipótese de condenação por crime doloso sujeito à pena de reclusão contra outrem igualmente titular do mesmo poder familiar ou contra filho, filha ou outro descendente. A alternativa que reserva a reintegração à autoridade judiciária e veda a atuação da equipe psicossocial está errada, pois o trabalho das equipes objetiva prioritariamente a reintegração familiar e o fortalecimento de vínculos. A que dá preferência ao acolhimento institucional está errada, pois o acolhimento familiar tem preferência sobre o institucional (art. 34, § 1º). A que admite a suspensão do poder familiar por carência de recursos materiais está errada, pois a falta ou a carência de recursos materiais não constitui motivo suficiente para a perda ou a suspensão do poder familiar (art. 23, caput)."
+    },
+    {
+      "id": "f35bbd0d-99f1-4ba0-93e7-bb40fc468ce2",
+      "hash": "6227eac4012779323e31cd2d91cb2d640cd6abf3ad54fc8edac86b3931904a7f",
+      "q": "O Estatuto da Pessoa Idosa (Lei nº 10.741/2003) sofreu importantes alterações normativas ao longo dos anos para aprimorar a proteção integral aos indivíduos na terceira idade. A Lei nº 13.466/2017 introduziu uma importante distinção etária no Estatuto ao estabelecer:",
+      "a": [
+        "O piso dos proventos de aposentadoria dos servidores públicos idosos da administração direta e indireta.",
+        "A prioridade especial dos maiores de oitenta anos no atendimento, em relação aos demais idosos.",
+        "A idade mínima para presidir conselhos de direitos da pessoa idosa vinculados à administração municipal.",
+        "O limite etário para a concessão de gratuidade obrigatória no transporte coletivo interestadual rodoviário."
+      ],
+      "c": 1,
+      "e": "A Lei nº 13.466/2017 alterou o art. 3º (§ 2º) e o art. 15 (§ 7º) da Lei nº 10.741/2003, criando uma prioridade especial para as pessoas com mais de 80 (oitenta) anos: dentre as pessoas idosas, suas demandas são atendidas preferencialmente em relação às dos demais idosos (salvo em serviços de emergência em saúde, onde prevalece o critério clínico). Não se trata de piso de proventos de servidores aposentados, nem de idade mínima para presidir conselhos, nem de limite etário para a gratuidade no transporte interestadual, que já constava do art. 40 da norma geral."
+    },
+    {
+      "id": "0605731c-3bcb-4ade-8c1b-c92b1dd686a5",
+      "hash": "76be6a303df5c918bbbe520ced95e24a4c09234f0346bd2c41a9356e26efac5b",
+      "q": "No campo das políticas públicas e do trabalho multiprofissional, a gestão de fluxos entre serviços da rede socioassistencial e demais políticas setoriais depende dos processos de referência e contrarreferência. A respeito desse mecanismo metodológico e institucional, analise as afirmativas a seguir:\n\nI. A referência constitui o ato formal de encaminhamento de um indivíduo ou família de um serviço de menor complexidade para outro serviço da rede que disponha de competência técnica para atender a demandas identificadas.\nII. A contrarreferência é prescindível nas situações em que o usuário passa a ser atendido pela proteção social especial, extinguindo-se o vínculo com o equipamento de proteção social básica originário.\nIII. O processo de referência e contrarreferência qualifica a continuidade do cuidado e o trabalho em rede, pressupondo o compartilhamento qualificado de informações e a pactuação de fluxos intersetoriais.\n\nEstá correto o que se afirma em:",
+      "a": [
+        "Apenas I e II.",
+        "Apenas II e III.",
+        "Apenas I e III.",
+        "I, II e III."
+      ],
+      "c": 2,
+      "e": "O item I está correto: a referência consiste no direcionamento do usuário de um serviço (por exemplo, Proteção Social Básica / CRAS) para outro equipamento que oferte serviços com a especificidade ou complexidade requerida pela situação (como CREAS ou serviço de saúde mental). O item II está incorreto: a contrarreferência nunca é prescindível; trata-se do retorno do fluxo de informações ao serviço de origem, mantendo a corresponsabilidade e o acompanhamento longitudinal da família, mesmo quando atendida pela Proteção Social Especial. O item III está correto: os fluxos de referência e contrarreferência são a base operacional do trabalho em rede e da intersetorialidade, assegurando a integralidade da atenção e o suporte contínuo sem fragmentação do cuidado. Assim, apenas as afirmativas I e III estão corretas; as demais combinações incluem o item II, incorreto, ou omitem o item III ou o I, que são corretos."
+    },
+    {
+      "id": "76de64fd-7943-41b9-b6f8-79311f788310",
+      "hash": "413ee348c9ab7aea8547503726ffa8858b69bd9aa47614ad4c5ae0f80e73c8f3",
+      "q": "No que concerne aos direitos fundamentais e às garantias expressas no Estatuto da Pessoa Idosa (Lei nº 10.741/2003 e suas alterações), assinale a afirmativa correta:",
+      "a": [
+        "A prioridade especial dos maiores de oitenta anos prevalece sobre as demais, inclusive nos casos de emergência médica.",
+        "A pessoa idosa com dependência física ou mental é presumidamente incapaz e dispensa seu consentimento nos atendimentos.",
+        "A institucionalização em entidade de longa permanência é a primeira medida para a pessoa idosa em situação de vulnerabilidade.",
+        "Os maiores de oitenta anos têm prioridade especial sobre os demais idosos no atendimento, ressalvada a emergência de saúde."
+      ],
+      "c": 3,
+      "e": "A alternativa correta reflete o art. 3º, § 2º, do Estatuto da Pessoa Idosa, incluído pela Lei nº 13.466/2017: dentre os idosos, é assegurada prioridade especial aos maiores de oitenta anos, atendendo-se suas demandas preferencialmente em relação às dos demais idosos, ressalvados os casos de emergência de saúde, em que prevalece o critério de gravidade. A alternativa que estende a prioridade especial às emergências médicas está errada, pois nelas o critério é o clínico. A que presume a incapacidade da pessoa idosa dependente e dispensa seu consentimento está errada, pois a velhice ou a dependência não pressupõe incapacidade civil nem suprime direitos. A que coloca a institucionalização como primeira medida está errada, pois a permanência em entidade de longa permanência é medida excepcional, cabível quando não há família ou condições de convivência familiar."
+    },
+    {
+      "id": "e7ae47e8-0bc0-4b91-91ac-d3de64216da6",
+      "hash": "89d05673b6df4d4579df969979dd3fa7ad3a172c65725dea311040c573f1d1a1",
+      "q": "No estudo da personalidade e da psicodinâmica das relações humanas, os mecanismos de defesa do ego atuam inconscientemente para proteger o sujeito de conflitos intrapsíquicos e angústias excessivas. O mecanismo pelo qual um impulso inaceitável é reprimido e substituído na consciência por uma atitude ou comportamento diametralmente oposto denomina-se:",
+      "a": [
+        "isolamento afetivo",
+        "formação reativa",
+        "anulação retroativa",
+        "racionalização"
+      ],
+      "c": 1,
+      "e": "A formação reativa é o mecanismo de defesa em que uma pulsão ou afeto reprimido, por ser inaceitável ao ego e ao superego, manifesta-se de forma consciente pelo seu oposto (por exemplo, transformar hostilidade em excessivo zelo ou solicitude). O isolamento afetivo separa a carga emocional da ideia ou lembrança, que permanece consciente sem o afeto correspondente. A anulação retroativa busca desfazer simbolicamente um pensamento ou ato por meio de um ritual ou comportamento compensatório. A racionalização oferece explicações lógicas e socialmente aceitáveis para justificar um impulso ou comportamento, sem substituí-lo pelo seu oposto."
+    }
+  ],
+  "inativar": []
+}
