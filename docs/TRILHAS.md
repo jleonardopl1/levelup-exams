@@ -52,7 +52,7 @@ Além da geração automática, lotes de questões autorais revisadas entram em 
 
 ## Questões novas toda semana
 
-A Edge Function `generate-track-questions` publica **em média 3 questões novas por matéria por dia** (21 por semana, acima do mínimo de 15; 6 por dia nas matérias com `weekly_target` 42) com uma **fábrica multiagente** (detalhes em `docs/ARQUITETURA_MULTIAGENTE.md` §5.3). Para cada matéria ela:
+A Edge Function `generate-track-questions` publica **em média 3 questões novas por matéria por dia** (21 por semana, acima do mínimo de 15; desde 30/11/2026 as específicas também ficam em 21, antes eram 42) com uma **fábrica multiagente** (detalhes em `docs/ARQUITETURA_MULTIAGENTE.md` §5.3). Para cada matéria ela:
 
 1. monta o contexto: conteúdo do edital por nível, tópicos menos explorados, últimos enunciados (para não repetir), uma base de fatos já verificados e as **lições** da matéria (erros já reprovados antes);
 2. o **Elaborador** gera as questões no padrão da banca;
@@ -64,6 +64,14 @@ A Edge Function `generate-track-questions` publica **em média 3 questões novas
 Na **Legislação municipal** (`ai_grounded_only = true`), a geração só pode usar os fatos já verificados das explicações autorais, o que impede artigos ou prazos inventados.
 
 O agendamento (`pg_cron` + `pg_net`) dispara **duas vezes por dia, em lote**: 01h00 e 01h20 em Cuiabá (05:00 e 05:20 UTC; migration `20261130120000`). Cada disparo processa todas as matérias pendentes, `QUESTION_SUBJECT_CONCURRENCY` (padrão 6) em paralelo, e só começa uma matéria se ainda houver tempo para o pipeline inteiro; o das 01h20 é a repescagem. A meta é medida numa **janela de 7 dias** (`schedule.ts`): questão aprovada além da meta do dia fica no banco e abate os dias seguintes; dia abaixo da meta é compensado depois (até 2 a mais por dia); rodada parcial não se repete no mesmo dia, e só a matéria que não publicou nada ganha nova tentativa (até `QUESTION_MAX_ATTEMPTS_PER_DAY`, padrão 2). O administrador acompanha e dispara manualmente em **Admin → Questões → Questões novas das trilhas** (o disparo manual ignora o teto de tentativas).
+
+**Teto de créditos (decisão do dono, 30/11/2026):** a geração e o Radar juntos gastam no máximo **25% dos créditos mensais do Lovable**, em ritmo estável (`supabase/functions/_shared/ai/budget.ts`). O ciclo vai do dia da renovação (11) ao mesmo dia do mês seguinte; até o fim do dia N, o gasto pode chegar a `teto × N / dias do ciclo`. Acima do ritmo o cron espera o dia seguinte; no teto do ciclo, nada roda até a renovação (o Mentor e a discursiva dos alunos ficam fora desse teto). Cada matéria reserva o custo estimado antes de começar. Sem medir o gasto (RPC `ai_tokens_since` ausente), nada é gerado. O teto fica em `platform_settings`, chave `ai_background_budget`, e muda sem publicar função:
+```sql
+-- 25% de um plano de 100 créditos; conversão calibrada pela aba Usage; renovação no dia 11. 0 desliga os jobs.
+update platform_settings set value = '{"monthly_credits": 25, "credits_per_million_tokens": 6.3, "billing_day": 11}'::jsonb
+where key = 'ai_background_budget';
+```
+Recalibre `credits_per_million_tokens` uma vez por mês: créditos de IA da aba Usage do Lovable ÷ milhões de tokens de `ai_runs` no mesmo período (a primeira soma da query abaixo).
 
 Custo estimado pelos tokens de `ai_runs` (23–30/11/2026) e pelo preço de tabela dos modelos Gemini: a saída do Elaborador é ~68% do gasto de IA da fábrica e do Radar juntos; toda a entrada da fábrica, ~21%; o Solucionador, ~4%; o Árbitro, 0,2% (decide 0,6% das candidatas). Para acompanhar depois de uma mudança:
 ```sql

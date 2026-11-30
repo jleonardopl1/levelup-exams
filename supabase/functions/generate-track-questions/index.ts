@@ -37,6 +37,11 @@
  *   QUESTION_MAX_ARBITRATIONS por matéria (padrão 3) · QUESTION_RUN_BUDGET_MS (padrão 140000)
  *   QUESTION_SUBJECT_CONCURRENCY matérias em paralelo (padrão 6) ·
  *   QUESTION_MAX_ATTEMPTS_PER_DAY tentativas do cron por matéria quando nada foi publicado (padrão 2)
+ *
+ * Teto de créditos (_shared/ai/budget.ts, platform_settings.ai_background_budget): a geração e o
+ * Radar juntos gastam no máximo 25% dos créditos mensais do Lovable, em ritmo estável. O cron só
+ * roda dentro do ritmo do ciclo; o admin, até o teto do ciclo. Cada matéria reserva o custo
+ * estimado antes de começar; sem medir o teto, nada é gerado (falha fechada).
  */
 import { serve } from "https://deno.land/std@0.190.0/http/server.ts";
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2.57.2";
@@ -44,12 +49,13 @@ import { corsHeaders, withCors } from "../_shared/cors.ts";
 import { jsonResponse, readJson, requireAdmin } from "../_shared/utils.ts";
 import { createGatewayClient, LlmError, modelFromEnv, modelListFromEnv } from "../_shared/ai/llm.ts";
 import { createTelemetry } from "../_shared/ai/telemetry.ts";
+import { budgetSummary, creditsFromTokens, loadBudgetStatus, tokensOf } from "../_shared/ai/budget.ts";
 import { todayInCuiaba } from "./agents.ts";
 import { bankLengthStats } from "./length-cue.ts";
 import { loadLessons, saveLessons } from "./lessons.ts";
 import { type PipelineConfig, type PipelineMode, type PipelineModels, runQualityPipeline } from "./pipeline.ts";
 import { norm, shuffleAlternatives } from "./quality.ts";
-import { canAttempt, missingToday, runPool, type RunRow, tallyRuns, windowStartMs } from "./schedule.ts";
+import { canAttempt, estimateSubjectTokens, missingToday, runPool, type RunRow, tallyRuns, windowStartMs } from "./schedule.ts";
 import type { Nivel, SubjectContext } from "./types.ts";
 
 const DEFAULT_MODEL = "google/gemini-2.5-pro";
@@ -221,6 +227,18 @@ serve(withCors(async (req) => {
   }
 
   const body = (await readJson<{ track_slug?: string; subject_slug?: string; max_subjects?: number }>(req, 4096)) ?? {};
+
+  // Teto mensal: o cron só gasta o que o ritmo do ciclo permite hoje; o admin, o que resta do ciclo.
+  const budget = await loadBudgetStatus(supabase);
+  if (!budget) return jsonResponse({ error: "Não foi possível medir o teto de gasto de IA; nada foi gerado." }, 503);
+  const allowance = isCron ? budget.todayLeftCredits : Math.max(0, budget.config.monthlyCredits - budget.spentCredits);
+  if (allowance <= 0) {
+    const summary = budgetSummary(budget);
+    if (isCron) return jsonResponse({ skipped: "teto_mensal", budget: summary, processed: [], remaining_subjects: 0 });
+    return jsonResponse({
+      error: `Teto mensal de IA da geração e do Radar atingido (${summary.spent_credits} de ${summary.monthly_credits} créditos). Libera em ${summary.cycle_end}.`,
+    }, 429);
+  }
   const perDay = intEnv("QUESTIONS_PER_SUBJECT_DAY", 3, 1, 10);
   // max_subjects é opcional (o painel não manda): sem ele, o lote leva todas as pendentes.
   const maxSubjects = Math.min(Math.max(Number(body.max_subjects ?? 50) || 50, 1), 50);
@@ -239,7 +257,8 @@ serve(withCors(async (req) => {
     mode,
     maxArbitrations: intEnv("QUESTION_MAX_ARBITRATIONS", 3, 0, 10),
     // O pg_cron espera até 150 s pela resposta; o orçamento fica abaixo disso.
-    deadline: startedAt + intEnv("QUESTION_RUN_BUDGET_MS", 140_000, 60_000, 380_000),
+    // Mínimo = tempo para começar uma matéria (SUBJECT_START_MIN_MS); abaixo disso nada começaria.
+    deadline: startedAt + intEnv("QUESTION_RUN_BUDGET_MS", 140_000, SUBJECT_START_MIN_MS, 380_000),
     now: Date.now,
   };
 
@@ -302,6 +321,18 @@ serve(withCors(async (req) => {
   pending.sort((a, b) => b.missing - a.missing || Math.random() - 0.5);
   const batch = pending.slice(0, maxSubjects);
 
+  // Reserva do teto: a matéria só começa se o gasto desta chamada (telemetria ainda não gravada),
+  // mais o reservado pelas que estão rodando, mais a estimativa dela couberem no que sobra hoje.
+  let reserved = 0;
+  const estimate = (ctx: SubjectContext, missing: number) =>
+    creditsFromTokens(estimateSubjectTokens(missing, ctx.grounded), budget.config);
+  const canStart = ({ ctx, missing }: { ctx: SubjectContext; missing: number }) => {
+    const est = estimate(ctx, missing);
+    if (creditsFromTokens(tokensOf(telemetry.rows), budget.config) + reserved + est > allowance) return false;
+    reserved += est;
+    return true;
+  };
+
   const { results, skipped } = await runPool(
     batch,
     async ({ ctx, missing }) => {
@@ -324,6 +355,8 @@ serve(withCors(async (req) => {
           subject_id: ctx.subjectId, requested: missing, inserted: 0, status: "error", model: models.generator, error: message,
         });
         return { subject: ctx.slug, requested: missing, inserted: 0, status: "error" };
+      } finally {
+        reserved -= estimate(ctx, missing);
       }
     },
     {
@@ -331,6 +364,7 @@ serve(withCors(async (req) => {
       deadline: config.deadline,
       minStartMs: SUBJECT_START_MIN_MS,
       now: Date.now,
+      canStart,
     },
   );
 
@@ -341,6 +375,7 @@ serve(withCors(async (req) => {
     pipeline: mode,
     processed: results,
     remaining_subjects: skipped.length + Math.max(pending.length - batch.length, 0),
+    budget: budgetSummary(budget),
     elapsed_ms: Date.now() - startedAt,
   });
 }));

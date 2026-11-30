@@ -32,6 +32,7 @@ Elenco e faixas: `AGENTS.md` e `.claude/agents/README.md`.
 - **D14** (2026-11-20, dono) — Mercado Pago como 2º provedor (Checkout Pro: Pix e até 12x no Plus anual pré-pago e no Passe); Stripe não muda, Asaas pausado, `billing_tier` só da Stripe. Código na `main`, desligado (`MP_ENABLED` ausente). Pendências do dono (preço, juros, desconto Pix, reembolso, conta): [plano §2](docs/MERCADO_PAGO.md); "Como ligar" no mesmo doc.
 - **D15** (2026-11-23, dono) — Radar de repositórios: terceiro só ativo com avaliação da faixa, `security-reviewer`, commit fixado, `ORIGEM.md` e de acordo do dono; `radar.mjs validar` recusa o contrário. Varredura semanal (seg., 6h33 BRT) termina em pedido numerado. [Relatório](docs/RADAR_REPOSITORIOS.md).
 - **D16** (2026-11-27, dono) — Modelo por faixa: Haiku (`reviewer`, `Explore`), Opus (`arquiteto-dados`, `security-reviewer`), Sonnet nos demais; subir de modelo por chamada, pelos gatilhos de [.claude/agents/README.md](.claude/agents/README.md).
+- **D18** (2026-11-30, dono) — Créditos do Lovable: geração de questões e Radar pausados em 30/11 (`cron.job.active = false`) até a renovação de 11/12; depois, os dois juntos gastam no máximo **25% dos créditos mensais**, em ritmo estável (`_shared/ai/budget.ts`); Radar no máximo 2×/semana fora do ritmo; específicas de 42 para 21 questões/semana.
 - **D17** (2026-11-28, dono) — Plugins da conta fora do domínio do LevelUp ficam com `false` em `enabledPlugins` (`.claude/settings.json`): 204 de 234, só nas sessões deste repositório. Religar = apagar a linha; ligar um novo continua passando pelo radar (D15).
 
 ---
@@ -70,9 +71,10 @@ na mesma posição) estão em `rules/stack/`.
      (SELECT do PR #37; P1.4). Sem reporte em 7 dias, apagar `backup.questions_pre_revisao_20261128` (só com o dono).
   8. **Banco antigo com pista (P1.8r, decidir com o dono):** 1.055 questões ativas fora das trilhas (49 matérias sem
      `slug` + 40 sem matéria), 423 com a correta muito mais longa e 57–63% com a correta como a mais longa.
-  9. **Créditos do Lovable (30/11):** publicar a `generate-track-questions` desta versão e **depois** aplicar
-     `20261130120000` (só com o dono; a ordem inversa deixa 13 matérias sem gerar). Em 7 dias, comparar em `ai_runs`
-     `elaborador@2026-11-30`/`pipeline@2026-11-30` com as de 24/11: publicadas por matéria (~21/semana), tokens por questão e `reasoning_tokens`. Porte do banco: ver handoff de 30/11.
+  9. **Créditos do Lovable (D18):** jobs **pausados** desde 30/11. Antes de 11/12: publicar `generate-track-questions` e
+     `radar-concursos` da `main` e aplicar `20261130120000` e `20261130130000` (só com o dono). Em 11/12, depois da renovação,
+     religar os dois jobs (`cron.alter_job(jobid, active := true)`). Confirmar o tamanho do plano (o teto supõe 100 créditos) e,
+     após 1 semana, recalibrar `credits_per_million_tokens` (aba Usage ÷ tokens de `ai_runs`; `docs/TRILHAS.md`).
 - **P1** (detalhe em [docs/colaboracao/backlog.md](docs/colaboracao/backlog.md)): 4 auditar `ia_diaria` (pista e explicação com letra: feito, PR #37; gabarito em lote: falta) · 5 harness Vitest do front · 6 painel de custo/lições de IA · 7 reportes viram lições · 8 Sentry e alerta de 402/falhas · 8a `plus_internal_grants` vs produção · 8b Mercado Pago pronto e desligado · 8c PGlite na CI · 8d Mercado Pago fase 4 · 8e exclusão de conta no app · 8f movimento reduzido · 8g consentimento antes do modelo · 8h Radar publica fatos sem revisão · 8i Radar `nome`/`esfera` sem portão · 8j Mercado Pago prévia/lembretes · 8k docs defasados e `radarDb` · 8l campanha do simulado · 8m testar skills dos cargos · 8n licença ORA 2.3 · 8o Firecrawl `proxy: basic` · 8p Stripe/PRs de implantação · 8q hook hawkscan · 8r banco antigo com pista (P0.8) · 8s erradas caricatas e métrica de chute.
 - **P2** (mesmo arquivo): 9 FSRS · 10 TRI · 11 Mentor com ferramentas · 12 app nas lojas (D5). **Referências:** 13–20 (17a: coletor JSON/RSS do Radar). **Pilotos do radar:** 21 Firecrawl (sem fonte-alvo; migrations aplicadas) · 22 elephant-goldfish · 23 unslop no Quiz · 24 ts-reset (`quizSession.ts:48`). **P3:** B2B, CAT, MCP de conteúdo.
 
@@ -80,6 +82,16 @@ na mesma posição) estão em `rules/stack/`.
 
 ## Handoff mais recente
 <!-- Sempre o topo = o mais recente. Template: docs/colaboracao/handoff-template.md -->
+
+### 2026-11-30 (tarde) · Teto de 25% dos créditos para geração e Radar (`engenheiro-ia` + `edge-functions` + `supabase-db`)
+
+- **Pedido do dono (D18):** restavam 1,16 crédito com renovação em 11/12, e o saldo já tinha acabado de 16 a 19/11 (402 em `ai_runs`: 72 falhas/dia na geração, Radar parado, Mentor de um aluno em 17/11).
+- **Em produção (com autorização):** `generate-track-questions` e `radar-concursos` com `active = false` às ~13:10 UTC de 30/11. Nada mais foi alterado no banco.
+- **Código (PR deste branch):** `_shared/ai/budget.ts` (ciclo do dia 11, ritmo `teto × dia / dias do ciclo`, tokens→créditos a 6,3/M); a geração reserva o custo estimado por matéria e o cron só gasta o que o ritmo libera; o Radar fora do ritmo roda até 2×/semana; no teto, os botões do admin respondem 429 com a data da renovação. Migration `20261130130000`: RPC `ai_tokens_since` (só `service_role`), `platform_settings.ai_background_budget`, específicas 42→21, Radar diário às 06:17 UTC (sem religar). Correção do P2 do Codex (orçamento mínimo 75 s).
+- **Achado:** o custo do banco vem dos dias de trabalho no projeto (em 15/11 a geração rodou e o banco custou ~0,1 crédito); a cobrança de IA mostra `gemini-3.8-flash` para chamadas que pedem `gemini-2.5-pro`.
+- **Testado:** `deno test` (120) e `deno check`; `test:unit`, typecheck, lint, build; migration 2× no PGlite (soma de tokens, grants, metas, horário com e sem pg_cron).
+- **Não testado:** o teto com o gateway de verdade; a conversão 6,3 créditos/M é estimativa (calibrar).
+- **Próximo passo:** P0.9.
 
 ### 2026-11-30 · Menos créditos do Lovable na fábrica de questões (`engenheiro-ia` + `edge-functions` + `supabase-db`)
 
@@ -90,16 +102,3 @@ na mesma posição) estão em `rules/stack/`.
 - **Testado:** `deno test` (111) e `deno check`; `test:unit`, typecheck, lint, build; migration 2× no PGlite, com e sem pg_cron simulado.
 - **Não testado:** a função nova com modelo de verdade e a concorrência 6 no gateway (antes eram 3 matérias por vez).
 - **Próximo passo sugerido:** P0.9; com 7 dias de dados, decidir o porte `pico` e se o Radar e as cortesias vão para a mesma janela.
-
-### 2026-11-28 · Revisão das pistas aplicada em produção e fábrica nova publicada (`supabase-db` + `edge-functions`)
-
-- **Objetivo da sessão:** o dono pediu para aplicar `20261128120000_revisao_pistas_cmc26.sql` e publicar `generate-track-questions` (D4).
-- **O que mudou em produção:** backup `backup.questions_pre_revisao_20261128` (3.271 linhas, sem grants para `anon`/`authenticated`); migration de 1,26 MB baixada pelo `pg_net` do commit `5e7592f`, sha256 conferido (`5fcbf0d4…59482`), aplicada numa transação e registrada em `schema_migrations` (procedimento em `rules/stack/sql-rls.md`). Função publicada pelo agente do Lovable às 18:48 UTC (código igual ao do merge; o Lovable só regenerou `types.ts`, commit `f80bd96`).
-- **Resultado (SELECT contra o backup):** 0 gabaritos mudados e 0 linhas novas; 626 autorais, 230 da fábrica e 1 do banco antigo reescritas; 80 explicações trocadas; 21 inativadas (o Venn, 8 com pista e 12 pelo teto em Sonorização). Câmara de Cuiabá: 0 ativas com pista; correta mais longa em 6–31% das autorais e 14–35% das da fábrica por matéria.
-- **Achados:** 3 reescritas da fábrica mudaram a correta de posição e a guarda da migration as pulou (`aba57f3c` inativada por pista, `d649ef9e` ainda com explicação que cita letra, `bfc0884d`). O `--verify-sql` passou a conferir o gabarito (teste novo; contra o backup acusa 17/18 em Controlador Interno). Banco antigo fora das trilhas: 1.055 ativas, 423 com pista (P0.8).
-- **Testado:** forma de aplicar (`EXECUTE` com hash) no PGlite com o teste de revisão completo; `test:unit` e o teste do `--verify-sql`.
-- **Não testado:** a fábrica nova com modelo de verdade (1ª rodada em 29/11, 05:00 UTC).
-- **Decisões tomadas:** nenhuma D nova. **Armadilhas novas:** guarda por gabarito pula reescrita em silêncio (virou regra em `rules/stack/content-questions.md`).
-- **Bloqueios / pendências:** P0.7 (conferir a 1ª rodada; apagar o backup depois) e P0.8 (banco antigo).
-- **Próximo passo sugerido:** `curador-conteudo` refaz as 3 reescritas na mesma posição e propõe o plano do banco antigo ao dono.
-- **Compactação (fechamento do PR #40):** ficam 2 handoffs (o de compactação e plugins saiu; D17 está no `CLAUDE.md`); o de 28/11 do PR #37 ficou em 3 linhas; P0.1, P0.4, P0.6, D4, D8 e o piloto 21 deixaram de pedir conferência do que já está em produção (SELECT de 28/11).

@@ -32,7 +32,12 @@ As áreas e o foco de cada coordenador ficam em `radar_areas` (Segurança Públi
 Carreiras Jurídicas, Fiscal e Controle, Bancária, Administração Pública, Legislativo, Educação,
 Saúde, TI, Militares, ENEM e Vestibulares). Nova área = nova linha; o coordenador nasce com ela.
 
-## Fluxo do monitoramento (a cada 3 horas, `pg_cron`)
+## Fluxo do monitoramento (`pg_cron` diário às 06:17 UTC, sujeito ao teto de créditos)
+
+Desde 30/11/2026 (migration `20261130130000`), o Radar divide com a fábrica de questões o teto de 25% dos
+créditos mensais do Lovable (`_shared/ai/budget.ts`). O cron dispara uma vez por dia; a função só roda se o
+gasto do ciclo estiver dentro do ritmo ou, fora dele, se rodou menos de 2 vezes nos últimos 7 dias. No teto do
+ciclo, nem o botão "Verificar agora" roda (responde 429 com a data da renovação).
 
 1. **Coleta (sem IA, `fetcher.ts`)** — fontes vencidas (intervalo por fonte, recuo exponencial
    após falhas), no máximo `RADAR_MAX_SOURCES` por execução. Só `https` público, sem IP literal,

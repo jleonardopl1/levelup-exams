@@ -126,6 +126,10 @@ Plataforma gamificada de estudos para concursos públicos, vestibulares e ENEM (
   Modelos por papel: `QUESTION_MODEL`, `QUESTION_REVIEW_MODEL`, `QUESTION_SOLVER_MODELS` (1 solucionador,
   `QUESTION_MAX_SOLVERS`), `QUESTION_ARBITER_MODEL`; `QUESTION_PIPELINE=classic` desliga solucionador/árbitro.
   Dois disparos em lote por dia (05:00 e 05:20 UTC); meta em janela de 7 dias, sem descartar aprovada (`schedule.ts`).
+- **Teto de créditos** (`_shared/ai/budget.ts`, decisão do dono de 30/11/2026): geração e Radar juntos gastam no
+  máximo 25% dos créditos mensais do Lovable, em ritmo estável no ciclo (renovação no dia 11); config em
+  `platform_settings.ai_background_budget`. Radar fora do ritmo: no máximo 2 execuções por semana. Mentor e
+  discursiva (alunos) ficam fora do teto. Sem medir o gasto, os jobs não geram (falha fechada).
 - Mentor (`ai-mentor`, streaming, `MENTOR_MODEL`) e discursiva (`essay-review`, `ESSAY_MODEL`)
   usam a mesma camada (telemetria; a discursiva também usa o cliente com prazo). O prompt do
   Mentor fica em `ai-mentor/prompt.ts` (modos `direto`/`socratico`, texto simples sem Markdown,
