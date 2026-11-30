@@ -313,7 +313,7 @@ serve(withCors(async (req) => {
         });
         // Linha de fluxo de trabalho (invoke_workflow, nas convenções OTel GenAI): o resumo da matéria.
         telemetry.record(
-          { agent: "orquestrador", model: "", promptVersion: "pipeline@2026-11-24", status: "ok", attempts: 1, latencyMs: Date.now() - startedAt, inputTokens: null, outputTokens: null },
+          { agent: "orquestrador", model: "", promptVersion: "pipeline@2026-11-30", status: "ok", attempts: 1, latencyMs: Date.now() - startedAt, inputTokens: null, outputTokens: null },
           { subjectId: ctx.subjectId, metadata: { operation: "invoke_workflow", requested: missing, inserted: r.inserted, lessons: r.lessons, ...r.stats } },
         );
         return { subject: ctx.slug, requested: missing, inserted: r.inserted, status, stats: r.stats };

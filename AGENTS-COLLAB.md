@@ -71,8 +71,8 @@ na mesma posição) estão em `rules/stack/`.
   8. **Banco antigo com pista (P1.8r, decidir com o dono):** 1.055 questões ativas fora das trilhas (49 matérias sem
      `slug` + 40 sem matéria), 423 com a correta muito mais longa e 57–63% com a correta como a mais longa.
   9. **Créditos do Lovable (30/11):** publicar a `generate-track-questions` desta versão e **depois** aplicar
-     `20261130120000` (só com o dono; a ordem inversa deixa 13 matérias sem gerar). Em 7 dias, conferir em `ai_runs`
-     publicadas por matéria (~21/semana), custo por questão e `reasoning_tokens`. Porte do banco: ver handoff de 30/11.
+     `20261130120000` (só com o dono; a ordem inversa deixa 13 matérias sem gerar). Em 7 dias, comparar em `ai_runs`
+     `elaborador@2026-11-30`/`pipeline@2026-11-30` com as de 24/11: publicadas por matéria (~21/semana), tokens por questão e `reasoning_tokens`. Porte do banco: ver handoff de 30/11.
 - **P1** (detalhe em [docs/colaboracao/backlog.md](docs/colaboracao/backlog.md)): 4 auditar `ia_diaria` (pista e explicação com letra: feito, PR #37; gabarito em lote: falta) · 5 harness Vitest do front · 6 painel de custo/lições de IA · 7 reportes viram lições · 8 Sentry e alerta de 402/falhas · 8a `plus_internal_grants` vs produção · 8b Mercado Pago pronto e desligado · 8c PGlite na CI · 8d Mercado Pago fase 4 · 8e exclusão de conta no app · 8f movimento reduzido · 8g consentimento antes do modelo · 8h Radar publica fatos sem revisão · 8i Radar `nome`/`esfera` sem portão · 8j Mercado Pago prévia/lembretes · 8k docs defasados e `radarDb` · 8l campanha do simulado · 8m testar skills dos cargos · 8n licença ORA 2.3 · 8o Firecrawl `proxy: basic` · 8p Stripe/PRs de implantação · 8q hook hawkscan · 8r banco antigo com pista (P0.8) · 8s erradas caricatas e métrica de chute.
 - **P2** (mesmo arquivo): 9 FSRS · 10 TRI · 11 Mentor com ferramentas · 12 app nas lojas (D5). **Referências:** 13–20 (17a: coletor JSON/RSS do Radar). **Pilotos do radar:** 21 Firecrawl (sem fonte-alvo; migrations aplicadas) · 22 elephant-goldfish · 23 unslop no Quiz · 24 ts-reset (`quizSession.ts:48`). **P3:** B2B, CAT, MCP de conteúdo.
 
