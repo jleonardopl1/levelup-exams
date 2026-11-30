@@ -119,8 +119,14 @@ type Supabase = any; // eslint-disable-line @typescript-eslint/no-explicit-any
 /** Estado do teto agora; `null` se não deu para medir (quem chama não deve gastar IA). */
 export async function loadBudgetStatus(supabase: Supabase, now = Date.now()): Promise<BudgetStatus | null> {
   try {
-    const { data: setting } = await supabase
+    const { data: setting, error: settingError } = await supabase
       .from("platform_settings").select("value").eq("key", BUDGET_SETTING_KEY).maybeSingle();
+    // Linha ausente = padrões; consulta que falhou = configuração desconhecida (pode ser o 0 que
+    // desliga os jobs): não mede, não gasta.
+    if (settingError) {
+      console.warn(`configuração do teto de IA ilegível: ${String(settingError.message).slice(0, 120)}`);
+      return null;
+    }
     const cfg = parseBudgetConfig(setting?.value);
     const { start } = billingCycle(now, cfg.billingDay);
     const { data, error } = await supabase.rpc("ai_tokens_since", {
@@ -144,12 +150,35 @@ export async function loadBudgetStatus(supabase: Supabase, now = Date.now()): Pr
 export const RADAR_OFF_PACE_WEEKLY_RUNS = 2;
 
 /**
- * Pode o cron rodar? No teto do ciclo, nunca. Dentro do ritmo, sim (no horário do cron).
- * Acima do ritmo, só se rodou menos de `offPaceWeeklyRuns` vezes nos últimos 7 dias.
+ * Tokens de uma execução do Radar no pior caso, limitada por RADAR_MAX_SOURCES e RADAR_MAX_EXTRACTIONS
+ * (medido em 11/2026: Batedor ~3,2 mil por fonte; Analista de edital + Verificador ~10,3 mil por
+ * extração; coordenadores ~1 mil por área). Com os padrões 8 e 8, ~122 mil (~0,8 crédito).
  */
-export function cronRunAllowed(s: BudgetStatus, cronRunsLast7Days: number, offPaceWeeklyRuns = RADAR_OFF_PACE_WEEKLY_RUNS): boolean {
-  if (s.exhausted) return false;
-  if (s.withinPace) return true;
+export function radarRunEstimateTokens(maxSources: number, maxExtractions: number): number {
+  return 3_500 * maxSources + 10_500 * maxExtractions + 10_000;
+}
+
+/** Rascunho de trilha: edital de até 200 mil caracteres para o Analista de banca e o Arquiteto. */
+export const RADAR_DRAFT_ESTIMATE_TOKENS = 130_000;
+
+/** A execução estimada cabe no que resta do ciclo? (reserva antes de admitir: o teto não estoura). */
+export function fitsCycle(s: BudgetStatus, estimateCredits: number): boolean {
+  return !s.exhausted && s.spentCredits + estimateCredits <= s.config.monthlyCredits;
+}
+
+/**
+ * Pode o cron rodar uma execução de custo estimado `estimateCredits`? Só se couber no que resta do
+ * ciclo. Cabendo também no ritmo de hoje, roda; acima do ritmo, só se rodou menos de
+ * `offPaceWeeklyRuns` vezes nos últimos 7 dias.
+ */
+export function cronRunAllowed(
+  s: BudgetStatus,
+  cronRunsLast7Days: number,
+  estimateCredits = 0,
+  offPaceWeeklyRuns = RADAR_OFF_PACE_WEEKLY_RUNS,
+): boolean {
+  if (!fitsCycle(s, estimateCredits)) return false;
+  if (s.spentCredits + estimateCredits <= s.paceCredits) return true;
   return cronRunsLast7Days < offPaceWeeklyRuns;
 }
 

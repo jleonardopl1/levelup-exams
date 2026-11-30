@@ -38,7 +38,8 @@ DENO_NO_PACKAGE_JSON=1 deno check --no-lock supabase/functions/<nome>/index.ts
   elaborador e cairia no revisor. São 2 disparos por dia (05:00 e 05:20 UTC); a função antiga (3 matérias
   por disparo) com o horário novo deixaria 13 matérias sem gerar: publique a função antes da `20261130120000`.
 - Geração e Radar consultam o teto de créditos (`_shared/ai/budget.ts`) antes de chamar modelo: sem a RPC
-  `ai_tokens_since`, não geram nada (falha fechada; sem a linha em `platform_settings`, valem os padrões). Job novo de IA em segundo plano
+  `ai_tokens_since` ou com a leitura de `platform_settings` falhando, não geram nada (falha fechada; sem a linha,
+  valem os padrões). Cada execução reserva o custo estimado antes de entrar. Job novo de IA em segundo plano
   entra em `BACKGROUND_FUNCTIONS` e consulta o teto; função que atende aluno ao vivo fica fora.
 - Telemetria (`ai_runs`) e lições são best effort: sem a migration, a função segue e só avisa no log.
   Falta de linhas em `ai_runs` não prova que a IA não roda.

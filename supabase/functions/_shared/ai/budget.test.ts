@@ -5,8 +5,10 @@ import {
   creditsFromTokens,
   cronRunAllowed,
   DEFAULT_BUDGET,
+  fitsCycle,
   loadBudgetStatus,
   parseBudgetConfig,
+  radarRunEstimateTokens,
   tokensOf,
 } from "./budget.ts";
 
@@ -60,6 +62,23 @@ Deno.test("teto: Radar — no ritmo roda; fora do ritmo, até 2 por semana; no t
   assert(!cronRunAllowed(exhausted, 0));
 });
 
+Deno.test("teto: execução só entra se o custo estimado couber no que resta (achado do Codex no #42)", () => {
+  const est = creditsFromTokens(radarRunEstimateTokens(8, 8), cfg); // ~122 mil tokens = ~0,77 crédito
+  assertAlmostEquals(est, 0.77, 0.01);
+  // 24,998 de 25 créditos: abaixo do teto, mas uma execução inteira não cabe.
+  const almost = budgetStatus(3_968_000, at("2027-01-10T06:00:00Z"), cfg);
+  assert(!almost.exhausted);
+  assert(!fitsCycle(almost, est));
+  assert(!cronRunAllowed(almost, 0, est));
+  // Cabe no ciclo mas não no ritmo de hoje: vale a regra das 2 por semana.
+  const offPace = budgetStatus(300_000, at("2026-12-12T06:00:00Z"), cfg); // 1,89 > ritmo 1,61
+  assert(fitsCycle(offPace, est));
+  assert(cronRunAllowed(offPace, 1, est) && !cronRunAllowed(offPace, 2, est));
+  // No ritmo só se gasto + estimativa couberem no ritmo do dia.
+  const onPace = budgetStatus(0, at("2026-12-15T06:00:00Z"), cfg); // ritmo de 5 dias = 4,03
+  assert(cronRunAllowed(onPace, 9, est));
+});
+
 Deno.test("teto: tokens da telemetria somam entrada, saída e raciocínio", () => {
   assertEquals(tokensOf([
     { input_tokens: 100, output_tokens: 50, metadata: { reasoning_tokens: 25 } },
@@ -76,6 +95,11 @@ Deno.test("teto: sem a RPC (migration não aplicada) devolve null — quem chama
     rpc: () => Promise.resolve({ data: null, error: { message: "function ai_tokens_since does not exist" } }),
   };
   assertEquals(await loadBudgetStatus(supabase), null);
+
+  // Configuração ilegível: não cai no padrão de 25 (poderia ser o 0 que desliga os jobs).
+  const failing = { select: () => failing, eq: () => failing, maybeSingle: () => Promise.resolve({ data: null, error: { message: "timeout" } }) };
+  const settingsDown = { from: () => failing, rpc: () => Promise.resolve({ data: 0, error: null }) };
+  assertEquals(await loadBudgetStatus(settingsDown), null);
 
   const ok = { from: () => chain, rpc: () => Promise.resolve({ data: 1_000_000, error: null }) };
   const s = await loadBudgetStatus(ok, at("2026-12-12T05:00:00Z"));

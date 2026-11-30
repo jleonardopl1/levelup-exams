@@ -36,8 +36,9 @@ Saúde, TI, Militares, ENEM e Vestibulares). Nova área = nova linha; o coordena
 
 Desde 30/11/2026 (migration `20261130130000`), o Radar divide com a fábrica de questões o teto de 25% dos
 créditos mensais do Lovable (`_shared/ai/budget.ts`). O cron dispara uma vez por dia; a função só roda se o
-gasto do ciclo estiver dentro do ritmo ou, fora dele, se rodou menos de 2 vezes nos últimos 7 dias. No teto do
-ciclo, nem o botão "Verificar agora" roda (responde 429 com a data da renovação).
+custo estimado da execução (pior caso pelos limites `RADAR_MAX_*`, ~0,8 crédito) couber no que resta do ciclo e,
+além disso, no ritmo do dia ou, fora dele, se rodou menos de 2 vezes nos últimos 7 dias. Se não couber no que resta,
+nem o botão "Verificar agora" nem o rascunho de trilha rodam (respondem 429 com o saldo e a data da renovação).
 
 1. **Coleta (sem IA, `fetcher.ts`)** — fontes vencidas (intervalo por fonte, recuo exponencial
    após falhas), no máximo `RADAR_MAX_SOURCES` por execução. Só `https` público, sem IP literal,
