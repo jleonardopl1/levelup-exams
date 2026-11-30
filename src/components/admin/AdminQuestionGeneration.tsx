@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Loader2, Sparkles } from 'lucide-react';
 import { toast } from 'sonner';
+import { parseErrorBody } from '@/lib/errorBody';
 
 interface RunRow {
   id: number;
@@ -36,7 +37,12 @@ export function AdminQuestionGeneration() {
   const generate = useMutation({
     mutationFn: async () => {
       const { data, error } = await supabase.functions.invoke('generate-track-questions', { body: {} });
-      if (error) throw error;
+      if (error) {
+        // A função explica o motivo no corpo (ex.: teto mensal de IA atingido).
+        const ctx = (error as { context?: Response }).context;
+        const body = ctx && typeof ctx.json === 'function' ? await ctx.json().catch(() => null) : null;
+        throw new Error(parseErrorBody(body).error ?? 'Falha ao gerar questões. Verifique os logs da função.');
+      }
       return data as { processed: { subject: string; inserted: number; status: string }[]; remaining_subjects: number };
     },
     onSuccess: (data) => {
@@ -48,7 +54,7 @@ export function AdminQuestionGeneration() {
       );
       queryClient.invalidateQueries({ queryKey: ['admin-generation-runs'] });
     },
-    onError: () => toast.error('Falha ao gerar questões. Verifique os logs da função.'),
+    onError: (e) => toast.error(e instanceof Error ? e.message : 'Falha ao gerar questões. Verifique os logs da função.'),
   });
 
   const today = runs?.filter((r) => r.run_date === new Date().toLocaleDateString('en-CA', { timeZone: 'America/Cuiaba' }));

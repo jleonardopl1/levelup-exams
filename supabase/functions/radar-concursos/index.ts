@@ -26,6 +26,15 @@ import { corsHeaders, withCors } from "../_shared/cors.ts";
 import { jsonResponse, readJson, requireAdmin, UUID_RE } from "../_shared/utils.ts";
 import { createGatewayClient, modelFromEnv } from "../_shared/ai/llm.ts";
 import { createTelemetry } from "../_shared/ai/telemetry.ts";
+import {
+  budgetSummary,
+  creditsFromTokens,
+  cronRunAllowed,
+  fitsCycle,
+  loadBudgetStatus,
+  RADAR_DRAFT_ESTIMATE_TOKENS,
+  radarRunEstimateTokens,
+} from "../_shared/ai/budget.ts";
 import { slugify } from "./evidence.ts";
 import { diffNewLines, fetchPage, FetchError, fetchRendered, RENDER_TIMEOUT_MS } from "./fetcher.ts";
 import { type ChangedPage, type ConcursoOutcome, isSourceDue, pool, requireReviewForRendered, runMonitor } from "./pipeline.ts";
@@ -466,6 +475,32 @@ serve(withCors(async (req) => {
 
   const body = (await readJson<Record<string, unknown>>(req, 200_000)) ?? {};
   const action = body.action === "draft_track" ? "draft_track" : "monitor";
+
+  // Teto mensal compartilhado com a fábrica de questões (_shared/ai/budget.ts). A execução reserva o
+  // custo do pior caso (limitado por RADAR_MAX_*) e só entra se couber no que resta do ciclo; acima
+  // do ritmo, o cron roda no máximo 2 vezes por semana. Sem medir, não roda.
+  const budget = await loadBudgetStatus(supabase);
+  if (!budget) return jsonResponse({ error: "Não foi possível medir o teto de gasto de IA; o radar não rodou." }, 503);
+  const summary = budgetSummary(budget);
+  const estimate = creditsFromTokens(
+    action === "draft_track"
+      ? RADAR_DRAFT_ESTIMATE_TOKENS
+      : radarRunEstimateTokens(intEnv("RADAR_MAX_SOURCES", 8, 1, 20), intEnv("RADAR_MAX_EXTRACTIONS", 8, 1, 30)),
+    budget.config,
+  );
+  if (isCron) {
+    const { count, error: countError } = await supabase
+      .from("radar_runs").select("id", { count: "exact", head: true })
+      .eq("trigger", "cron").gte("started_at", new Date(startedAt - 7 * 86_400_000).toISOString());
+    if (countError || !cronRunAllowed(budget, count ?? 0, estimate)) {
+      return jsonResponse({ skipped: countError ? "contagem_indisponivel" : "teto_mensal", budget: summary });
+    }
+  } else if (!fitsCycle(budget, estimate)) {
+    const left = Math.max(0, Math.round((summary.monthly_credits - summary.spent_credits) * 100) / 100);
+    return jsonResponse({
+      error: `Teto mensal de IA da geração e do Radar: restam ${left} de ${summary.monthly_credits} créditos e esta execução pode custar até ${Math.round(estimate * 100) / 100}. Libera em ${summary.cycle_end}.`,
+    }, 429);
+  }
 
   if (action === "draft_track") {
     if (!adminId) return jsonResponse({ error: "Acesso negado" }, 403);

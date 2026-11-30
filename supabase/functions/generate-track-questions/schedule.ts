@@ -80,14 +80,24 @@ export function canAttempt(tally: SubjectTally = EMPTY, opts: { manual: boolean;
 }
 
 /**
+ * Tokens que uma rodada da matéria deve gastar (elaborador, revisor e solucionador), para reservar
+ * o teto antes de começar. Medido em 11/2026: ~12 mil com 3 pedidas e ~14 mil com 6; a legislação
+ * local manda os fatos verificados a três agentes. Estimativa de propósito um pouco acima.
+ */
+export function estimateSubjectTokens(missing: number, grounded: boolean): number {
+  return 9_000 + 1_000 * (missing + CANDIDATE_MARGIN) + (grounded ? 10_000 : 0);
+}
+
+/**
  * Executa `work` para cada item com no máximo `concurrency` em paralelo. Um item só começa
  * se ainda houver `minStartMs` até o prazo (tempo de um pipeline inteiro): matéria começada
- * sem tempo gastaria o elaborador e cairia no revisor. Os que não começam são devolvidos.
+ * sem tempo gastaria o elaborador e cairia no revisor. `canStart` (ex.: o teto de créditos)
+ * pode recusar um item; os que não começam são devolvidos em `skipped`.
  */
 export async function runPool<T, R>(
   items: T[],
   work: (item: T) => Promise<R>,
-  opts: { concurrency: number; deadline: number; minStartMs: number; now: () => number },
+  opts: { concurrency: number; deadline: number; minStartMs: number; now: () => number; canStart?: (item: T) => boolean },
 ): Promise<{ results: R[]; skipped: T[] }> {
   const queue = [...items];
   const results: R[] = [];
@@ -98,6 +108,10 @@ export async function runPool<T, R>(
       if (opts.deadline - opts.now() < opts.minStartMs) {
         skipped.push(item, ...queue.splice(0));
         return;
+      }
+      if (opts.canStart && !opts.canStart(item)) {
+        skipped.push(item);
+        continue;
       }
       results.push(await work(item));
     }

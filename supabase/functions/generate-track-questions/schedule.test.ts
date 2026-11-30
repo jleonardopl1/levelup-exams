@@ -1,5 +1,5 @@
 import { assert, assertEquals } from "https://deno.land/std@0.190.0/testing/asserts.ts";
-import { canAttempt, MAX_CATCH_UP, missingToday, runPool, tallyRuns, windowStartMs } from "./schedule.ts";
+import { canAttempt, estimateSubjectTokens, MAX_CATCH_UP, missingToday, runPool, tallyRuns, windowStartMs } from "./schedule.ts";
 
 const DAY = 86_400_000;
 const TODAY = Date.parse("2026-11-30T00:00:00-04:00");
@@ -66,4 +66,18 @@ Deno.test("schedule: pool vazio não chama o trabalho", async () => {
   });
   assertEquals(results, []);
   assertEquals(skipped, []);
+});
+
+Deno.test("schedule: canStart recusa um item e o pool segue com os outros", async () => {
+  const { results, skipped } = await runPool([1, 2, 3, 4], (n) => Promise.resolve(n), {
+    concurrency: 2, deadline: 1_000, minStartMs: 0, now: () => 0, canStart: (n) => n % 2 === 1,
+  });
+  assertEquals(results.sort(), [1, 3]);
+  assertEquals(skipped.sort(), [2, 4]);
+});
+
+Deno.test("schedule: estimativa de tokens cresce com o pedido e com a legislação local", () => {
+  assertEquals(estimateSubjectTokens(3, false), 14_000);
+  assert(estimateSubjectTokens(6, false) > estimateSubjectTokens(3, false));
+  assertEquals(estimateSubjectTokens(3, true) - estimateSubjectTokens(3, false), 10_000);
 });
