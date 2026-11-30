@@ -193,3 +193,14 @@ Deno.test("pipeline: matéria no teto de 'correta mais longa' recusa candidata a
   // O revisor só viu as duas que passaram no portão.
   assert(!calls.find((c) => c.agent === "revisor")!.user.includes("publicidade dos atos oficiais"));
 });
+
+Deno.test("pipeline: aprovada além do que falta não é descartada (até o que foi pedido)", async () => {
+  const { llm, calls } = fakeLlm({
+    elaborador: () => ({ questoes: [q(1), q(2), q(3), q(4), q(5), q(6)] }), // pediu 2 + margem 2 = 4; veio 6
+    revisor: approveAll(6),
+    solucionador: solveAll([0, 0, 0, 0, 0, 0]),
+  });
+  const out = await runQualityPipeline(llm, input({ missing: 2 }), MODELS, config());
+  assertEquals(out.accepted.length, 4);
+  assert(calls.find((c) => c.agent === "elaborador")!.user.includes("Gere 4 questões"));
+});

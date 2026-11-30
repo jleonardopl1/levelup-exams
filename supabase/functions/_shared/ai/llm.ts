@@ -50,6 +50,12 @@ export interface LlmCallMeta {
   latencyMs: number;
   inputTokens: number | null;
   outputTokens: number | null;
+  /**
+   * Tokens de raciocínio, quando o gateway informa (`completion_tokens_details.reasoning_tokens`
+   * ou o que `total_tokens` tem além de entrada + saída). Modelos que "pensam" cobram esses
+   * tokens como saída; sem eles, a telemetria subestima o custo.
+   */
+  reasoningTokens?: number | null;
   error?: string;
 }
 
@@ -113,6 +119,20 @@ function toInt(v: unknown): number | null {
   return typeof v === "number" && Number.isFinite(v) ? Math.round(v) : null;
 }
 
+/** Raciocínio informado pelo provedor; senão, o excedente de total_tokens sobre entrada + saída. */
+export function reasoningFrom(
+  usage: { total_tokens?: unknown; completion_tokens_details?: { reasoning_tokens?: unknown } } | undefined,
+  inputTokens: number | null,
+  outputTokens: number | null,
+): number | null {
+  const explicit = toInt(usage?.completion_tokens_details?.reasoning_tokens);
+  if (explicit !== null) return explicit;
+  const total = toInt(usage?.total_tokens);
+  if (total === null || inputTokens === null || outputTokens === null) return null;
+  const extra = total - inputTokens - outputTokens;
+  return extra > 0 ? extra : null;
+}
+
 const defaultSleep = (ms: number) => new Promise<void>((resolve) => setTimeout(resolve, ms));
 
 export function createGatewayClient(options: GatewayClientOptions): LlmClient {
@@ -165,8 +185,15 @@ export function createGatewayClient(options: GatewayClientOptions): LlmClient {
     }
     const data = opts.parse(args);
     if (data === null) throw new AttemptError("saída fora do esquema", true);
-    const usage = payload.usage as { prompt_tokens?: unknown; completion_tokens?: unknown } | undefined;
-    return { data, inputTokens: toInt(usage?.prompt_tokens), outputTokens: toInt(usage?.completion_tokens) };
+    const usage = payload.usage as {
+      prompt_tokens?: unknown;
+      completion_tokens?: unknown;
+      total_tokens?: unknown;
+      completion_tokens_details?: { reasoning_tokens?: unknown };
+    } | undefined;
+    const inputTokens = toInt(usage?.prompt_tokens);
+    const outputTokens = toInt(usage?.completion_tokens);
+    return { data, inputTokens, outputTokens, reasoningTokens: reasoningFrom(usage, inputTokens, outputTokens) };
   }
 
   return {
@@ -178,6 +205,7 @@ export function createGatewayClient(options: GatewayClientOptions): LlmClient {
       let lastError = "sem tentativa";
       let inputTokens: number | null = null;
       let outputTokens: number | null = null;
+      let reasoningTokens: number | null = null;
 
       const meta = (status: "ok" | "error", error?: string): LlmCallMeta => ({
         agent: opts.agent,
@@ -188,6 +216,7 @@ export function createGatewayClient(options: GatewayClientOptions): LlmClient {
         latencyMs: now() - started,
         inputTokens,
         outputTokens,
+        reasoningTokens,
         ...(error ? { error } : {}),
       });
 
@@ -202,6 +231,7 @@ export function createGatewayClient(options: GatewayClientOptions): LlmClient {
           const out = await attemptOnce(opts, Math.min(baseTimeout, remaining));
           inputTokens = out.inputTokens;
           outputTokens = out.outputTokens;
+          reasoningTokens = out.reasoningTokens;
           const m = meta("ok");
           options.onCall?.(m);
           return { data: out.data, meta: m };

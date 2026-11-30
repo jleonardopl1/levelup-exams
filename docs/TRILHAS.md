@@ -52,7 +52,7 @@ Além da geração automática, lotes de questões autorais revisadas entram em 
 
 ## Questões novas toda semana
 
-A Edge Function `generate-track-questions` publica **3 questões novas por matéria por dia** (21 por semana, acima do mínimo de 15) com uma **fábrica multiagente** (detalhes em `docs/ARQUITETURA_MULTIAGENTE.md` §5.3). Para cada matéria ela:
+A Edge Function `generate-track-questions` publica **em média 3 questões novas por matéria por dia** (21 por semana, acima do mínimo de 15; 6 por dia nas matérias com `weekly_target` 42) com uma **fábrica multiagente** (detalhes em `docs/ARQUITETURA_MULTIAGENTE.md` §5.3). Para cada matéria ela:
 
 1. monta o contexto: conteúdo do edital por nível, tópicos menos explorados, últimos enunciados (para não repetir), uma base de fatos já verificados e as **lições** da matéria (erros já reprovados antes);
 2. o **Elaborador** gera as questões no padrão da banca;
@@ -63,14 +63,27 @@ A Edge Function `generate-track-questions` publica **3 questões novas por maté
 
 Na **Legislação municipal** (`ai_grounded_only = true`), a geração só pode usar os fatos já verificados das explicações autorais, o que impede artigos ou prazos inventados.
 
-O agendamento (`pg_cron` + `pg_net`) roda a cada 10 minutos entre 01h e 04h50 (horário de Cuiabá), até 3 matérias por chamada, parando quando a meta do dia é atingida. O administrador acompanha e dispara manualmente em **Admin → Questões → Questões novas das trilhas**.
+O agendamento (`pg_cron` + `pg_net`) dispara **duas vezes por dia, em lote**: 01h00 e 01h20 em Cuiabá (05:00 e 05:20 UTC; migration `20261130120000`). Cada disparo processa todas as matérias pendentes, `QUESTION_SUBJECT_CONCURRENCY` (padrão 6) em paralelo, e só começa uma matéria se ainda houver tempo para o pipeline inteiro; o das 01h20 é a repescagem. A meta é medida numa **janela de 7 dias** (`schedule.ts`): questão aprovada além da meta do dia fica no banco e abate os dias seguintes; dia abaixo da meta é compensado depois (até 2 a mais por dia); rodada parcial não se repete no mesmo dia, e só a matéria que não publicou nada ganha nova tentativa (até `QUESTION_MAX_ATTEMPTS_PER_DAY`, padrão 2). O administrador acompanha e dispara manualmente em **Admin → Questões → Questões novas das trilhas** (o disparo manual ignora o teto de tentativas).
+
+Custo estimado pelos tokens de `ai_runs` (23–30/11/2026) e pelo preço de tabela dos modelos Gemini: a saída do Elaborador é ~68% do gasto de IA da fábrica e do Radar juntos; toda a entrada da fábrica, ~21%; o Solucionador, ~4%; o Árbitro, 0,2% (decide 0,6% das candidatas). Para acompanhar depois de uma mudança:
+```sql
+-- tokens por papel e por dia (entrada, saída e raciocínio, quando o gateway informa)
+select created_at::date as dia, agent, model, count(*) as chamadas, sum(input_tokens) as entrada,
+       sum(output_tokens) as saida, sum((metadata->>'reasoning_tokens')::int) as raciocinio
+from ai_runs where function_name = 'generate-track-questions' and created_at > now() - interval '8 days'
+group by 1, 2, 3 order by 1, 2;
+-- aproveitamento: geradas x publicadas e arbitragem
+select created_at::date as dia, sum((metadata->>'generated')::int) as geradas, sum((metadata->>'inserted')::int) as publicadas,
+       sum((metadata->>'disputed')::int) as disputas, sum((metadata->>'arbitrated')::int) as arbitradas
+from ai_runs where agent = 'orquestrador' and created_at > now() - interval '8 days' group by 1 order by 1;
+```
 
 ## Implantação (nesta ordem)
 
 1. **Migrations**: `supabase db push` (aplica `20261110130000_study_tracks.sql`, a trilha, o agendamento e o segredo do agendador no Vault).
 2. **Segredos das Edge Functions** (Dashboard → Edge Functions → Secrets):
    - `LOVABLE_API_KEY`: já usado pelo Mentor IA;
-   - opcionais: `QUESTION_MODEL` (padrão `google/gemini-2.5-pro`), `QUESTION_REVIEW_MODEL`, `QUESTION_SOLVER_MODELS` (padrão `google/gemini-2.5-flash`; lista separada por vírgula), `QUESTION_ARBITER_MODEL`, `QUESTION_MAX_ARBITRATIONS` (padrão 3), `QUESTION_PIPELINE` (`classic` desliga solucionador e árbitro), `QUESTIONS_PER_SUBJECT_DAY` (padrão 3);
+   - opcionais: `QUESTION_MODEL` (padrão `google/gemini-2.5-pro`), `QUESTION_REVIEW_MODEL`, `QUESTION_SOLVER_MODELS` (padrão `google/gemini-2.5-flash`; lista separada por vírgula), `QUESTION_ARBITER_MODEL`, `QUESTION_MAX_SOLVERS` (padrão 1: com mais de um modelo em `QUESTION_SOLVER_MODELS`, só o primeiro roda, a não ser que este teto suba), `QUESTION_MAX_ARBITRATIONS` (padrão 3), `QUESTION_PIPELINE` (`classic` desliga solucionador e árbitro), `QUESTIONS_PER_SUBJECT_DAY` (padrão 3), `QUESTION_SUBJECT_CONCURRENCY` (padrão 6), `QUESTION_MAX_ATTEMPTS_PER_DAY` (padrão 2);
    - `QUESTION_CRON_SECRET` **não é mais necessário**: a migration `20261110140000_question_cron_secret_vault.sql` gera o segredo dentro do Vault e a função o lê de lá (RPC `get_question_cron_secret`, só `service_role`). Se a variável existir, ela tem prioridade e precisa ser igual ao segredo `question_cron_secret` do Vault.
 3. **Publicar a função**: `supabase functions deploy generate-track-questions`; no Lovable Cloud, peça ao agente do Lovable que publique a função com o código da `main` (código vindo do GitHub não é publicado sozinho).
 4. **Vault** (SQL Editor, uma vez por projeto), para o agendador saber o endereço do projeto:

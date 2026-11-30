@@ -1,7 +1,7 @@
 /**
  * Orquestração da fábrica de questões (uma matéria por vez).
  *
- *  1. Elaborador gera N+2 candidatas (com as lições da matéria no prompt).
+ *  1. Elaborador gera N+CANDIDATE_MARGIN candidatas (com as lições da matéria no prompt).
  *  2. Portão determinístico: esquema + falhas clássicas de elaboração (quality.ts) + pista
  *     de tamanho (length-cue.ts), inclusive o teto por matéria: se no banco recente a correta
  *     já é a mais longa em muitas questões, candidata com a correta mais longa é recusada
@@ -34,6 +34,7 @@ import {
 } from "./agents.ts";
 import { type BankLengthStats, LENGTH_CUE, lengthProfile, longestBudget } from "./length-cue.ts";
 import { arbiterKeeps, decide, itemFlaws } from "./quality.ts";
+import { CANDIDATE_MARGIN } from "./schedule.ts";
 import type { GeneratedQuestion, LessonSource, ReviewVerdict, SolverVote, SubjectContext } from "./types.ts";
 
 export type PipelineMode = "multiagent" | "classic";
@@ -121,7 +122,8 @@ export async function runQualityPipeline(
   const lessons: PipelineOutcome["lessons"] = [];
 
   // 1. Elaborador
-  const gen = generationPrompts(ctx, input.missing + 2, input.recent, input.topics, facts, input.lessons, input.recentLength);
+  const requestedCount = input.missing + CANDIDATE_MARGIN;
+  const gen = generationPrompts(ctx, requestedCount, input.recent, input.topics, facts, input.lessons, input.recentLength);
   const generated = await llm.callTool({
     agent: "elaborador",
     promptVersion: PROMPT_VERSIONS.elaborador,
@@ -260,5 +262,7 @@ export async function runQualityPipeline(
     }
   }
 
-  return { accepted: accepted.slice(0, input.missing), lessons, stats };
+  // Aprovada além do que faltava não é descartada: entra no banco e abate a meta dos
+  // próximos dias (janela móvel em schedule.ts). O teto é o que foi pedido ao elaborador.
+  return { accepted: accepted.slice(0, requestedCount), lessons, stats };
 }

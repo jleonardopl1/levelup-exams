@@ -33,6 +33,9 @@ DENO_NO_PACKAGE_JSON=1 deno check --no-lock supabase/functions/<nome>/index.ts
   `bun run test:unit` precisa de Node 22.18+.
 - O pg_cron espera 150 s pela `generate-track-questions`: o pipeline tem orçamento de 140 s
   (`QUESTION_RUN_BUDGET_MS`); o árbitro só entra se sobrar ≥ 20 s e disputa não arbitrada é reprovada.
+  Uma matéria só começa com ≥ 75 s até o prazo (pipeline inteiro): começada sem tempo, gastaria o
+  elaborador e cairia no revisor. São 2 disparos por dia (05:00 e 05:20 UTC); a função antiga (3 matérias
+  por disparo) com o horário novo deixaria 13 matérias sem gerar: publique a função antes da `20261130120000`.
 - Telemetria (`ai_runs`) e lições são best effort: sem a migration, a função segue e só avisa no log.
   Falta de linhas em `ai_runs` não prova que a IA não roda.
 - `gateway 402` = saldo de IA do workspace do Lovable esgotado (Mentor, discursiva e geração param;

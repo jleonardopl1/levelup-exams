@@ -1,11 +1,11 @@
 import { assert, assertEquals, assertRejects } from "https://deno.land/std@0.190.0/testing/asserts.ts";
-import { backoffDelay, createGatewayClient, type LlmCallMeta, LlmError } from "./llm.ts";
+import { backoffDelay, createGatewayClient, type LlmCallMeta, LlmError, reasoningFrom } from "./llm.ts";
 import { fenceUntrusted, neutralize } from "./guardrails.ts";
 import { createTelemetry, toRow } from "./telemetry.ts";
 
 const TOOL = { name: "t", description: "d", parameters: { type: "object" } };
 
-function toolResponse(args: unknown, status = 200, usage = { prompt_tokens: 10, completion_tokens: 5 }) {
+function toolResponse(args: unknown, status = 200, usage: Record<string, unknown> = { prompt_tokens: 10, completion_tokens: 5 }) {
   return new Response(
     JSON.stringify({ choices: [{ message: { tool_calls: [{ function: { arguments: JSON.stringify(args) } }] } }], usage }),
     { status, headers: { "content-type": "application/json" } },
@@ -139,4 +139,20 @@ Deno.test("telemetria: só metadados, truncados, e flush tolera tabela ausente",
   const failing = { from: () => ({ insert: () => Promise.resolve({ error: { message: "relation does not exist" } }) }) };
   await t.flush(failing); // não lança
   assertEquals(t.rows.length, 0);
+});
+
+Deno.test("telemetria: tokens de raciocínio vão para metadata quando o gateway informa", async () => {
+  assertEquals(reasoningFrom({ completion_tokens_details: { reasoning_tokens: 812 } }, 100, 50), 812);
+  assertEquals(reasoningFrom({ total_tokens: 1_000 }, 100, 50), 850);
+  assertEquals(reasoningFrom({ total_tokens: 150 }, 100, 50), null);
+  assertEquals(reasoningFrom(undefined, 100, 50), null);
+
+  const { fn } = scriptedFetch([toolResponse({ ok: true }, 200, { prompt_tokens: 10, completion_tokens: 5, total_tokens: 40 })]);
+  const seen: LlmCallMeta[] = [];
+  const client = createGatewayClient({ apiKey: "k", fetchFn: fn, sleep: () => Promise.resolve(), onCall: (m) => seen.push(m) });
+  const out = await client.callTool(base);
+  assertEquals(out.meta.reasoningTokens, 25);
+  assertEquals(toRow("fn", out.meta, { metadata: { a: 1 } }).metadata, { a: 1, reasoning_tokens: 25 });
+  assertEquals(toRow("fn", { ...out.meta, reasoningTokens: null }).metadata, {});
+  assertEquals(seen.length, 1);
 });

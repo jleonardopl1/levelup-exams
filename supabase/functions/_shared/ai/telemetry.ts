@@ -55,7 +55,10 @@ export function toRow(
     output_tokens: meta.outputTokens,
     subject_id: extra.subjectId ?? null,
     error: meta.error ? meta.error.slice(0, 300) : null,
-    metadata: extra.metadata ?? {},
+    // Sem coluna própria (evita migration): vai em metadata, só quando o gateway informa.
+    metadata: typeof meta.reasoningTokens === "number"
+      ? { ...(extra.metadata ?? {}), reasoning_tokens: meta.reasoningTokens }
+      : extra.metadata ?? {},
   };
 }
 
