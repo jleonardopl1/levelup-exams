@@ -22,6 +22,20 @@
       "when": 1795522496212,
       "tag": "0002_radar_sources_urls_estaticas",
       "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796045644844,
+      "tag": "0003_question_generation_window",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796045656380,
+      "tag": "0004_ai_background_budget",
+      "breakpoints": true
     }
   ]
 }

@@ -2519,6 +2519,10 @@ export type Database = {
       }
       affiliate_default_terms: { Args: never; Returns: Json }
       affiliate_self_enrollment_enabled: { Args: never; Returns: boolean }
+      ai_tokens_since: {
+        Args: { p_functions: string[]; p_since: string }
+        Returns: number
+      }
       apply_mp_payment: {
         Args: {
           p_amount_cents: number
