@@ -18,7 +18,7 @@ import { letter, validateQuestion } from "./quality.ts";
 import type { ArbiterVerdict, GeneratedQuestion, ReviewVerdict, SolverVote, SubjectContext } from "./types.ts";
 
 export const PROMPT_VERSIONS = {
-  elaborador: "elaborador@2026-11-24",
+  elaborador: "elaborador@2026-11-30",
   solucionador: "solucionador@2026-11-16",
   revisor: "revisor@2026-11-24",
   arbitro: "arbitro@2026-11-16",

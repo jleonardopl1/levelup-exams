@@ -2,8 +2,10 @@
  * generate-track-questions — fábrica multiagente de questões das trilhas.
  *
  * Publica automaticamente questões NOVAS para as matérias das trilhas de estudo
- * (ex.: Câmara de Cuiabá 2026). Meta: DAILY_PER_SUBJECT por matéria por dia
- * (padrão 3 => 21/semana, acima do mínimo de 15/semana exigido pela trilha).
+ * (ex.: Câmara de Cuiabá 2026). Meta: dailyTarget por matéria por dia, medida numa
+ * janela móvel de 7 dias (padrão 3 => 21/semana, acima do mínimo de 15/semana exigido
+ * pela trilha). Aprovada além da meta do dia fica no banco e abate os dias seguintes;
+ * rodada parcial não se repete no mesmo dia (schedule.ts).
  *
  * Fluxo por matéria (detalhe em pipeline.ts e docs/ARQUITETURA_MULTIAGENTE.md §5.3):
  *   1. monta o contexto (ementa do edital por nível, tópicos já cobertos, últimos
@@ -17,8 +19,10 @@
  *      (content_hash) e grava com origem = 'ia_diaria';
  *   6. grava telemetria (ai_runs) e as lições novas (ai_lessons).
  *
- * Disparo:
- *   - pg_cron (migration 20261110130200) com o cabeçalho x-cron-secret; ou
+ * Disparo (um lote por chamada: todas as matérias pendentes, QUESTION_SUBJECT_CONCURRENCY
+ * em paralelo, enquanto houver tempo para um pipeline inteiro):
+ *   - pg_cron com o cabeçalho x-cron-secret, 05:00 e 05:20 UTC (migration 20261130120000;
+ *     a segunda é a repescagem de quem ficou sem tempo ou falhou por inteiro); ou
  *   - administrador autenticado (botão no painel Admin).
  *
  * Variáveis: SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, LOVABLE_API_KEY e opcionais:
@@ -29,7 +33,10 @@
  *   QUESTION_REVIEW_MODEL  revisor (padrão = QUESTION_MODEL)
  *   QUESTION_SOLVER_MODELS solucionador(es) cego(s), separados por vírgula (padrão google/gemini-2.5-flash)
  *   QUESTION_ARBITER_MODEL árbitro (padrão = QUESTION_MODEL)
+ *   QUESTION_MAX_SOLVERS   teto de solucionadores por matéria (padrão 1; até 3)
  *   QUESTION_MAX_ARBITRATIONS por matéria (padrão 3) · QUESTION_RUN_BUDGET_MS (padrão 140000)
+ *   QUESTION_SUBJECT_CONCURRENCY matérias em paralelo (padrão 6) ·
+ *   QUESTION_MAX_ATTEMPTS_PER_DAY tentativas do cron por matéria quando nada foi publicado (padrão 2)
  */
 import { serve } from "https://deno.land/std@0.190.0/http/server.ts";
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2.57.2";
@@ -42,12 +49,22 @@ import { bankLengthStats } from "./length-cue.ts";
 import { loadLessons, saveLessons } from "./lessons.ts";
 import { type PipelineConfig, type PipelineMode, type PipelineModels, runQualityPipeline } from "./pipeline.ts";
 import { norm, shuffleAlternatives } from "./quality.ts";
+import { canAttempt, missingToday, runPool, type RunRow, tallyRuns, windowStartMs } from "./schedule.ts";
 import type { Nivel, SubjectContext } from "./types.ts";
 
 const DEFAULT_MODEL = "google/gemini-2.5-pro";
 const DEFAULT_SOLVER_MODEL = "google/gemini-2.5-flash";
-const MAX_SUBJECTS_PER_RUN = 3;
 const TIME_ZONE_OFFSET = "-04:00"; // America/Cuiaba (sem horário de verão desde 2019)
+/**
+ * Tempo mínimo até o prazo para COMEÇAR uma matéria: um pipeline inteiro (em 11/2026, elaborador
+ * até 44 s, revisor 6 s, solucionador 18 s, mais o árbitro e as gravações).
+ */
+const SUBJECT_START_MIN_MS = 75_000;
+/** Contexto do elaborador (enxuto: entrada de IA é custo em toda chamada). */
+const RECENT_STATEMENTS = 25;
+const RECENT_STATEMENT_CHARS = 140;
+const REFERENCE_FACTS = 10;
+const GROUNDED_FACTS = 60;
 
 interface TrackSubjectRow {
   subject_id: string;
@@ -104,7 +121,7 @@ async function processSubject(
 ) {
   const [{ data: recentRows }, { data: topicRows }, { data: factRows }, lessons, { data: recentAiRows }] = await Promise.all([
     supabase.from("questions").select("enunciado").eq("subject_id", ctx.subjectId)
-      .order("created_at", { ascending: false }).limit(40),
+      .order("created_at", { ascending: false }).limit(RECENT_STATEMENTS),
     supabase.from("questions").select("topico").eq("subject_id", ctx.subjectId).not("topico", "is", null).limit(1000),
     supabase.from("questions").select("explicacao").eq("subject_id", ctx.subjectId).eq("origem", "autoral")
       .not("explicacao", "is", null).limit(400),
@@ -119,7 +136,7 @@ async function processSubject(
       .map((r) => ({ alternativas: r.alternativas as string[], correta: r.correta as number })),
   );
 
-  const recent = (recentRows ?? []).map((r: { enunciado: string }) => r.enunciado.slice(0, 160));
+  const recent = (recentRows ?? []).map((r: { enunciado: string }) => r.enunciado.slice(0, RECENT_STATEMENT_CHARS));
   const topicCount = new Map<string, number>();
   for (const r of topicRows ?? []) topicCount.set(r.topico, (topicCount.get(r.topico) ?? 0) + 1);
   const topics = [...topicCount.entries()].sort((a, b) => a[1] - b[1]).map(([t, n]) => `${t} (${n})`);
@@ -130,7 +147,7 @@ async function processSubject(
     throw new Error("legislação local sem fatos verificados suficientes (cadastre questões autorais)");
   }
   // Amostra aleatória de fatos para variar o foco a cada dia.
-  const facts = allFacts.sort(() => Math.random() - 0.5).slice(0, ctx.grounded ? 60 : 15);
+  const facts = allFacts.sort(() => Math.random() - 0.5).slice(0, ctx.grounded ? GROUNDED_FACTS : REFERENCE_FACTS);
 
   const outcome = await runQualityPipeline(llm, { ctx, missing, recent, topics, facts, lessons, recentLength }, models, config);
   // A memória é gravada mesmo quando nada foi aprovado — é aí que ela mais ensina.
@@ -205,13 +222,16 @@ serve(withCors(async (req) => {
 
   const body = (await readJson<{ track_slug?: string; subject_slug?: string; max_subjects?: number }>(req, 4096)) ?? {};
   const perDay = intEnv("QUESTIONS_PER_SUBJECT_DAY", 3, 1, 10);
-  const maxSubjects = Math.min(Math.max(Number(body.max_subjects ?? MAX_SUBJECTS_PER_RUN) || MAX_SUBJECTS_PER_RUN, 1), 5);
+  // max_subjects é opcional (o painel não manda): sem ele, o lote leva todas as pendentes.
+  const maxSubjects = Math.min(Math.max(Number(body.max_subjects ?? 50) || 50, 1), 50);
 
   const generator = modelFromEnv("QUESTION_MODEL", DEFAULT_MODEL);
   const models: PipelineModels = {
     generator,
     reviewer: modelFromEnv("QUESTION_REVIEW_MODEL", generator),
-    solvers: modelListFromEnv("QUESTION_SOLVER_MODELS", [DEFAULT_SOLVER_MODEL]).slice(0, 3),
+    // Um solucionador cego basta (em 11/2026 o árbitro decidiu 0,6% das candidatas);
+    // mais de um só com QUESTION_MAX_SOLVERS, porque cada um repete o lote inteiro.
+    solvers: modelListFromEnv("QUESTION_SOLVER_MODELS", [DEFAULT_SOLVER_MODEL]).slice(0, intEnv("QUESTION_MAX_SOLVERS", 1, 1, 3)),
     arbiter: modelFromEnv("QUESTION_ARBITER_MODEL", generator),
   };
   const mode: PipelineMode = (Deno.env.get("QUESTION_PIPELINE") ?? "").trim() === "classic" ? "classic" : "multiagent";
@@ -260,24 +280,31 @@ serve(withCors(async (req) => {
     contexts.set(r.subject_id, ctx);
   }
 
-  // Quantas questões automáticas cada matéria já recebeu hoje (horário de Cuiabá).
-  const dayStart = `${todayInCuiaba()}T00:00:00${TIME_ZONE_OFFSET}`;
+  // Publicadas e tentativas por matéria na janela de 7 dias (horário de Cuiabá), numa consulta.
+  const todayStartMs = Date.parse(`${todayInCuiaba()}T00:00:00${TIME_ZONE_OFFSET}`);
+  const { data: runRows, error: runsError } = await supabase
+    .from("question_generation_runs")
+    .select("subject_id, inserted, created_at")
+    .gte("created_at", new Date(windowStartMs(todayStartMs)).toISOString())
+    .order("created_at", { ascending: false })
+    .limit(1000);
+  // Sem a contagem, gerar às cegas publicaria além da meta: falha fechada.
+  if (runsError) return jsonResponse({ error: "Falha ao carregar o histórico de geração" }, 500);
+  const tallies = tallyRuns((runRows ?? []) as RunRow[], todayStartMs);
+  const attemptRule = { manual: !isCron, maxAttemptsPerDay: intEnv("QUESTION_MAX_ATTEMPTS_PER_DAY", 2, 1, 5) };
+
   const pending: { ctx: SubjectContext; missing: number }[] = [];
   for (const ctx of contexts.values()) {
-    const { count } = await supabase
-      .from("questions")
-      .select("id", { count: "exact", head: true })
-      .eq("subject_id", ctx.subjectId)
-      .eq("origem", "ia_diaria")
-      .gte("created_at", dayStart);
-    const missing = ctx.dailyTarget - (count ?? 0);
-    if (missing > 0) pending.push({ ctx, missing });
+    const tally = tallies.get(ctx.subjectId);
+    const missing = missingToday(ctx.dailyTarget, tally);
+    if (missing > 0 && canAttempt(tally, attemptRule)) pending.push({ ctx, missing });
   }
   pending.sort((a, b) => b.missing - a.missing || Math.random() - 0.5);
   const batch = pending.slice(0, maxSubjects);
 
-  const results = await Promise.all(
-    batch.map(async ({ ctx, missing }) => {
+  const { results, skipped } = await runPool(
+    batch,
+    async ({ ctx, missing }) => {
       try {
         const r = await processSubject(supabase, llmFor(ctx.subjectId), ctx, missing, models, config);
         const status = r.inserted >= missing ? "success" : r.inserted > 0 ? "partial" : "error";
@@ -286,7 +313,7 @@ serve(withCors(async (req) => {
         });
         // Linha de fluxo de trabalho (invoke_workflow, nas convenções OTel GenAI): o resumo da matéria.
         telemetry.record(
-          { agent: "orquestrador", model: "", promptVersion: "pipeline@2026-11-24", status: "ok", attempts: 1, latencyMs: Date.now() - startedAt, inputTokens: null, outputTokens: null },
+          { agent: "orquestrador", model: "", promptVersion: "pipeline@2026-11-30", status: "ok", attempts: 1, latencyMs: Date.now() - startedAt, inputTokens: null, outputTokens: null },
           { subjectId: ctx.subjectId, metadata: { operation: "invoke_workflow", requested: missing, inserted: r.inserted, lessons: r.lessons, ...r.stats } },
         );
         return { subject: ctx.slug, requested: missing, inserted: r.inserted, status, stats: r.stats };
@@ -298,7 +325,13 @@ serve(withCors(async (req) => {
         });
         return { subject: ctx.slug, requested: missing, inserted: 0, status: "error" };
       }
-    }),
+    },
+    {
+      concurrency: intEnv("QUESTION_SUBJECT_CONCURRENCY", 6, 1, 10),
+      deadline: config.deadline,
+      minStartMs: SUBJECT_START_MIN_MS,
+      now: Date.now,
+    },
   );
 
   await telemetry.flush(supabase);
@@ -307,7 +340,7 @@ serve(withCors(async (req) => {
     date: todayInCuiaba(),
     pipeline: mode,
     processed: results,
-    remaining_subjects: Math.max(pending.length - batch.length, 0),
+    remaining_subjects: skipped.length + Math.max(pending.length - batch.length, 0),
     elapsed_ms: Date.now() - startedAt,
   });
 }));

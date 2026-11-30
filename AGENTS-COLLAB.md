@@ -70,6 +70,9 @@ na mesma posição) estão em `rules/stack/`.
      (SELECT do PR #37; P1.4). Sem reporte em 7 dias, apagar `backup.questions_pre_revisao_20261128` (só com o dono).
   8. **Banco antigo com pista (P1.8r, decidir com o dono):** 1.055 questões ativas fora das trilhas (49 matérias sem
      `slug` + 40 sem matéria), 423 com a correta muito mais longa e 57–63% com a correta como a mais longa.
+  9. **Créditos do Lovable (30/11):** publicar a `generate-track-questions` desta versão e **depois** aplicar
+     `20261130120000` (só com o dono; a ordem inversa deixa 13 matérias sem gerar). Em 7 dias, comparar em `ai_runs`
+     `elaborador@2026-11-30`/`pipeline@2026-11-30` com as de 24/11: publicadas por matéria (~21/semana), tokens por questão e `reasoning_tokens`. Porte do banco: ver handoff de 30/11.
 - **P1** (detalhe em [docs/colaboracao/backlog.md](docs/colaboracao/backlog.md)): 4 auditar `ia_diaria` (pista e explicação com letra: feito, PR #37; gabarito em lote: falta) · 5 harness Vitest do front · 6 painel de custo/lições de IA · 7 reportes viram lições · 8 Sentry e alerta de 402/falhas · 8a `plus_internal_grants` vs produção · 8b Mercado Pago pronto e desligado · 8c PGlite na CI · 8d Mercado Pago fase 4 · 8e exclusão de conta no app · 8f movimento reduzido · 8g consentimento antes do modelo · 8h Radar publica fatos sem revisão · 8i Radar `nome`/`esfera` sem portão · 8j Mercado Pago prévia/lembretes · 8k docs defasados e `radarDb` · 8l campanha do simulado · 8m testar skills dos cargos · 8n licença ORA 2.3 · 8o Firecrawl `proxy: basic` · 8p Stripe/PRs de implantação · 8q hook hawkscan · 8r banco antigo com pista (P0.8) · 8s erradas caricatas e métrica de chute.
 - **P2** (mesmo arquivo): 9 FSRS · 10 TRI · 11 Mentor com ferramentas · 12 app nas lojas (D5). **Referências:** 13–20 (17a: coletor JSON/RSS do Radar). **Pilotos do radar:** 21 Firecrawl (sem fonte-alvo; migrations aplicadas) · 22 elephant-goldfish · 23 unslop no Quiz · 24 ts-reset (`quizSession.ts:48`). **P3:** B2B, CAT, MCP de conteúdo.
 
@@ -77,6 +80,16 @@ na mesma posição) estão em `rules/stack/`.
 
 ## Handoff mais recente
 <!-- Sempre o topo = o mais recente. Template: docs/colaboracao/handoff-template.md -->
+
+### 2026-11-30 · Menos créditos do Lovable na fábrica de questões (`engenheiro-ia` + `edge-functions` + `supabase-db`)
+
+- **Objetivo:** o dono pediu 3 ações: concentrar os disparos da geração, rever a janela/porte do banco e compactar o contexto dos prompts.
+- **Medido em produção (só `SELECT`, 23–30/11):** 19 matérias; meta do dia na 1ª tentativa em 14–19 delas; tudo pronto até 06:20 UTC e ~16 dos 24 disparos sem trabalho. Já roda **1 solucionador** por matéria; o árbitro decidiu 6 de 1.069 candidatas. Pelo preço de tabela, a **saída do elaborador é ~68%** do gasto de IA e a entrada da fábrica, ~21%. **~21% das aprovadas eram descartadas** (`slice(0, missing)`).
+- **O que mudou (PR deste branch):** cron `0,20 5 * * *` por `cron.alter_job` (sem ler o Vault); lote com pool de 6 matérias e início só com ≥ 75 s; meta em janela de 7 dias sem descartar aprovada, repescagem só de falha total (`schedule.ts`); contexto do elaborador 40→25 enunciados de 140 caracteres e 10 fatos de referência; teto `QUESTION_MAX_SOLVERS=1`; `ai_runs.metadata.reasoning_tokens` quando o gateway informa (o revisor no Pro marca ~90 tokens de saída em ~2 s).
+- **Porte do banco:** `pg_postmaster_start_time` = 24/11 12:01 UTC, sem reinício desde o `micro`; 60 conexões máx., 15 abertas (7 de cliente), 30 MB, cache 99,97%. Se a hibernação reiniciasse o Postgres, não haveria 6 dias seguidos: confirme no painel do Lovable as horas cobradas por dia antes de contar com ~6,5 h. Radar (a cada 3 h, fontes de 12/24 h) e `expire-premium-grants` (de hora em hora) não mudaram.
+- **Testado:** `deno test` (111) e `deno check`; `test:unit`, typecheck, lint, build; migration 2× no PGlite, com e sem pg_cron simulado.
+- **Não testado:** a função nova com modelo de verdade e a concorrência 6 no gateway (antes eram 3 matérias por vez).
+- **Próximo passo sugerido:** P0.9; com 7 dias de dados, decidir o porte `pico` e se o Radar e as cortesias vão para a mesma janela.
 
 ### 2026-11-28 · Revisão das pistas aplicada em produção e fábrica nova publicada (`supabase-db` + `edge-functions`)
 
@@ -90,9 +103,3 @@ na mesma posição) estão em `rules/stack/`.
 - **Bloqueios / pendências:** P0.7 (conferir a 1ª rodada; apagar o backup depois) e P0.8 (banco antigo).
 - **Próximo passo sugerido:** `curador-conteudo` refaz as 3 reescritas na mesma posição e propõe o plano do banco antigo ao dono.
 - **Compactação (fechamento do PR #40):** ficam 2 handoffs (o de compactação e plugins saiu; D17 está no `CLAUDE.md`); o de 28/11 do PR #37 ficou em 3 linhas; P0.1, P0.4, P0.6, D4, D8 e o piloto 21 deixaram de pedir conferência do que já está em produção (SELECT de 28/11).
-
-### 2026-11-28 · Fim da pista de tamanho nas questões da Câmara de Cuiabá (`curador-conteudo` + `engenheiro-ia` + `supabase-db`)
-
-- **Objetivo e resultado:** alunos acertavam "no automático" porque a correta era a mais longa (66% das autorais, 51% das `ia_diaria`). [PR #37](https://github.com/jleonardopl1/levelup-exams/pull/37): régua `length-cue.ts` e teto de 35% por matéria na fábrica, no seed e na CI; prompts `elaborador`/`revisor@2026-11-24`; 626 autorais, 233 da fábrica e 115 explicações revisadas na mesma posição, com o mesmo gabarito (`scripts/build-question-revision.mjs`).
-- **Testado:** `test:unit`, `deno test` (104), `deno check`, typecheck, lint, build, CI e PGlite (revisão, Mercado Pago, proposta Plus).
-- **Pendências:** dúvidas de conteúdo listadas no PR #37; P1.8s (erradas caricatas e métrica de chute).

@@ -123,8 +123,9 @@ Plataforma gamificada de estudos para concursos públicos, vestibulares e ENEM (
   publicação; reprovações viram **lições** por matéria (`ai_lessons`) que voltam ao Elaborador.
   O portão usa a régua de pista de tamanho (`length-cue.ts`, a mesma do seed e da CI) e o teto de 35%
   de correta mais longa por matéria (`longestBudget`); padrão da banca em `rules/stack/content-questions.md`.
-  Modelos por papel: `QUESTION_MODEL`, `QUESTION_REVIEW_MODEL`, `QUESTION_SOLVER_MODELS`,
-  `QUESTION_ARBITER_MODEL`; `QUESTION_PIPELINE=classic` desliga solucionador/árbitro.
+  Modelos por papel: `QUESTION_MODEL`, `QUESTION_REVIEW_MODEL`, `QUESTION_SOLVER_MODELS` (1 solucionador,
+  `QUESTION_MAX_SOLVERS`), `QUESTION_ARBITER_MODEL`; `QUESTION_PIPELINE=classic` desliga solucionador/árbitro.
+  Dois disparos em lote por dia (05:00 e 05:20 UTC); meta em janela de 7 dias, sem descartar aprovada (`schedule.ts`).
 - Mentor (`ai-mentor`, streaming, `MENTOR_MODEL`) e discursiva (`essay-review`, `ESSAY_MODEL`)
   usam a mesma camada (telemetria; a discursiva também usa o cliente com prazo). O prompt do
   Mentor fica em `ai-mentor/prompt.ts` (modos `direto`/`socratico`, texto simples sem Markdown,
