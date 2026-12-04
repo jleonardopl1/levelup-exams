@@ -105,9 +105,11 @@ export function useValidateAnswer() {
       // A RPC devolve { error } (rate limit, questao inexistente...) em vez de lancar.
       if (!result || result.error || typeof result.is_correct !== 'boolean') {
         throw new Error(
-          result?.error?.startsWith('Rate limit')
-            ? 'Muitas respostas em sequência. Aguarde alguns segundos e tente de novo.'
-            : 'Não foi possível validar a resposta. Verifique sua conexão e tente novamente.',
+          result?.error === 'daily_limit'
+            ? 'Você usou as questões de hoje do plano gratuito. Volte amanhã ou assine o Plus para continuar agora.'
+            : result?.error?.startsWith('Rate limit')
+              ? 'Muitas respostas em sequência. Aguarde alguns segundos e tente de novo.'
+              : 'Não foi possível validar a resposta. Verifique sua conexão e tente novamente.',
         );
       }
       return result;

@@ -19,18 +19,27 @@ const check = (cond, msg) => { console.log(`${cond ? 'PASS' : 'FAIL'}  ${msg}`);
 
 const PLUS_MIGRATION = '20261115120000_plus_features_v1.sql';
 const fnSrc = async (db, name) => (await db.query(`SELECT prosrc FROM pg_proc WHERE proname = $1 AND pronamespace = 'public'::regnamespace`, [name])).rows[0].prosrc;
+const FREE_CAP_MIGRATION = '20261204130000_limite_diario_free_no_servidor.sql';
 let validateAnswerBefore = null;
+let validateAnswerPlus = null;
 const { db, failures: migrationFailures } = await bootSupabaseDb({
-  onBeforeMigration: async (f, d) => { if (f === PLUS_MIGRATION) validateAnswerBefore = await fnSrc(d, 'validate_answer'); },
+  onBeforeMigration: async (f, d) => {
+    if (f === PLUS_MIGRATION) validateAnswerBefore = await fnSrc(d, 'validate_answer');
+    if (f === FREE_CAP_MIGRATION) validateAnswerPlus = await fnSrc(d, 'validate_answer');
+  },
 });
 for (const m of migrationFailures) { failures++; console.log(`FAIL  migration ${m}`); }
 const { as, one, rpc } = sqlHelpers(db);
-// A migration Plus redefine validate_answer: o corpo novo tem que ser o anterior + só a trava nova.
+// Cada migration que redefine validate_answer só acrescenta o próprio bloco marcado "-- NOVO".
 const norm = (s) => s.replace(/\s+/g, ' ').trim();
 const validateAnswerAfter = await fnSrc(db, 'validate_answer');
-const withoutNewBlock = validateAnswerAfter.replace(/\n\s*-- NOVO:[\s\S]*?END IF;\n/, '\n');
-check(validateAnswerAfter !== validateAnswerBefore && norm(withoutNewBlock) === norm(validateAnswerBefore),
-  'validate_answer = versão anterior + apenas a trava do simulado aberto');
+const withoutPlusBlock = validateAnswerPlus.replace(/\n\s*-- NOVO:[\s\S]*?END IF;\n/, '\n');
+check(validateAnswerPlus !== validateAnswerBefore && norm(withoutPlusBlock) === norm(validateAnswerBefore),
+  'validate_answer (Plus) = versão anterior + apenas a trava do simulado aberto');
+const withoutCapBlock = validateAnswerAfter.replace(/\n\s*-- NOVO \(D19\):[\s\S]*?END IF;\n\s*END IF;\n/, '\n')
+  .replace(/\n\s*v_free_daily_attempts constant integer := 35;/, '');
+check(validateAnswerAfter !== validateAnswerPlus && norm(withoutCapBlock) === norm(validateAnswerPlus),
+  'validate_answer (D19) = versão Plus + apenas o teto diário do Free');
 console.log('todas as migrations aplicadas (inclui Plus v1)');
 
 // ---------- Fixtures ----------
@@ -174,7 +183,9 @@ await as(free);
 
 // ---------- B. Posição entre candidatos ----------
 await as(free);
-check((await rpc(`SELECT get_mock_exam_standing($1)`, [exam])).enough_data === false, 'com poucos alunos não mostra posição');
+const stAlone = await rpc(`SELECT get_mock_exam_standing($1)`, [exam]);
+check(stAlone.enough_data === true && stAlone.partial === true && stAlone.candidates < 20 && typeof stAlone.above_median === "boolean"
+  && stAlone.position === undefined, 'com poucos candidatos já mostra o ranking, marcado como parcial (Free sem posição)');
 await as(null, 'service_role');
 // 25 candidatos com notas 30, 32,5 ... 90: dois acima de 85 -> o aluno fica em 3º.
 for (let i = 0; i < 25; i++) {
@@ -191,7 +202,7 @@ await as(null, 'service_role');
 await rpc(`SELECT grant_exam_pass($1, $2, 'cs_test_free_upgrade', 4990)`, [free, medio.track_id]);
 await as(free);
 const st = await rpc(`SELECT get_mock_exam_standing($1)`, [exam]);
-check(st.enough_data && st.detail === true && st.candidates === 27 && st.position === 3, `Plus: posição entre candidatos ${st.position}º de ${st.candidates} (percentil ${st.percentile})`);
+check(st.enough_data && st.partial === false && st.detail === true && st.candidates === 27 && st.position === 3,`Plus: posição entre candidatos ${st.position}º de ${st.candidates} (percentil ${st.percentile})`);
 
 // ---------- Discursiva: cota semanal ----------
 const longText = 'A transparência na administração pública municipal exige publicidade ativa dos atos. '.repeat(5);
@@ -216,8 +227,9 @@ const wt = (await db.query(`SELECT area, cargo IS NOT NULL AS por_cargo, min(wee
   FROM study_track_subjects GROUP BY 1, 2 ORDER BY 1, 2`)).rows;
 const espec = wt.find((r) => r.area === 'Conhecimentos Específicos' && r.por_cargo);
 const others = wt.filter((r) => !(r.area === 'Conhecimentos Específicos' && r.por_cargo));
-check(espec?.mn === 42 && others.every((r) => r.mx < 42),
-  `meta semanal: específicas de cargo = 42 (6/dia), demais inalteradas (${others.map((r) => r.mx).join(', ')})`);
+// D18 (20261130130000): específicas de cargo de 42 para 21 por semana (3/dia).
+check(espec?.mn === 21 && espec?.mx === 21,
+  `meta semanal: específicas de cargo = 21 (3/dia; demais: ${others.map((r) => r.mx).join(', ')})`);
 
 // ---------- Profundidade do banco (quantos simulados distintos cabem) ----------
 console.log('\nProfundidade do banco de Específicas (40 por simulado):');
@@ -247,6 +259,25 @@ const truth = await one(`
   WHERE rn = 1 AND NOT is_correct`);
 check(Number(h5.questoes_para_revisar) === truth.questoes && Number(h5.alunos) === truth.alunos && truth.questoes > truth.alunos,
   `H5 soma questões, não alunos (${h5.questoes_para_revisar} questões de ${h5.alunos} alunos)`);
+
+// ---------- Teto diário do Free no servidor (D19) ----------
+await as(null, 'service_role');
+const capUser = await mkUser('cap-free@test.local');
+const capQs = (await db.query(`SELECT id, correta FROM questions WHERE is_active AND NOT is_premium LIMIT 36`)).rows;
+await as(capUser);
+let capOk = 0;
+for (const q of capQs.slice(0, 35)) {
+  const r = await rpc(`SELECT validate_answer($1, $2)`, [q.id, q.correta]);
+  if (r.is_correct === true) capOk++;
+}
+const capBlocked = await rpc(`SELECT validate_answer($1, 0)`, [capQs[35].id]);
+check(capOk === 35 && capBlocked.error === 'daily_limit', `Free: 35 respostas corrigidas no dia (30 + 5 revisões), a 36ª recusa (${capBlocked.error ?? 'passou'})`);
+check((await one(`SELECT count(*)::int n FROM user_question_attempts WHERE user_id = $1`, [capUser])).n === 35,
+  'Free: resposta recusada pelo teto não vira tentativa');
+await as(null, 'service_role');
+await rpc(`SELECT grant_exam_pass($1, $2, 'cs_test_cap_upgrade', 4990)`, [capUser, medio.track_id]);
+await as(capUser);
+check((await rpc(`SELECT validate_answer($1, 0)`, [capQs[35].id])).error === undefined, 'Plus: sem teto diário');
 
 console.log(failures ? `\n${failures} FALHA(S)` : '\nTodos os testes passaram');
 process.exit(failures ? 1 : 0);
