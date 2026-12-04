@@ -48,7 +48,8 @@ export function useUpdateProfile() {
   const { user } = useAuth();
 
   return useMutation({
-    mutationFn: async (updates: Partial<Profile>) => {
+    // adult_confirmed_at só muda pelo servidor (confirm_adult).
+    mutationFn: async (updates: Partial<Omit<Profile, 'adult_confirmed_at'>>) => {
       if (!user) throw new Error('Not authenticated');
       
       const { data, error } = await supabase
