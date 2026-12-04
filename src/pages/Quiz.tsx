@@ -1,7 +1,7 @@
 import { useState, useEffect, useCallback, useRef } from 'react';
 import { useLocation, useNavigate, useSearchParams } from 'react-router-dom';
 import { useAuth } from '@/contexts/AuthContext';
-import { useQuestions, useValidateAnswer, AnswerValidationResult, type PracticeMode } from '@/hooks/useQuestions';
+import { useQuestions, useValidateAnswer, AnswerValidationResult, DailyLimitError, type PracticeMode } from '@/hooks/useQuestions';
 import { useSubmitQuiz } from '@/hooks/useQuizResults';
 import { useQuestionLimits, useIncrementUsage } from '@/hooks/useDailyUsage';
 import { useProcessQuizRewards } from '@/hooks/useQuizRewards';
@@ -224,6 +224,14 @@ export default function Quiz() {
       }
       setShowResult(true);
     } catch (error) {
+      if (error instanceof DailyLimitError) {
+        // O contador do servidor é a fonte da verdade: encerra com o que já foi respondido
+        // (como no fim do tempo) em vez de deixar o aluno preso na questão.
+        toast.info(error.message);
+        if (answersRef.current.length > 0) finishQuiz(false);
+        else setShowLimitModal(true);
+        return;
+      }
       toast.error((error as Error).message || 'Não foi possível validar a resposta.');
     }
   };

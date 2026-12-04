@@ -63,7 +63,9 @@ BEGIN
   END IF;
 
   -- NOVO (D19): teto diário do Free no servidor (dia em UTC, como increment_daily_usage).
-  -- As tentativas que finish_mock_exam grava (Simulado Oficial, cota própria) não contam.
+  -- As tentativas que finish_mock_exam grava (Simulado Oficial, cota própria) não contam. Elas
+  -- nascem na mesma transação que fecha o simulado, logo created_at = finished_at (now());
+  -- a prática na mesma questão, em outra chamada, tem outro horário e conta.
   IF public.get_user_tier(v_user_id) <> 'plus' AND NOT public.has_role(v_user_id, 'admin') THEN
     IF (SELECT count(*) FROM public.user_question_attempts a
         WHERE a.user_id = v_user_id
@@ -71,7 +73,7 @@ BEGIN
           AND NOT EXISTS (
             SELECT 1 FROM public.mock_exam_items i JOIN public.mock_exams e ON e.id = i.exam_id
             WHERE e.user_id = v_user_id AND i.question_id = a.question_id
-              AND e.finished_at >= (now() AT TIME ZONE 'UTC')::date::timestamp AT TIME ZONE 'UTC')
+              AND e.finished_at = a.created_at)
        ) >= v_free_daily_attempts THEN
       RETURN jsonb_build_object('error', 'daily_limit');
     END IF;

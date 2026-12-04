@@ -279,5 +279,24 @@ await rpc(`SELECT grant_exam_pass($1, $2, 'cs_test_cap_upgrade', 4990)`, [capUse
 await as(capUser);
 check((await rpc(`SELECT validate_answer($1, 0)`, [capQs[35].id])).error === undefined, 'Plus: sem teto diário');
 
+// Simulado finalizado hoje: as tentativas que ele grava (created_at = finished_at, mesma
+// transação) não contam; praticar depois as mesmas questões conta (revisão do Codex no PR #43).
+await as(null, 'service_role');
+const simUser = await mkUser('cap-sim@test.local');
+await db.exec('BEGIN');
+const simExam = (await one(`INSERT INTO mock_exams(user_id, module_id, cargo, deadline, finished_at, score, approved, total_questions)
+  VALUES ($1,$2,$3, now(), now(), 50, true, 36) RETURNING id`, [simUser, medio.id, cargo])).id;
+for (const [i, q] of capQs.entries()) {
+  await db.query(`INSERT INTO mock_exam_items(exam_id, question_id, position, area, points) VALUES ($1,$2,$3,'Geral',1)`, [simExam, q.id, i + 1]);
+  await db.query(`INSERT INTO user_question_attempts(user_id, question_id, selected_index, is_correct) VALUES ($1,$2,$3,true)`, [simUser, q.id, q.correta]);
+}
+await db.exec('COMMIT');
+await as(simUser);
+let simOk = 0;
+for (const q of capQs.slice(0, 35)) if ((await rpc(`SELECT validate_answer($1, $2)`, [q.id, q.correta])).is_correct === true) simOk++;
+const simBlocked = await rpc(`SELECT validate_answer($1, 0)`, [capQs[35].id]);
+check(simOk === 35 && simBlocked.error === 'daily_limit',
+  `Free: as 36 do simulado não contam, mas praticar as mesmas questões conta (${simOk} corrigidas, a 36ª: ${simBlocked.error ?? 'passou'})`);
+
 console.log(failures ? `\n${failures} FALHA(S)` : '\nTodos os testes passaram');
 process.exit(failures ? 1 : 0);
