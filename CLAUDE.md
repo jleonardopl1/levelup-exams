@@ -5,7 +5,7 @@ catálogo de agentes em `AGENTS.md`; arquitetura e roadmap em `docs/ARQUITETURA_
 
 ## Objetivo
 
-Plataforma gamificada de estudos para concursos públicos, vestibulares e ENEM (web + app instalável).
+Plataforma gamificada de estudos para concursos públicos, para maiores de 18 anos (D19; web + app instalável).
 **Estrela-guia:** candidatos passam nos concursos para os quais estão estudando.
 **Métrica:** simulados concluídos por semana (`.lovable/north-star/north-star.md`).
 
@@ -40,8 +40,8 @@ Plataforma gamificada de estudos para concursos públicos, vestibulares e ENEM (
 ## Princípios fundamentais
 
 1. **Estrela-guia primeiro** — toda mudança deve ajudar o candidato a ser aprovado (ou proteger quem estuda).
-2. **Segurança e privacidade por padrão** — RLS em tudo, validação na fronteira, LGPD + ECA Digital
-   (há alunos menores de 18). `rules/common/security.md`, `rules/common/privacy.md`.
+2. **Segurança e privacidade por padrão** — RLS em tudo, validação na fronteira, LGPD. Público só de
+   maiores de 18 anos (D19: declaração no cadastro, `profiles.adult_confirmed_at`). `rules/common/security.md`, `rules/common/privacy.md`.
 3. **Conteúdo correto acima de volume** — questão com gabarito errado destrói confiança. Nenhuma
    questão de IA é publicada sem o pipeline multiagente de qualidade.
 4. **IA com disciplina** — workflow determinístico primeiro, agente só onde agrega; saída validada

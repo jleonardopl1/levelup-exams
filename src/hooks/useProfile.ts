@@ -11,6 +11,8 @@ export interface Profile {
   tier: string;
   /** Plano pago no Stripe (cortesias não contam). */
   billing_tier?: string;
+  /** Quando declarou ter 18 anos ou mais (D19). null = ainda não declarou; ausente = banco sem a coluna. */
+  adult_confirmed_at?: string | null;
   total_quizzes: number;
   total_correct: number;
   total_questions: number;

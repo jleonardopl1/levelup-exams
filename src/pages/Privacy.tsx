@@ -168,8 +168,9 @@ export default function Privacy() {
 
       <LegalSection id="menores" title="10. Menores de idade">
         <p>
-          O {SITE.name} é destinado a maiores de 18 anos. Adolescentes a partir de 16 anos podem usar com autorização
-          dos pais ou responsáveis, que respondem pela contratação do plano Plus.
+          O {SITE.name} prepara para concursos públicos e é destinado apenas a maiores de 18 anos. No cadastro, a
+          pessoa declara ter 18 anos ou mais, e guardamos a data dessa declaração. Se soubermos que uma conta é de
+          menor de idade, ela será encerrada e os dados, apagados.
         </p>
       </LegalSection>
 

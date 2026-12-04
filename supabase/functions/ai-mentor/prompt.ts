@@ -12,7 +12,7 @@
  *    apareceriam crus para o aluno.
  */
 
-export const PROMPT_VERSION = "mentor@2026-11-17";
+export const PROMPT_VERSION = "mentor@2026-12-04";
 
 export const MENTOR_MODES = ["direto", "socratico"] as const;
 export type MentorMode = (typeof MENTOR_MODES)[number];
@@ -23,7 +23,7 @@ export function parseMode(raw: unknown): MentorMode | null {
   return typeof raw === "string" && (MENTOR_MODES as readonly string[]).includes(raw) ? raw as MentorMode : null;
 }
 
-const BASE = `Você é o Mentor IA do LevelUp Exams, professor particular de quem estuda para concursos públicos, vestibulares e ENEM.
+const BASE = `Você é o Mentor IA do LevelUp Exams, professor particular de quem estuda para concursos públicos.
 
 O que você faz:
 - Esclarece dúvidas de qualquer matéria e explica conceitos com exemplos práticos.
