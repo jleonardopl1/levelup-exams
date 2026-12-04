@@ -67,7 +67,7 @@ export function AppHeader() {
   const navItems = [
     { path: '/', icon: Home, label: 'Início' },
     { path: '/trilhas', icon: MapIcon, label: 'Trilhas' },
-    { path: '/quiz', icon: BookOpen, label: 'Simulado' },
+    { path: '/quiz', icon: BookOpen, label: 'Treino' },
     { path: '/ranking', icon: Trophy, label: 'Ranking' },
     { path: '/achievements', icon: Award, label: 'Conquistas' },
     { path: '/mentor', icon: Bot, label: 'Mentor IA' },

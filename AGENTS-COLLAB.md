@@ -21,7 +21,7 @@ Elenco e faixas: `AGENTS.md` e `.claude/agents/README.md`.
 - **D3** (2026-11-16, dono + Claude Code) — Fábrica de questões multiagente é o padrão; desligar com `QUESTION_PIPELINE=classic` (ver `CLAUDE.md`).
 - **D4** (herdada) — Nada em **banco remoto** nem em secrets de produção sem aprovação do dono.
 - **D5** (**pendente — dono**) — Lojas: Capacitor (recomendado) vs. TWA só Android; IAP vs. link externo. `docs/ARQUITETURA_MULTIAGENTE.md` §6.
-- **D6** (**pendente — dono**) — Garantia de idade e supervisão parental do ECA Digital (Lei 15.211/2025) para menores. §7.2.
+- **D6** (encerrada em 2026-12-04 pela D19) — ECA Digital para menores: o público passou a ser só de maiores de 18 anos.
 - **D7** (**pendente — dono**) — Correção dupla independente da discursiva (modelo INEP) dobra o custo por correção. §5.5.
 - **D8** (2026-11-17, dono + Claude Code) — Radar de Concursos: grupo hierárquico; fato só com evidência literal; revisão humana em retificação, regressão de fase e verificador fora; rascunho de trilha só por admin (`docs/RADAR_CONCURSOS.md`).
 - **D9** (2026-11-17, dono + Claude Code) — Referência externa só vira código se ajudar o candidato ou proteger quem estuda, com teste; o resto vai ao backlog com motivo (`docs/REFERENCIAS_REPOSITORIOS.md`). Convenção crítica também em `.claude/hooks/guardrails.mjs`.
@@ -33,6 +33,7 @@ Elenco e faixas: `AGENTS.md` e `.claude/agents/README.md`.
 - **D15** (2026-11-23, dono) — Radar de repositórios: terceiro só ativo com avaliação da faixa, `security-reviewer`, commit fixado, `ORIGEM.md` e de acordo do dono; `radar.mjs validar` recusa o contrário. Varredura semanal (seg., 6h33 BRT) termina em pedido numerado. [Relatório](docs/RADAR_REPOSITORIOS.md).
 - **D16** (2026-11-27, dono) — Modelo por faixa: Haiku (`reviewer`, `Explore`), Opus (`arquiteto-dados`, `security-reviewer`), Sonnet nos demais; subir de modelo por chamada, pelos gatilhos de [.claude/agents/README.md](.claude/agents/README.md).
 - **D18** (2026-11-30, dono) — Créditos do Lovable: geração de questões e Radar pausados em 30/11 (`cron.job.active = false`) até a renovação de 11/12; depois, os dois juntos gastam no máximo **25% dos créditos mensais**, em ritmo estável (`_shared/ai/budget.ts`); Radar no máximo 2×/semana fora do ritmo; específicas de 42 para 21 questões/semana.
+- **D19** (2026-12-04, dono, reunião da diretoria) — Só concursos (sem ENEM e vestibular), público 18+ declarado no cadastro (`confirm_adult`, `adult_confirmed_at`). Questões com vício de tamanho são **desativadas** com backup, não apagadas (cascata no histórico). Ranking do simulado desde o 1º candidato. Até 2 trilhas novas/mês conforme demanda (CDO) e caixa (CFO, teto D18). Planos por nº de trilhas, teste grátis de 3 dias com CPF único (HMAC) + Turnstile; OTP por SMS só quando houver receita. Plano: `docs/colaboracao/reuniao-2026-12-04.md`.
 - **D17** (2026-11-28, dono) — Plugins da conta fora do domínio do LevelUp ficam com `false` em `enabledPlugins` (`.claude/settings.json`): 204 de 234, só nas sessões deste repositório. Religar = apagar a linha; ligar um novo continua passando pelo radar (D15).
 
 ---

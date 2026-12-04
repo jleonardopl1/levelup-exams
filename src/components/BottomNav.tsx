@@ -5,8 +5,8 @@ import { cn } from '@/lib/utils';
 
 const ITEMS = [
   { path: '/', icon: Home, label: 'Início' },
-  { path: '/trilhas', icon: MapIcon, label: 'Trilhas' },
-  { path: '/quiz', icon: Play, label: 'Simulado', primary: true },
+  { path: '/trilhas', icon: MapIcon, label: 'Trilhas', primary: true },
+  { path: '/quiz', icon: Play, label: 'Treino' },
   { path: '/ranking', icon: Trophy, label: 'Ranking' },
   { path: '/dashboard', icon: TrendingUp, label: 'Progresso' },
 ];

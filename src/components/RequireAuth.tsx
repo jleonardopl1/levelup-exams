@@ -1,6 +1,7 @@
 import { Navigate, useLocation } from 'react-router-dom';
 import { useAuth } from '@/contexts/AuthContext';
 import { rememberAfterLogin } from '@/lib/afterLogin';
+import { AdultConfirmGate } from '@/components/AdultConfirmGate';
 
 /**
  * Exige login para abrir a tela. Quem não tem conta vai para /auth (entrar ou criar conta)
@@ -22,5 +23,5 @@ export function RequireAuth({ children }: { children: JSX.Element }) {
     rememberAfterLogin(`${location.pathname}${location.search}`);
     return <Navigate to="/auth" replace />;
   }
-  return children;
+  return <AdultConfirmGate>{children}</AdultConfirmGate>;
 }

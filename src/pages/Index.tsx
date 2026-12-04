@@ -239,10 +239,13 @@ export default function Index() {
 
       {/* Main Content */}
       <div className="relative z-20 px-4 -mt-10 pb-8 space-y-6">
+        {/* Foco principal: as trilhas dos concursos reais (reunião de 04/12/2026) */}
+        <FeaturedTrackCard />
+
         {/* Start Quiz CTA - Organic Style */}
         <div
           className="relative cursor-pointer group rounded-[1.5rem] focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"
-          {...clickable(handleStartQuiz, 'Iniciar simulado com 10 questões')}
+          {...clickable(handleStartQuiz, 'Treino rápido com 10 questões')}
         >
           {/* Organic background blobs */}
           <div className="absolute inset-0 overflow-hidden">
@@ -264,9 +267,9 @@ export default function Index() {
             </div>
 
             <div className="flex-1 min-w-0">
-              <p className="text-xs text-accent/70 font-medium mb-0.5">Pronto para estudar?</p>
+              <p className="text-xs text-accent/70 font-medium mb-0.5">Treino livre</p>
               <h3 className="font-display font-bold text-lg text-foreground group-hover:text-accent transition-colors duration-300">
-                Iniciar Simulado
+                Treino rápido
               </h3>
               <p className="text-sm text-muted-foreground">10 questões, priorizando as que você ainda não viu 🚀</p>
             </div>
@@ -284,9 +287,6 @@ export default function Index() {
             <div className="w-2 h-2 rounded-full bg-accent/40" />
           </div>
         </div>
-
-        {/* Trilha do concurso em destaque */}
-        <FeaturedTrackCard />
 
         {/* Revisão espaçada: só aparece com erros vencidos hoje */}
         <ReviewTodayCard />

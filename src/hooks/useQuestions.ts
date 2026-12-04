@@ -91,6 +91,14 @@ export function useQuestions(options: UseQuestionsOptions = {}) {
   });
 }
 
+/** O servidor recusou a resposta: o Free já usou as questões do dia (validate_answer → daily_limit). */
+export class DailyLimitError extends Error {
+  constructor() {
+    super('Você usou as questões de hoje do plano gratuito. Volte amanhã ou assine o Plus para continuar agora.');
+    this.name = 'DailyLimitError';
+  }
+}
+
 // Hook to validate an answer server-side
 export function useValidateAnswer() {
   return useMutation({
@@ -103,11 +111,12 @@ export function useValidateAnswer() {
       if (error) throw error;
       const result = data as unknown as AnswerValidationResult | null;
       // A RPC devolve { error } (rate limit, questao inexistente...) em vez de lancar.
+      if (result?.error === 'daily_limit') throw new DailyLimitError();
       if (!result || result.error || typeof result.is_correct !== 'boolean') {
         throw new Error(
           result?.error?.startsWith('Rate limit')
-            ? 'Muitas respostas em sequência. Aguarde alguns segundos e tente de novo.'
-            : 'Não foi possível validar a resposta. Verifique sua conexão e tente novamente.',
+              ? 'Muitas respostas em sequência. Aguarde alguns segundos e tente de novo.'
+              : 'Não foi possível validar a resposta. Verifique sua conexão e tente novamente.',
         );
       }
       return result;
