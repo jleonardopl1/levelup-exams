@@ -1,6 +1,6 @@
 # LevelUp Exams
 
-Plataforma gamificada de estudos para concursos publicos, vestibulares e ENEM.
+Plataforma gamificada de estudos para concursos publicos (maiores de 18 anos).
 
 ## Stack Tecnologico
 

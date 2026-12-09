@@ -719,6 +719,26 @@ function StandingCard({ standing, isPremium }: { standing?: ReturnType<typeof us
       </Card>
     );
   }
+  const partialNote = standing.partial ? (
+    <p className="text-[11px] text-muted-foreground flex items-center gap-1">
+      <Users className="w-3 h-3 shrink-0" /> Ranking em formação: muda a cada candidato que faz o simulado.
+    </p>
+  ) : null;
+  if (standing.candidates === 1) {
+    return (
+      <Card>
+        <CardContent className="p-4 space-y-2">
+          <div className="flex gap-3 items-start">
+            <Trophy className="w-5 h-5 text-primary shrink-0 mt-0.5" />
+            <p className="text-sm">
+              Você é o <strong>1º candidato do seu cargo</strong> a fazer este simulado. Quem vier depois vai disputar a sua posição.
+            </p>
+          </div>
+          {partialNote}
+        </CardContent>
+      </Card>
+    );
+  }
   if (!standing.detail) {
     return (
       <Card>
@@ -729,6 +749,7 @@ function StandingCard({ standing, isPremium }: { standing?: ReturnType<typeof us
               Você ficou na metade <strong>{standing.above_median ? 'de cima' : 'de baixo'}</strong> entre {standing.candidates} candidatos do seu cargo.
             </p>
           </div>
+          {partialNote}
           {!isPremium && (
             <Button asChild variant="outline" size="sm" className="w-full">
               <Link to="/upgrade"><Crown className="w-4 h-4 mr-2 text-amber-500" /> Ver sua posição exata no Plus</Link>
@@ -756,6 +777,7 @@ function StandingCard({ standing, isPremium }: { standing?: ReturnType<typeof us
         <p className="col-span-3 text-[11px] text-muted-foreground flex items-center justify-center gap-1">
           <AlertTriangle className="w-3 h-3" /> Melhor nota de cada aluno no simulado nos últimos 60 dias.
         </p>
+        {standing.partial && <div className="col-span-3 flex justify-center">{partialNote}</div>}
       </CardContent>
     </Card>
   );

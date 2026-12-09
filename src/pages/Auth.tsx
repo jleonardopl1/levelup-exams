@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { useAuth } from '@/contexts/AuthContext';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
+import { Checkbox } from '@/components/ui/checkbox';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { toast } from 'sonner';
 import { Mail, Lock, User, Github, MailCheck, ArrowLeft } from 'lucide-react';
@@ -72,6 +73,7 @@ export default function Auth() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [displayName, setDisplayName] = useState('');
+  const [isAdult, setIsAdult] = useState(false);
   const [loading, setLoading] = useState(false);
   const [profileToComplete, setProfileToComplete] = useState<string | null>(null);
   const { signIn, signUp, signInWithOAuth, requestPasswordReset, user } = useAuth();
@@ -171,7 +173,13 @@ export default function Auth() {
           return;
         }
 
-        const { error } = await signUp(emailResult.data, password, displayName?.trim() || undefined);
+        if (!isAdult) {
+          toast.error('O LevelUp Exams é para maiores de 18 anos. Confirme sua idade para criar a conta.');
+          setLoading(false);
+          return;
+        }
+
+        const { error } = await signUp(emailResult.data, password, displayName?.trim() || undefined, true);
         if (error) throw error;
         toast.success('Conta criada com sucesso!');
         // Profile modal will be shown via useEffect when user state updates
@@ -355,6 +363,18 @@ export default function Auth() {
                 />
               </div>
               
+              {!isLogin && (
+                <label htmlFor="adult-confirm" className="flex items-start gap-2 text-sm text-muted-foreground cursor-pointer">
+                  <Checkbox
+                    id="adult-confirm"
+                    checked={isAdult}
+                    onCheckedChange={(v) => setIsAdult(v === true)}
+                    className="mt-0.5"
+                  />
+                  <span>Tenho 18 anos ou mais.</span>
+                </label>
+              )}
+
               {isLogin && (
                 <div className="flex justify-end -mt-1">
                   <button

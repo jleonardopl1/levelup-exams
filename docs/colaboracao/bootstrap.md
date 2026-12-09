@@ -1,6 +1,6 @@
 # Bootstrap da sessão — LevelUp Exams
 
-Você está no repositório do **LevelUp Exams** (estudos para concursos, vestibulares e ENEM).
+Você está no repositório do **LevelUp Exams** (estudos para concursos públicos, maiores de 18 anos).
 Estrela-guia: **candidatos passam nos concursos**. Métrica: **simulados concluídos por semana**.
 
 Antes de mudar qualquer coisa:

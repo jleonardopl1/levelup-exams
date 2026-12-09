@@ -51,6 +51,8 @@ export interface MockStanding {
   enough_data: boolean;
   candidates: number;
   needed?: number;
+  /** true enquanto o cargo tem menos de 20 candidatos: o ranking ainda está se formando. */
+  partial?: boolean;
   /** false no Free: só vem above_median. */
   detail?: boolean;
   above_median?: boolean;

@@ -27,7 +27,7 @@ export default function Terms() {
 
       <LegalSection id="conta" title="2. Sua conta">
         <ul>
-          <li>Você precisa ter 18 anos ou mais, ou 16 anos com autorização dos responsáveis.</li>
+          <li>Você precisa ter 18 anos ou mais. O {SITE.name} é voltado a concursos públicos.</li>
           <li>As informações de cadastro devem ser verdadeiras, e a conta é pessoal e intransferível.</li>
           <li>Você é responsável por manter sua senha em sigilo e por tudo o que for feito na sua conta.</li>
         </ul>
