@@ -812,6 +812,7 @@ export type Database = {
       }
       profiles: {
         Row: {
+          adult_confirmed_at: string | null
           avatar_url: string | null
           billing_tier: string
           created_at: string
@@ -828,6 +829,7 @@ export type Database = {
         }
         ComputedFields: never
         Insert: {
+          adult_confirmed_at?: string | null
           avatar_url?: string | null
           billing_tier?: string
           created_at?: string
@@ -843,6 +845,7 @@ export type Database = {
           user_id: string
         }
         Update: {
+          adult_confirmed_at?: string | null
           avatar_url?: string | null
           billing_tier?: string
           created_at?: string
@@ -2632,6 +2635,7 @@ export type Database = {
         Args: Record<PropertyKey, never>
         Returns: undefined
       }
+      confirm_adult: { Args: Record<PropertyKey, never>; Returns: string }
       consume_ai_mentor_quota: {
         Args: { p_limit: number; p_user_id: string }
         Returns: boolean
@@ -2770,6 +2774,10 @@ export type Database = {
       master_admin_email: { Args: Record<PropertyKey, never>; Returns: string }
       purge_old_ai_runs: { Args: Record<PropertyKey, never>; Returns: number }
       question_length_cue: {
+        Args: { p_alternativas: string[]; p_correta: number }
+        Returns: boolean
+      }
+      question_length_cue_longer: {
         Args: { p_alternativas: string[]; p_correta: number }
         Returns: boolean
       }
